@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Powtórzenie 1–3: Tłumaczenia, Konstrukcje Gramatyczne i Słownictwo</title>
+    <style>
+        :root {
+            --primary: #1e293b;
+            --accent: #b91c1c;
+            --accent-soft: #fef2f2;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --border: #e2e8f0;
+            --text: #334155;
+            --text-muted: #64748b;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 2rem 1.5rem;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1440px;
+            margin: 0 auto 2.5rem auto;
+            background: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: #ffffff;
+            padding: 2rem 2.5rem;
+            border-bottom: 4px solid var(--accent);
+        }
+        header h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1.75rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+        header p {
+            margin: 0;
+            color: #cbd5e1;
+            font-size: 0.98rem;
+        }
+        .section-header {
+            background: #f1f5f9;
+            padding: 1.25rem 2.5rem;
+            border-bottom: 2px solid var(--border);
+            border-top: 4px solid var(--primary);
+        }
+        .section-header h2 {
+            margin: 0 0 0.25rem 0;
+            font-size: 1.4rem;
+            color: var(--primary);
+        }
+        .section-header p {
+            margin: 0;
+            font-size: 0.92rem;
+            color: var(--text-muted);
+        }
+        .table-wrapper {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+        thead th {
+            background-color: #f8fafc;
+            color: var(--primary);
+            font-weight: 700;
+            padding: 1rem 1.2rem;
+            border-bottom: 2px solid #cbd5e1;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        tbody tr {
+            border-bottom: 1px solid var(--border);
+            transition: background-color 0.15s ease;
+        }
+        tbody tr:nth-child(even) {
+            background-color: #fcfdfe;
+        }
+        tbody tr:hover {
+            background-color: #f1f5f9;
+        }
+        td {
+            padding: 1.1rem 1.2rem;
+            vertical-align: top;
+        }
+        .col-num {
+            width: 45px;
+            font-weight: 700;
+            color: var(--text-muted);
+            text-align: center;
+        }
+        .col-pl {
+            width: 23%;
+            font-weight: 500;
+            color: #1e293b;
+        }
+        .col-zh {
+            width: 25%;
+            font-size: 1.08rem;
+            color: #0f172a;
+        }
+        .col-zh b {
+            color: var(--accent);
+            background-color: var(--accent-soft);
+            padding: 0 3px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+        .col-grammar {
+            width: 26%;
+            font-size: 0.92rem;
+        }
+        .col-grammar b {
+            color: #0f172a;
+            font-weight: 700;
+        }
+        .col-vocab {
+            width: 26%;
+            font-size: 0.92rem;
+        }
+        .col-vocab b {
+            color: var(--accent);
+            font-weight: 700;
+        }
+        /* Style dla dolnej tabeli konstrukcji */
+        .lesson-divider td {
+            background-color: #1e293b;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 1.05rem;
+            padding: 0.8rem 1.2rem;
+            letter-spacing: 0.02em;
+        }
+        .col-struct {
+            width: 22%;
+            font-size: 1.06rem;
+            color: #0f172a;
+        }
+        .col-struct b {
+            color: var(--accent);
+            background-color: var(--accent-soft);
+            padding: 1px 5px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+        .pinyin {
+            display: inline-block;
+            margin-top: 4px;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+        .col-usage {
+            width: 38%;
+            font-size: 0.93rem;
+        }
+        .col-usage b {
+            color: #0f172a;
+        }
+        .col-usage code {
+            background-color: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: Consolas, Monaco, 'Courier New', monospace;
+            font-size: 0.86rem;
+            color: #1e293b;
+            display: inline-block;
+            margin: 3px 0;
+        }
+        .col-examples {
+            width: 40%;
+            font-size: 0.94rem;
+        }
+        .col-examples ul {
+            margin: 0;
+            padding-left: 1.2rem;
+        }
+        .col-examples li {
+            margin-bottom: 0.45rem;
+        }
+        .col-examples li:last-child {
+            margin-bottom: 0;
+        }
+        .col-examples b {
+            color: var(--accent);
+            font-weight: 700;
+        }
+        .col-examples i {
+            color: var(--text-muted);
+        }
+        footer {
+            padding: 1.25rem 2.5rem;
+            background: #f8fafc;
+            border-top: 1px solid var(--border);
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-align: right;
+        }
+        @media (max-width: 900px) {
+            body { padding: 0.75rem; }
+            header, .section-header { padding: 1.25rem; }
+            td, th { padding: 0.85rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Powtórzenie 1–3: Tłumaczenia, Konstrukcje Językowe i Słownictwo</h1>
+            <p>Zestawienie zdań polskich i chińskich wraz z analizą gramatyczną, słownictwem z listy lekcyjnej oraz kompendium konstrukcji z Lekcji 1, 2 i 3.</p>
+        </header>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="col-num">#</th>
+                        <th>Zdanie polskie</th>
+                        <th>Tłumaczenie chińskie</th>
+                        <th>Użyte konstrukcje językowe</th>
+                        <th>Kluczowe słownictwo (z listy .rtf i kontekstu)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+    <tr>
+        <td class="col-num">1</td>
+        <td class="col-pl">To doświadczenie sprawiło, że spojrzałem na tę sprawę z innej perspektywy.</td>
+        <td class="col-zh">这次的经历<b>让</b>我<b>从</b>另一个<b>角度</b>看(待)这件事。/ 这次经验……</td>
+        <td class="col-grammar"><b>让</b> + O + V (konstrukcja kauzatywna: „sprawić, że ktoś coś zrobi”); <b>从……角度看(待)</b> („patrzeć na coś z określonej perspektywy / punktu widzenia”).</td>
+        <td class="col-vocab"><b>经历</b> (jīnglì – doświadczenie/przeżycie), <b>经验</b> (jīngyàn – doświadczenie/praktyka), <b>角度</b> (jiǎodù – kąt, perspektywa).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">2</td>
+        <td class="col-pl">Chociaż to zadanie było trudne, udało mu się je skończyć na czas.</td>
+        <td class="col-zh"><b>虽然</b>这个任务很难，他<b>还是</b>按时完成了。</td>
+        <td class="col-grammar"><b>虽然……，(但是/可是)……还是……</b> („chociaż..., to jednak / mimo wszystko...” – zdanie przyzwalające podkreślające niezmieniony rezultat).</td>
+        <td class="col-vocab"><b>任务</b> (rènwu – zadanie), <b>按时</b> (ànshí – na czas, punktualnie), <b>完成</b> (wánchéng – ukończyć).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">3</td>
+        <td class="col-pl">Mieszkałem w Szanghaju bardzo długo, tak jakby drzewo zapuściło korzenie.</td>
+        <td class="col-zh">我在上海住<b>得</b>太久了，<b>仿佛</b>树生了根<b>一样</b>。</td>
+        <td class="col-grammar">V + <b>得</b> + przymiotnik/przysłówek (dopełnienie stopnia: „mieszkać tak długo, że...”); <b>仿佛……一样</b> („jakby..., zupełnie jak...” – porównanie obrazowe).</td>
+        <td class="col-vocab"><b>仿佛</b> (fǎngfú – jakby, pozornie [z listy .rtf]), <b>生根</b> (shēnggēn – zapuścić korzenie).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">4</td>
+        <td class="col-pl">Spędziłem połowę życia w niezwykle pięknym miejscu.</td>
+        <td class="col-zh">我一半的人生<b>都是</b>在一个<b>格外</b>漂亮的地方<b>度过</b>的。</td>
+        <td class="col-grammar">Konstrukcja <b>是……的</b> (uwydatnienie okolicznika miejsca – „właśnie w niezwykle pięknym miejscu”); <b>度过</b> jako czasownik przechodni dla czasu.</td>
+        <td class="col-vocab"><b>格外</b> (géwài – wyjątkowo, szczególnie [z listy .rtf]), <b>度过</b> (dùguò – spędzać czas [z listy .rtf]), <b>人生</b> (rénshēng – życie ludzkie).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">5</td>
+        <td class="col-pl">Umieściłem w książce kilka czerwonych liści przyniesionych z Xishan.</td>
+        <td class="col-zh">我<b>把</b>几片从西山带来的红叶夹<b>在</b>书里。</td>
+        <td class="col-grammar">Konstrukcja <b>把</b> + dopełnienie + V + <b>在</b> + miejsce (określa umieszczenie obiektu w konkretnym miejscu za pomocą czynności); przydawka rozbudowana z <b>的</b>.</td>
+        <td class="col-vocab"><b>夹</b> (jiā – włożyć pomiędzy, zacisnąć), <b>红叶</b> (hóngyè – czerwone liście jesienne).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">6</td>
+        <td class="col-pl">[Aby] dostać się do centrum miasta trzeba pokonać tłoczne skrzyżowanie.</td>
+        <td class="col-zh">到市中心要<b>经过</b>人山人海的十字路口。</td>
+        <td class="col-grammar">Zdanie bezpodmiotowe wyrażające konieczność (<b>要</b> + V); <b>经过</b> jako czasownik przechodni („przechodzić/przejeżdżać przez”).</td>
+        <td class="col-vocab"><b>经过</b> (jīngguò – mijać, przechodzić przez [z listy .rtf]), <b>人山人海</b> (rénshān-rénhǎi – tłum ludzi / morze ludzi), <b>十字路口</b> (shízì lùkǒu – skrzyżowanie).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">7</td>
+        <td class="col-pl">Nauczyciel podczas zajęć wyjaśnił znaczenie tego słowa bardzo szczegółowo/jasno. (把)</td>
+        <td class="col-zh">老师上课的时候<b>把</b>这个词的意思解释<b>得清清楚楚</b>。</td>
+        <td class="col-grammar">Połączenie konstrukcji <b>把</b> z dopełnieniem stopnia/rezultatu <b>得</b> oraz reduplikacją przymiotnika dwusylabowego według wzoru <b>AABB</b> (清楚 → <b>清清楚楚</b> dla wzmocnienia znaczenia).</td>
+        <td class="col-vocab"><b>解释</b> (jiěshì – wyjaśniać), <b>清清楚楚</b> (qīngqing-chǔchǔ – bardzo jasno, wyraźnie).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">8</td>
+        <td class="col-pl">Grupa złych ludzi “załatwiła” (tzn. zniszczyła) instalacje w salonie piękności na chaos. (弄)</td>
+        <td class="col-zh">一群坏人<b>把</b>美容院里面的设备<b>弄得乱七八糟</b>。</td>
+        <td class="col-grammar">Konstrukcja <b>把</b> + O + <b>弄得</b> + dopełnienie stanu (<b>弄</b> oznacza ogólne doprowadzenie do jakiegoś stanu, często negatywnego); idiom (chengyu) w funkcji dopełnienia rezultatu.</td>
+        <td class="col-vocab"><b>美容院</b> (měiróngyuàn – salon kosmetyczny [z listy .rtf]), <b>设备</b> (shèbèi – instalacje, sprzęt), <b>乱七八糟</b> (luànqī-bāzāo – w kompletnym chaosie, do góry nogami).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">9</td>
+        <td class="col-pl">Pekińczycy nazywają Zakazane Miasto &quot;starożytnym pałacem”. (struktura)</td>
+        <td class="col-zh">北京人<b>管</b>紫禁城<b>叫</b>故宫。</td>
+        <td class="col-grammar">Konstrukcja <b>管 + A + 叫 + B</b> (potoczne: „nazywać A mianem B” – odpowiednik formalnego 把 A 叫做 B).</td>
+        <td class="col-vocab"><b>紫禁城</b> (Zǐjìnchéng – Zakazane Miasto), <b>故宫</b> (Gùgōng – Dawny/Starożytny Pałac).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">10</td>
+        <td class="col-pl">Jeśli chodzi o jakość powietrza, jesień to dobra pora roku w Pekinie, bo powietrze jest wtedy wyjątkowo rześkie.</td>
+        <td class="col-zh"><b>从</b>空气质量<b>来看</b>，北京的秋天是个好季节，因为这时候的空气<b>格外清新</b>。</td>
+        <td class="col-grammar"><b>从……来看</b> („patrząc z perspektywy... / jeśli chodzi o...”); zdanie złożone przyczynowo-skutkowe z <b>因为</b>.</td>
+        <td class="col-vocab"><b>格外</b> (géwài – wyjątkowo [z listy .rtf]), <b>清新</b> (qīngxīn – świeży, rześki [z listy .rtf]), <b>季节</b> (jìjié – pora roku).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">11</td>
+        <td class="col-pl">Ostanio spadł pierwszy śnieg i widok za oknem jest wyjątkowo piękny.</td>
+        <td class="col-zh">这几天下了初雪，窗外的景色<b>格外</b>美丽。</td>
+        <td class="col-grammar">Aspekt dokonany z partykułą <b>了</b> po czasowniku (下了 – „spadł”); przydawka dzierżawcza/lokatywna z <b>的</b> (窗外的景色).</td>
+        <td class="col-vocab"><b>格外</b> (géwài – wyjątkowo, szczególnie [z listy .rtf]), <b>初雪</b> (chūxuě – pierwszy śnieg), <b>景色</b> (jǐngsè – widok, krajobraz).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">12</td>
+        <td class="col-pl">Jeśli on dowiedziałby się o tej informacji, byłby nie wiadomo jak szczęśliwy. (得)</td>
+        <td class="col-zh"><b>要是</b>他知道了这个消息，<b>不知(道)得多</b>高兴。</td>
+        <td class="col-grammar">Zdanie warunkowe <b>要是……，(就)……</b> („jeśli/gdyby...”); konstrukcja <b>不知(道) + 得 + 多 + Adj</b> („nie wiadomo jak bardzo...”, wyraża wysoki stopień cechy).</td>
+        <td class="col-vocab"><b>消息</b> (xiāoxi – wiadomość, informacja), <b>高兴</b> (gāoxìng – szczęśliwy, zadowolony).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">13</td>
+        <td class="col-pl">Xiao Wang zmieniał pracę nie wiadomo ile razy, a wciąż jest niezadowolony.</td>
+        <td class="col-zh">小王换了<b>不知多少</b>次工作，<b>还是</b>不满意。</td>
+        <td class="col-grammar"><b>不知 + zaimek pytajny (多少)</b> („nie wiadomo ile...” – nieokreślona duża ilość); <b>还是</b> („wciąż, nadal” wbrew oczekiwaniom).</td>
+        <td class="col-vocab"><b>换</b> (huàn – zmieniać), <b>满意</b> (mǎnyì – zadowolony).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">14</td>
+        <td class="col-pl">Jutro Nowy Rok, proszę posprzątaj swój pokój [aby było] czyściutko. (得, reduplikacja)</td>
+        <td class="col-zh">明天是新年，请你<b>把</b>你的房间打扫<b>干净</b>（lub: 打扫<b>得干干净净</b>）。</td>
+        <td class="col-grammar">Konstrukcja <b>把</b> + dopełnienie + V + dopełnienie rezultatu (<b>干净</b>) lub z partykułą <b>得</b> i reduplikacją <b>AABB</b> (<b>干干净净</b> – „czyściutko”, zgodnie ze wskazówką w zadaniu).</td>
+        <td class="col-vocab"><b>打扫</b> (dǎsǎo – sprzątać), <b>干净</b> (gānjìng – czysty).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">15</td>
+        <td class="col-pl">Przy przechodzeniu przez ulicę Wenjin poczułem zapach pieczonego mięsa.</td>
+        <td class="col-zh"><b>经过</b>文津街<b>时</b>，我闻<b>到</b>烤肉的香味/烤肉味。</td>
+        <td class="col-grammar"><b>(当)……时</b> („kiedy / podczas gdy...”); dopełnienie rezultatu <b>到</b> po czasowniku zmysłu (<b>闻到</b> – „poczuć zapach”).</td>
+        <td class="col-vocab"><b>经过</b> (jīngguò – przechodzić przez [z listy .rtf]), <b>烤</b> (kǎo – piec, opiekać [z listy .rtf]), <b>闻</b> (wén – wąchać, czuć zapach).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">16</td>
+        <td class="col-pl">Mów jak chcesz, ja w każdym razie nie ufam mu.</td>
+        <td class="col-zh">你<b>想</b>怎么说<b>就</b>怎么说，<b>反正</b>我不相信他。</td>
+        <td class="col-grammar">Konstrukcja z korelacją zaimków pytajnych <b>想 + Q + 就 + Q</b> („rób/mów jakkolwiek chcesz”); spójnik <b>反正</b> („w każdym razie, tak czy inaczej”).</td>
+        <td class="col-vocab"><b>反正</b> (fǎnzhèng – w każdym razie, i tak), <b>相信</b> (xiāngxìn – wierzyć, ufać).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">17</td>
+        <td class="col-pl">Patrząc z [perspektywy] obecnej sytuacji, pacjenci muszą odpoczywać dwa tygodnie.</td>
+        <td class="col-zh"><b>从</b>现在的情况<b>来看</b>，病人需要休息两个星期。</td>
+        <td class="col-grammar">Wyrażenie wprowadzające punkt odniesienia: <b>从……来看</b> („patrząc z perspektywy obecnej sytuacji”); dopełnienie trwania czynności (两个星期).</td>
+        <td class="col-vocab"><b>情况</b> (qíngkuàng – sytuacja), <b>病人</b> (bìngrén – pacjent), <b>休息</b> (xiūxi – odpoczywać).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">18</td>
+        <td class="col-pl">Według wielu osób, brak infrastruktury towarzyszącej w pobliżu mieszkania w ogóle nie jest problemem.</td>
+        <td class="col-zh"><b>在</b>很多人<b>来看</b>，房子<b>周边</b>没有<b>配套设施根本</b>不是一个问题。</td>
+        <td class="col-grammar"><b>在 + osoba + 来看</b> (lub <b>看来</b> – „w opinii kogoś / według kogoś”); kategoryczne zaprzeczenie <b>根本 + 不/没</b> („w ogóle nie”).</td>
+        <td class="col-vocab"><b>周边</b> (zhōubiān – okolica, otoczenie [z listy .rtf]), <b>配套</b> (pèitào – tworzyć komplet [z listy .rtf]), <b>设施</b> (shèshī – infrastruktura, udogodnienia [z listy .rtf]), <b>根本</b> (gēnběn – wcale, zupełnie [z listy .rtf]).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">19</td>
+        <td class="col-pl">Poczułem się dumny z powodu mojego młodszego brata – w końcu zaczął remontować swój dom.</td>
+        <td class="col-zh">我<b>为</b>我弟弟感到<b>骄傲</b>，他终于开始<b>装修</b>他的房子。</td>
+        <td class="col-grammar"><b>为 + ktoś + 感到 + przymiotnik/uczucie</b> („czuć coś z powodu kogoś / być dumnym z kogoś”).</td>
+        <td class="col-vocab"><b>骄傲</b> (jiāo'ào – dumny [z listy .rtf]), <b>装修</b> (zhuāngxiū – remontować, wykańczać wnętrze [z listy .rtf]), <b>终于</b> (zhōngyú – w końcu).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">20</td>
+        <td class="col-pl">Siłownia którą ci poleciłem - co o niej uważasz?</td>
+        <td class="col-zh">我<b>给</b>你<b>推荐</b>的<b>健身房</b>，你觉得怎么样？</td>
+        <td class="col-grammar">Topikalizacja (wysunięcie tematu zdania na początek: „Siłownia, którą ci poleciłem...”); <b>给 + osoba + V</b> („zrobić coś dla kogoś”).</td>
+        <td class="col-vocab"><b>推荐</b> (tuījiàn – polecać, rekomendować [z listy .rtf]), <b>健身房</b> (jiànshēnfáng – siłownia [z listy .rtf]).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">21</td>
+        <td class="col-pl">Stopa życiowa ludzi mieszkających na tamtym osiedlu się podniosła.</td>
+        <td class="col-zh">住在那个<b>小区</b>的人的生活<b>档次</b>提高了。</td>
+        <td class="col-grammar">Rozbudowana przydawka z <b>的</b> (住在那个小区的人 – „ludzie mieszkający na tamtym osiedlu”); <b>了</b> na końcu zdania oznaczające zmianę stanu.</td>
+        <td class="col-vocab"><b>小区</b> (xiǎoqū – osiedle mieszkaniowe [z listy .rtf]), <b>档次</b> (dàngcì – poziom, klasa, standard [z listy .rtf]), <b>提高</b> (tígāo – podnosić się).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">22</td>
+        <td class="col-pl">Spacerowanie nad brzegiem jeziora – co za romantyczna sprawa!</td>
+        <td class="col-zh">在湖边散步——这是<b>多么</b>浪漫的一件事情。</td>
+        <td class="col-grammar">Zdanie wykrzyknikowe z przysłówkiem <b>多么</b> + Adj + <b>的</b> („co za / jakże romantyczna sprawa!”); fraza przyimkowa <b>在 + miejsce + V</b> jako podmiot.</td>
+        <td class="col-vocab"><b>散步</b> (sànbù – spacerować), <b>浪漫</b> (làngmàn – romantyczny).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">23</td>
+        <td class="col-pl">Wychodząc z siłowni, idąc piechotą 10 minut można już dotrzeć do firmy.</td>
+        <td class="col-zh"><b>从</b>家里（健身房）出去，<b>步行</b>十分钟<b>就能够</b>到公司。</td>
+        <td class="col-grammar"><b>从 + miejsce + 出去</b> („wychodząc z...”); <b>就</b> przed czasownikiem modalnym <b>能够</b> podkreśla szybkość/łatwość osiągnięcia celu („już w 10 minut można dotrzeć”).</td>
+        <td class="col-vocab"><b>步行</b> (bùxíng – iść pieszo [z listy .rtf]), <b>能够</b> (nénggòu – być w stanie, móc [z listy .rtf]).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">24</td>
+        <td class="col-pl">Na dworze jest zimno, poza tym wszyscy są zmęczeni, kontynuujmy pracę jutro! (干)</td>
+        <td class="col-zh">外面很冷，<b>况且</b>大家也都累了，明天<b>再</b>继续<b>干</b>吧！</td>
+        <td class="col-grammar">Spójnik <b>况且</b> („co więcej, poza tym” – dodaje kolejny argument); <b>再</b> + V („zrobić coś ponownie / później, w przyszłości”); partykuła modalna <b>吧</b> (propozycja).</td>
+        <td class="col-vocab"><b>况且</b> (kuàngqie – co więcej, ponadto [z listy .rtf]), <b>干</b> (gàn – robić, pracować [potocznie]), <b>继续</b> (jìxù – kontynuować).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">25</td>
+        <td class="col-pl">W opinii wielu osób wynajem mieszkania jest lepszy niż kupno mieszkania.</td>
+        <td class="col-zh"><b>在</b>很多人<b>来看</b>，租房<b>比</b>买房<b>更</b>好。</td>
+        <td class="col-grammar"><b>在……来看</b> („w opinii wielu osób”); zdanie porównawcze <b>A 比 B + 更 + Adj</b> („A jest jeszcze bardziej... niż B”).</td>
+        <td class="col-vocab"><b>租房</b> (zūfáng – wynajmować mieszkanie), <b>买房</b> (mǎifáng – kupować mieszkanie).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">26</td>
+        <td class="col-pl">W mojej opinii nauka chińskiego ma więcej zalet niż nauka wietnamskiego.</td>
+        <td class="col-zh"><b>在我看来</b>，学中文<b>比</b>学越南文有<b>更多</b>好处。</td>
+        <td class="col-grammar">Stały zwrot <b>在我看来</b> („moim zdaniem / w mojej opinii”); konstrukcja porównawcza z czasownikiem <b>有</b>: <b>A 比 B 有更多 + rzeczownik</b> („A ma więcej zalet niż B”).</td>
+        <td class="col-vocab"><b>好处</b> (hǎochu – zaleta, korzyść), <b>越南文</b> (Yuènánwén – język wietnamski).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">27</td>
+        <td class="col-pl">Dalej będziecie się bić, to sprawię, by nauczyciel was skrytykował.</td>
+        <td class="col-zh">你们<b>再</b>打<b>下去</b>/继续打架，我<b>就让</b>老师<b>批评</b>你们。</td>
+        <td class="col-grammar">Dopełnienie kierunkowe złożone <b>V + 下去</b> (oznacza kontynuację czynności w czasie); <b>就</b> wprowadzające konsekwencję; konstrukcja kauzatywna <b>让</b> + O + V.</td>
+        <td class="col-vocab"><b>批评</b> (pīpíng – krytykować [z listy .rtf]), <b>打架</b> (dǎjià – bić się).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">28</td>
+        <td class="col-pl">To jest jego nastawienie, często chce wyzwolić się z kontroli innych.</td>
+        <td class="col-zh">他<b>就是</b>这种<b>态度</b>，常常想<b>摆脱</b>别人的<b>控制</b>。</td>
+        <td class="col-grammar">Emfatyczne <b>就是</b> („właśnie takie jest...”); czasownik modalny <b>想</b> wyrażający pragnienie/zamiar.</td>
+        <td class="col-vocab"><b>态度</b> (tàidu – nastawienie [z listy .rtf]), <b>摆脱</b> (bǎituō – uwolnić się, wyzwolić się z [z listy .rtf]), <b>控制</b> (kòngzhì – kontrola, kontrolować [z listy .rtf]).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">29</td>
+        <td class="col-pl">Weźmy na przykład chiński – jest dużo nowych słów, ale w tym samym czasie chińska gramatyka jest trudna.</td>
+        <td class="col-zh"><b>就拿</b>汉语<b>来说吧</b>，生词很多，<b>同时</b>语法也很难。</td>
+        <td class="col-grammar">Konstrukcja wprowadzająca przykład: <b>就拿……来说(吧)</b> („weźmy na przykład...”); spójnik <b>同时</b> („jednocześnie, w tym samym czasie”).</td>
+        <td class="col-vocab"><b>生词</b> (shēngcí – nowe słowa), <b>语法</b> (yǔfǎ – gramatyka), <b>同时</b> (tóngshí – jednocześnie).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">30</td>
+        <td class="col-pl">Te rzeczy, które właśnie ukazały się na rynku, należą do kategorii owoców.</td>
+        <td class="col-zh">这些刚<b>上市</b>的东西都<b>属于</b>水果<b>类</b>。</td>
+        <td class="col-grammar">Przysłówek <b>刚</b> przed czasownikiem („właśnie / dopiero co”); <b>都</b> obejmujące wszystkie elementy podmiotu mnogiego (这些).</td>
+        <td class="col-vocab"><b>上市</b> (shàngshì – wejść na rynek, trafić do sprzedaży [z listy .rtf]), <b>属于</b> (shǔyú – należeć do [z listy .rtf]), <b>类 / 种类</b> (lèi / zhǒnglèi – kategoria, rodzaj, gatunek [z listy .rtf]).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">31</td>
+        <td class="col-pl">Polecam Ci tę siłownię, ona nie może być lepsza.</td>
+        <td class="col-zh">我<b>推荐</b>你去这家<b>健身房</b>，这家健身房<b>再好不过了</b>。</td>
+        <td class="col-grammar">Konstrukcja najwyższego stopnia cechy: <b>再 + Adj + 不过了</b> („nie może być lepszy / lepszego nie ma”).</td>
+        <td class="col-vocab"><b>推荐</b> (tuījiàn – polecać [z listy .rtf]), <b>健身房</b> (jiànshēnfáng – siłownia [z listy .rtf]).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">32</td>
+        <td class="col-pl">On oczywiście nadal troszczy się o swoich przyjaciół, jednak udaje że ani trochę się nie troszczy.</td>
+        <td class="col-zh">他<b>明明</b>还关心自己的朋友，<b>却</b>假装<b>一点都不</b>关心。</td>
+        <td class="col-grammar">Konstrukcja przeciwstawna <b>明明……，却……</b> („wyraźnie / ewidentnie jest tak, a jednak...”); wzmocnione przeczenie <b>一点都(也)不</b> („ani trochę nie”).</td>
+        <td class="col-vocab"><b>明明</b> (míngmíng – oczywiście, ewidentnie), <b>假装</b> (jiǎzhuāng – udawać), <b>关心</b> (guānxīn – troszczyć się).</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">33</td>
+        <td class="col-pl">Pokłócił się z wujkiem już dawno temu, dzisiaj znowu się pokłócił, aż do teraz go nie przeprosił.</td>
+        <td class="col-zh">他很久以前跟舅舅<b>吵</b>过一架，今天<b>又再吵</b>了一次，<b>直到</b>现在（为止）<b>都还没向</b>舅舅<b>道歉</b>。</td>
+        <td class="col-grammar">Aspekt doświadczenia <b>过</b> z dopełnieniem ilościowym czynności (吵过一架); <b>又</b> (powtórzenie w przeszłości); <b>直到……(为止)都还没……</b> („aż do teraz jeszcze nie...”); <b>向 + osoba + 道歉</b> („przeprosić kogoś”).</td>
+        <td class="col-vocab"><b>吵 / 吵架</b> (chǎo – kłócić się [z listy .rtf]), <b>道歉</b> (dàoqiàn – przepraszać [z listy .rtf]), <b>舅舅</b> (jiùjiu – wujek ze strony matki).</td>
+    </tr>
+    
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section-header">
+            <h2>Kompendium konstrukcji językowych i porównań (Lekcja 1, 2 i 3)</h2>
+            <p>Szczegółowe zestawienie wzorców gramatycznych, sposobów użycia oraz przykładów z materiałów lekcyjnych.</p>
+        </div>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="col-num">#</th>
+                        <th>Konstrukcja</th>
+                        <th>Jak używać / Znaczenie</th>
+                        <th>Przykłady</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+        <tr class="lesson-divider">
+            <td colspan="4">Lekcja 1 (第一课：北京的四季)</td>
+        </tr>
+        
+    <tr>
+        <td class="col-num">1</td>
+        <td class="col-struct"><b>把……V得 + C</b><br><span class='pinyin'>(bǎ... V de + C)</span></td>
+        <td class="col-usage">Zdanie z przyimkiem <b>把</b> połączone z dopełnieniem stanu/stopnia (情态补语) wprowadzanym przez <b>得</b>. Po <b>得</b> najczęściej występuje fraza opisowa lub reduplikacja przymiotnika (np. AABB), określająca stan, w jakim znalazł się obiekt na skutek czynności.<br><b>Schemat:</b> <code>Podmiot (S) + (okolicznik) + 把 + Dopełnienie (O) + Czasownik (V) + 得 + Dopełnienie stanu (C)</code></td>
+        <td class="col-examples"><ul><li>有时一夜大风，就<b>把</b>花儿吹<b>得</b>不成样子了。 <i>(Czasem jedna noc silnego wiatru potrafi doprowadzić kwiaty do opłakanego stanu.)</i></li><li>那些年轻人已经<b>把</b>冰鞋擦<b>得</b>亮亮的了。 <i>(Ci młodzi ludzie wypucowali już łyżwy na błysk.)</i></li><li>老师上课的时候<b>把</b>这个词的意思解释<b>得</b>清清楚楚。 <i>(Nauczyciel podczas zajęć wyjaśnił znaczenie tego słowa bardzo jasno.)</i></li><li>弟弟<b>把</b>屋子弄<b>得</b>乱七八糟。 <i>(Młodszy brat doprowadził pokój do kompletnego chaosu.)</i></li><li>小王<b>把</b>事情办<b>得</b>漂亮极了。 <i>(Xiao Wang załatwił tę sprawę znakomicie.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">2</td>
+        <td class="col-struct"><b>（就）拿……来说（吧）</b><br><span class='pinyin'>((jiù) ná... lái shuō (ba))</span></td>
+        <td class="col-usage">Potoczna struktura służąca do podawania przykładów (zbliżona znaczeniowo do <i>比如</i> – „na przykład”), po której następuje szczegółowe rozwinięcie lub wyjaśnienie podanego przykładu („weźmy na przykład...”, „jeśli chodzi o...”).<br><b>Schemat:</b> <code>（就）拿 + Przykład / Temat + 来说（吧），+ Konkretne wyjaśnienie</code></td>
+        <td class="col-examples"><ul><li><b>就拿</b>水果的种类<b>来说吧</b>，那真是太多了：枣、葡萄、梨…… <i>(Weźmy na przykład rodzaje owoców – jest ich naprawdę mnóstwo: jujuby, winogrona, gruszki...)</i></li><li>我们这些新来的学生，什么都不了解，<b>（就）拿</b>我<b>来说（吧）</b>，连银行在哪儿还不知道呢。 <i>(My, nowi studenci, nic nie wiemy – weźmy na przykład mnie, nie wiem jeszcze nawet, gdzie jest bank.)</i></li><li>年轻人已经离不开手机了，<b>（就）拿</b>我儿子<b>来说（吧）</b>，他连睡觉的时候也把手机放在身边。 <i>(Młodzi ludzie nie potrafią już rozstać się z telefonem – weźmy mojego syna, nawet kiedy śpi, kładzie telefon obok siebie.)</i></li><li>汉语对我来说太难了，<b>（就）拿</b>四声<b>来说（吧）</b>，我怎么说也说不对。 <i>(Chiński jest dla mnie za trudny – weźmy na przykład cztery tony, jakbym nie mówił, zawsze mówię źle.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">3</td>
+        <td class="col-struct"><b>一 + Rzeczownik</b> (w znaczeniu „cały / pełny”)<br><span class='pinyin'>(yī + Rzeczownik)</span></td>
+        <td class="col-usage">Liczebnik <b>一</b> postawiony bezpośrednio przed rzeczownikiem oznacza <b>„cały” (整个儿), „wszystek” (全) lub „pełny” (满)</b>. Często łączy się z przysłówkiem <b>都</b> w dalszej części zdania, podkreślając całościowy zasięg.</td>
+        <td class="col-examples"><ul><li><b>一路</b>上都能闻到烤肉香。 <i>(Przez całą drogę czuć zapach pieczonego mięsa.)</i></li><li>去年<b>一冬</b>都没下雪，真奇怪。 <i>(W zeszłym roku przez całą zimę nie spadł śnieg, to naprawdę dziwne.)</i></li><li><b>一屋子</b>的人都笑了起来。 <i>(Cały pokój ludzi wybuchnął śmiechem.)</i></li><li><b>一夜</b>大风，就把花儿吹得不成样子了。 <i>(Przez całą noc wiał silny wiatr i zupełnie zniszczył kwiaty.)</i></li><li>我<b>一夏天</b>都是在中国度过的。 <i>(Całe lato spędziłem w Chinach.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">4</td>
+        <td class="col-struct"><b>不知（道）……多少 / 多（么）……</b><br><span class='pinyin'>(bù zhī(dào)... duōshao / duō(me)...)</span></td>
+        <td class="col-usage">Konstrukcja używana do podkreślenia <b>bardzo dużej ilości</b> (z <i>多少</i> – „nie wiadomo ile...”) lub <b>bardzo wysokiego stopnia cechy</b> (z <i>多/多么</i> – „nie wiadomo jak bardzo...”). Nadaje wypowiedzi emocjonalny, wykrzyknikowy charakter.<br><b>Schemat:</b> <code>不知（道）+ (得) + 多少 + Rzeczownik</code> lub <code>不知（道）+ (得) + 多（么） + Przymiotnik/Czasownik</code></td>
+        <td class="col-examples"><ul><li>一天<b>不知</b>要从外地运来<b>多少</b>只羊，才能满足北京人的馋嘴呢！ <i>(Nie wiadomo ile owiec trzeba dziennie sprowadzać spoza miasta, żeby zaspokoić apetyt pekińczyków!)</i></li><li>我<b>不知（道）</b>给你打了<b>多少</b>次电话，你怎么不接呢？ <i>(Dzwoniłem do ciebie nie wiadomo ile razy, dlaczego nie odbierasz?)</i></li><li>他在国外留学，<b>不知（道）</b>得花他父母<b>多少</b>钱！ <i>(Studiuje za granicą – nie wiadomo ile pieniędzy rodziców musi to kosztować!)</i></li><li>要是他知道了这个消息，<b>不知（道）得多</b>高兴！ <i>(Gdyby dowiedział się o tej wiadomości, byłby nie wiadomo jak szczęśliwy!)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">5</td>
+        <td class="col-struct"><b>管 A 叫 B</b><br><span class='pinyin'>(guǎn A jiào B)</span></td>
+        <td class="col-usage">Potoczna struktura wyrażająca sposób nazywania kogoś lub czegoś („nazywać A mianem B”, „mówić na A: B”), gdzie <b>B</b> jest innym określeniem/nazwą odnoszącą się do <b>A</b>.<br><b>Schemat:</b> <code>Podmiot (S) + 管 + A + 叫 + B</code></td>
+        <td class="col-examples"><ul><li>北京人<b>管</b>一种绿皮红心儿的萝卜<b>叫</b>“心儿里美”。 <i>(Pekińczycy nazywają pewną rzodkiewkę o zielonej skórce i czerwonym środku „piękną w środku”.)</i></li><li>有的年轻人<b>管</b>父母<b>叫</b>老爸老妈。 <i>(Niektórzy młodzi ludzie mówią na rodziców „tatko i mamuśka”.)</i></li><li>中国人<b>管</b>计算机<b>叫</b>电脑。 <i>(Chińczycy nazywają komputer „diannao”.)</i></li><li>中国人<b>管</b>妻子的父亲<b>叫</b>岳父。 <i>(Chińczycy nazywają ojca żony „yuefu”.)</i></li><li>很多中国女人<b>管</b>自己的丈夫<b>叫</b>老公。 <i>(Wiele Chinek nazywa swojego męża „laogong”.)</i></li></ul></td>
+    </tr>
+    
+        <tr class="lesson-divider">
+            <td colspan="4">Lekcja 2 (第二课)</td>
+        </tr>
+        
+    <tr>
+        <td class="col-num">6</td>
+        <td class="col-struct"><b>想……就……</b><br><span class='pinyin'>(xiǎng... jiù...)</span></td>
+        <td class="col-usage">Struktura potoczna służąca do opisywania sytuacji, w której ktoś swobodnie realizuje swoje pragnienia lub zachcianki („robić to, na co ma się ochotę / w sposób niezależny”). Wskazuje na pełną autonomię działania.<br><b>Schemat:</b> <code>Podmiot + 想 + Czasownik/Sformułowanie + 就 + Czasownik/Sformułowanie</code></td>
+        <td class="col-examples"><ul><li>我<b>想</b>吃<b>就</b>吃，<b>想</b>喝<b>就</b>喝。 <i>(Jem, kiedy chcę, piję, kiedy mam ochotę.)</i></li><li><b>想</b>几点起床<b>就</b>几点起床。 <i>(Wstaję o tej godzinie, o której chcę.)</i></li><li><b>想</b>工作<b>就</b>工作，<b>想</b>休息<b>就</b>休息。 <i>(Kiedy chcę pracować, pracuję, kiedy chcę odpocząć, odpoczywam.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">7</td>
+        <td class="col-struct"><b>从……来看</b><br><span class='pinyin'>(cóng... lái kàn)</span></td>
+        <td class="col-usage">Służy do oceniania zagadnienia lub formułowania wniosków z określonej perspektywy/punktu widzenia („patrząc z perspektywy...”, „oceniając po...”). Nadaje wypowiedzi obiektywny, analityczny ton (客观、分析性). Używana w stylu formalnym (书面语), raportach czy wystąpieniach.<br><b>Schemat:</b> <code>从 + Perspektywa / Dane / Sytuacja + 来看</code><br><b>Częste połączenia:</b> <b>从表面来看</b> <i>(na pierwszy rzut oka)</i>, <b>从数据来看</b> <i>(patrząc na dane)</i>, <b>从目前的情况来看</b> <i>(patrząc z obecnej sytuacji)</i>, <b>从个人经验来看</b> <i>(z perspektywy osobistego doświadczenia)</i>.</td>
+        <td class="col-examples"><ul><li><b>从目前的情况来看</b>，我们可能需要改变计划。 <i>(Patrząc z obecnej sytuacji, być może będziemy musieli zmienić plany.)</i></li><li><b>从我的经验来看</b>，学汉语最难的是语调和语法。 <i>(Z mojego doświadczenia wynika, że w nauce chińskiego najtrudniejsza jest intonacja i gramatyka.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">8</td>
+        <td class="col-struct"><b>……再……不过了</b><br><span class='pinyin'>(...zài... búguò le)</span></td>
+        <td class="col-usage">Konstrukcja używana do podkreślenia <b>bezwzględnie najwyższego stopnia</b> cechy wyrażonej przymiotnikiem lub czasownikiem („bardziej ... już być nie może”, „idealnie”, „nie da się bardziej...”). Odpowiada znaczeniowo strukturze <i>再……也没有比这更……</i>.<br><b>Schemat:</b> <code>Podmiot + 再 + Przymiotnik / Czasownik + 不过了</code></td>
+        <td class="col-examples"><ul><li>考完试的感觉<b>再好不过了</b>。 <i>(Uczucie po egzaminie nie mogłoby być lepsze / jest po prostu wspaniałe.)</i></li><li>房租又不贵，真是<b>再合适不过了</b>。 <i>(Czynsz nie jest drogi, to po prostu idealny wybór.)</i></li><li>坐在阳光下喝茶，真是<b>再舒服不过了</b>。 <i>(Siedzenie na słońcu i picie herbaty jest tak przyjemne, jak to tylko możliwe.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">9</td>
+        <td class="col-struct"><b>况且</b><br><span class='pinyin'>(kuàngqiě)</span></td>
+        <td class="col-usage">Spójnik oznaczający <b>„poza tym”, „co więcej”, „ponadto”</b>. Wprowadza dodatkowy argument lub uzasadnienie wyjaśniające daną sytuację. W drugiej części zdania zazwyczaj towarzyszą mu partykuły <b>也</b> (<i>yě</i>), <b>还</b> (<i>hái</i>) lub <b>又</b> (<i>yòu</i>). Podobne w funkcji do <i>再说</i> (<i>zàishuō</i>).</td>
+        <td class="col-examples"><ul><li>外面下雨了，<b>况且</b>大家<b>也</b>都累了，明天再继续干吧。 <i>(Na dworze pada, poza tym wszyscy są zmęczeni, kontynuujmy pracę jutro.)</i></li><li>北京那么大，<b>况且</b>你<b>还</b>不知道他的地址，你怎么找啊？ <i>(Pekin jest taki duży, co więcej, nie znasz jego adresu, jak go znajdziesz?)</i></li><li>这套房子交通方便，附近有书店，<b>况且</b>房租<b>又</b>不贵，真是再合适不过了。 <i>(To mieszkanie jest dobrze skomunikowane, w pobliżu jest księgarnia, poza tym czynsz nie jest drogi, to idealny wybór.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">10</td>
+        <td class="col-struct"><b>在……看来</b><br><span class='pinyin'>(zài... kànlái)</span></td>
+        <td class="col-usage">Służy do przedstawiania <b>subiektywnej opinii lub punktu widzenia</b> konkretnej osoby lub grupy („zdaniem...”, „w opinii...”, „z punktu widzenia [danej osoby]”). Ma charakter subiektywny i opiniotwórczy (主观、观点性) oraz bardziej formalny ton niż zwykłe <i>认为</i> (<i>rènwéi</i>).<br><b>Schemat:</b> <code>在 + Osoba / Grupa + 看来</code></td>
+        <td class="col-examples"><ul><li><b>在我看来</b>，明天可能下雨。 <i>(Moim zdaniem jutro może padać.)</i></li><li><b>在很多人看来</b>，租房比买房好。 <i>(W opinii wielu ludzi wynajem jest lepszy niż kupno mieszkania.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">11</td>
+        <td class="col-struct">Przysłówek wzmacniający: <b>可</b><br><span class='pinyin'>(kě)</span></td>
+        <td class="col-usage">Przysłówek potoczny używany przed przymiotnikiem lub w nakazach/zakazach do silnego podkreślenia stopnia cechy lub emocji („doprawdy”, „naprawdę”).</td>
+        <td class="col-examples"><ul><li>他<b>可</b>好了！ <i>(On jest doprawdy przesympatyczny!)</i></li><li>这次旅行<b>可</b>好玩呢！ <i>(Ta wycieczka była naprawdę super!)</i></li><li><b>可</b>别说这句话。 <i>(Pod żadnym pozorem tego nie mów.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">12</td>
+        <td class="col-struct"><b>不/没怎么</b><br><span class='pinyin'>(bù/méi zěnme)</span></td>
+        <td class="col-usage">Wyrażenie oznaczające <b>„niezbyt”, „nie za bardzo”</b>.</td>
+        <td class="col-examples"><ul><li>他受伤了，但<b>不怎么</b>严重。 <i>(Został ranny, ale niezbyt poważnie.)</i></li><li>他们<b>不怎么</b>与邻居交往。 <i>(Rzadko/niezbyt utrzymują kontakty z sąsiadami.)</i></li></ul></td>
+    </tr>
+    
+        <tr class="lesson-divider">
+            <td colspan="4">Lekcja 3 (第三课)</td>
+        </tr>
+        
+    <tr>
+        <td class="col-num">13</td>
+        <td class="col-struct"><b>说V就V</b><br><span class='pinyin'>(shuō [V] jiù [V])</span></td>
+        <td class="col-usage">Potoczna struktura (口语格式) wyrażająca, że dana czynność lub zmiana cechy/stanu następuje <b>bardzo szybko, natychmiastowo lub bez wcześniejszego zapowiedzenia</b> („robić coś od razu / z dnia na dzień / w mgnieniu oka”). W miejscu <i>V</i> stawia się ten sam czasownik, frazę czasownikową lub przymiotnik.</td>
+        <td class="col-examples"><ul><li>你怎么<b>说走就走</b>啊？ <i>(Dlaczego odchodzisz tak nagle / bez uprzedzenia?)</i></li><li>这天气<b>说变就变</b>。 <i>(Ta pogoda zmienia się w mgnieniu oka.)</i></li><li>挺好的工作，一点儿都不珍惜，<b>说不干就不干</b>了。 <i>(Taka dobra praca, wcale jej nie szanuje, po prostu z dnia na dzień złożył rezygnację.)</i></li><li>天气<b>说热就热</b>了。 <i>(Robi się gorąco ni stąd, ni zowąd.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">14</td>
+        <td class="col-struct"><b>直到……为止</b><br><span class='pinyin'>(zhídào... wéizhǐ)</span></td>
+        <td class="col-usage">Wskazuje, że dany ruch, działanie lub stan trwa nieprzerwanie i kończy się dopiero w określonym momencie czasowym („aż do...”, „dopóki... [nie]”).<br><b>Schemat:</b> <code>直到 + Czas / Punkt końcowy + 为止</code></td>
+        <td class="col-examples"><ul><li>他们每天都要练习十几个小时，<b>直到</b>跑不动<b>为止</b>。 <i>(Trenują po kilkanaście godzin dziennie, aż nie mają siły biegać.)</i></li><li><b>直到</b>目前<b>为止</b>，我们没有他的任何信息。 <i>(Aż do chwili obecnej nie mamy o nim żadnych informacji.)</i></li><li>他反复修改文章，<b>直到</b>满意<b>为止</b>。 <i>(Poprawiał artykuł raz za razem, dopóki nie był zadowolony.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">15</td>
+        <td class="col-struct"><b>……，好……</b><br><span class='pinyin'>(..., hǎo...)</span></td>
+        <td class="col-usage">Potoczna konstrukcja łącząca zdania, w której <b>好</b> wprowadza drugie zdanie składowe i oznacza <b>pozytywny cel, intencję lub powód</b> działania z pierwszej części zdania („żeby...”, „aby...”, „po to, by...”).<br><b>Schemat:</b> <code>Zdanie A (działanie) + ，好 + Zdanie B (pozytywny cel/skutek)</code></td>
+        <td class="col-examples"><ul><li>我要带爸爸妈妈去那家饭馆，<b>好</b>让他们尝尝真正的中国菜。 <i>(Chcę zabrać rodziców do tej restauracji, żeby spróbowali prawdziwej chińskiej kuchni.)</i></li><li>我也很想买套大房子，<b>好</b>让全家人住得舒服些。 <i>(Chciałbym kupić duże mieszkanie, aby całej rodzinie żyło się wygodniej.)</i></li><li>请您留个电话，到时候我们<b>好</b>通知您。 <i>(Proszę zostawić numer, żebyśmy mogli Pana/Panią zawiadomić.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">16</td>
+        <td class="col-struct"><b>再……，就……</b><br><span class='pinyin'>(zài..., jiù...)</span></td>
+        <td class="col-usage">Konstrukcja wyrażająca warunek hipotetyczny (假设). <b>再</b> oznacza kontynuację lub powtórzenie stanu/czynności („jeśli nadal...”), a <b>就</b> wprowadza przewidywalny, konsekwentny rezultat. Często występuje w wariancie przeczącym <b>再不……，就……</b> („jeśli zaraz/nadal nie... to...”).</td>
+        <td class="col-examples"><ul><li>你<b>再不</b>注意身体，<b>就</b>得住院了。 <i>(Jeśli nadal nie będziesz dbać o zdrowie, będziesz musiał iść do szpitala.)</i></li><li><b>再不</b>走，我们开会<b>就</b>要迟到了。 <i>(Jeśli zaraz nie wyjdziemy, spóźnimy się na zebranie.)</i></li><li>你<b>再</b>哭，小朋友们<b>就</b>不跟你玩儿了。 <i>(Jeśli będziesz dalej płakać, dzieci nie będą się z tobą bawić.)</i></li><li>火车快开了，<b>再不</b>检票<b>就</b>来不及了。 <i>(Pociąg zaraz odjedzie, jeśli zaraz nie przejdziemy kontroli, będzie za późno.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">17</td>
+        <td class="col-struct"><b>只不过（是）……而已</b><br><span class='pinyin'>(zhǐbuò (shì)... ér'yǐ)</span></td>
+        <td class="col-usage">Konstrukcja oznaczająca <b>„to tylko...”, „to jedynie...”, „nic ponadto...”</b>. Służy do łagodzenia znaczenia sytuacji, podkreślając, że nie jest ona skomplikowana ani nadzwyczajna. W języku mówionym końcowe <i>而已</i> można zastąpić słowem <i>罢了</i> (<i>bàle</i>).</td>
+        <td class="col-examples"><ul><li>两个队伍都有进球的机会，<b>只不过</b>我们队运气更好<b>而已</b>。 <i>(Obie drużyny miały szansę na bramkę, po prostu nasza miała więcej szczęścia.)</i></li><li>那<b>只不过</b>是他想象的故事<b>而已</b>，现实中根本没有。 <i>(To jedynie wymyślona przez niego historia, w rzeczywistości nie istnieje.)</i></li><li>你别生气，她<b>只不过</b>开个玩笑<b>罢了</b>。 <i>(Nie gniewaj się, ona tylko żartowała.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">18</td>
+        <td class="col-struct"><b>好不容易</b><br><span class='pinyin'>(hǎo bù róngyì)</span></td>
+        <td class="col-usage">Przysłówek oznaczający <b>„z wielkim trudem”, „niełatwo”</b>. Występuje bezpośrednio przed czasownikiem i wskazuje, że osiągnięcie danego celu wymagało sporego wysiłku i pokonania trudności.</td>
+        <td class="col-examples"><ul><li>她<b>好不容易</b>才忍住了笑。 <i>(Z wielkim trudem powstrzymała śmiech.)</i></li><li>我结结巴巴，<b>好不容易</b>说了一句。 <i>(Jąkałem się i z trudnością wykrztusiłem choć jedno zdanie.)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">19</td>
+        <td class="col-struct"><b>在眼里还有……吗？</b><br><span class='pinyin'>(zài yǎn lǐ hái yǒu... ma?)</span></td>
+        <td class="col-usage">Potoczne wyrażenie retoryczne oznaczające: <b>„Czy ty jeszcze szanujesz...? / Czy ty w ogóle bierzesz pod uwagę...?”</b>.</td>
+        <td class="col-examples"><ul><li>你<b>在眼里还有</b>对手<b>吗</b>？ <i>(Czy ty w ogóle szanujesz swoich przeciwników?)</i></li><li>你<b>在眼里还有</b>你朋友<b>吗</b>？ <i>(Czy ty w ogóle myślisz o swoim przyjacielu?)</i></li></ul></td>
+    </tr>
+    
+        <tr class="lesson-divider">
+            <td colspan="4">Porównania leksykalne</td>
+        </tr>
+        
+    <tr>
+        <td class="col-num">20</td>
+        <td class="col-struct"><b>居然</b> <span class='pinyin'>(jūrán)</span> vs <b>竟然</b> <span class='pinyin'>(jìngrán)</span></td>
+        <td class="col-usage">Oba słowa oznaczają zaskoczenie („o dziwo”, „niespodziewanie”). <b>居然</b> występuje głównie w języku pisanym (书面语), zaś <b>竟然</b> zarówno w pisanym, jak i mówionym (i może być skrócone do <i>竟</i>). <b>居然</b> rzadko może wystąpić przed podmiotem, podczas gdy <b>竟然</b> w żadnym wypadku.</td>
+        <td class="col-examples">— (różnica rejestru oraz pozycji względem podmiotu)</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">21</td>
+        <td class="col-struct"><b>仍旧</b> <span class='pinyin'>(réngjiù)</span> vs <b>仍然</b> <span class='pinyin'>(réngrán)</span></td>
+        <td class="col-usage">Oba oznaczają „wciąż”, „nadal”. <b>仍旧</b> przynależy do języka pisanego (书面语) i może występować w roli czasownika/orzeczenia, podczas gdy <b>仍然</b> występuje wyłącznie jako przysłówek.</td>
+        <td class="col-examples"><ul><li>体力<b>仍旧</b> <i>(siły fizyczne pozostają bez zmian – użycie orzecznikowe)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">22</td>
+        <td class="col-struct"><b>继续</b> <span class='pinyin'>(jìxù)</span> vs <b>持续</b> <span class='pinyin'>(chíxù)</span></td>
+        <td class="col-usage"><b>持续</b> stosuje się do obiektywnych, zazwyczaj niezależnych od człowieka stanów i zjawisk (np. deszcz, rozwój gospodarczy). <b>继续</b> odnosi się do celowych czynności ludzkich wznawianych po przerwie.</td>
+        <td class="col-examples">— (zjawiska ciągłe vs celowe działania po przerwie)</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">23</td>
+        <td class="col-struct"><b>坚决</b> <span class='pinyin'>(jiānjué)</span> vs <b>坚强</b> <span class='pinyin'>(jiānqiáng)</span></td>
+        <td class="col-usage"><b>坚决</b> określa zdecydowane stanowisko, postawę lub działanie. <b>坚强</b> odnosi się do siły charakteru, woli lub psychiki w obliczu przeciwności losu.</td>
+        <td class="col-examples"><ul><li><b>坚决</b>反对 <i>(zdecydowanie sprzeciwiać się)</i></li><li><b>坚强</b>的意志 <i>(silna wola)</i></li></ul></td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">24</td>
+        <td class="col-struct"><b>特意</b> <span class='pinyin'>(tèyì)</span> vs <b>故意</b> <span class='pinyin'>(gùyì)</span></td>
+        <td class="col-usage"><b>特意</b> oznacza pozytywne, życzliwe zaangażowanie („specjalnie z myślą o kimś”). <b>故意</b> oznacza celowe, często nieżyczliwe działanie („umyślnie / na złość”).</td>
+        <td class="col-examples">— (intencja życzliwa vs celowe działanie na przekór)</td>
+    </tr>
+    
+    <tr>
+        <td class="col-num">25</td>
+        <td class="col-struct"><b>安静</b> <span class='pinyin'>(ānjìng)</span> vs <b>沉默</b> <span class='pinyin'>(chénmò)</span></td>
+        <td class="col-usage"><b>安静</b> odnosi się do ciszy w otoczeniu, zachowania lub spokoju. <b>沉默</b> odnosi się do milczenia osoby, wstrzymywania się od głosu i niesie bardziej ponury, poważny ton.</td>
+        <td class="col-examples">— (cisza otoczenia/spokój vs milczenie osoby)</td>
+    </tr>
+    
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section-header">
+            <h2>Tekst dodatkowy i tłumaczenie</h2>
+            <p>Krótka wypowiedź podsumowująca kluczowe konstrukcje i słownictwo z lekcji.</p>
+        </div>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 50%;">Tekst chiński</th>
+                        <th style="width: 50%;">Tłumaczenie polskie</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-zh" style="width: 50%; line-height: 1.8;">
+                            <b>在我看来</b>，租房时最重要的是交通和周围的<b>配套设施</b>。如果房子离地铁站很近，<b>不知</b>每天能省下<b>多少</b>时间，生活也会变得<b>不知多么</b>轻松。<b>况且</b>，如果<b>小区</b>附近有超市和饭馆，房租又不贵，那真是<b>再合适不过了</b>。另外，租房比买房更加灵活，要是工作变动了，<b>说搬就搬</b>，非常方便。所以，这些是我在租房时最看重的<b>条件</b>。
+                        </td>
+                        <td class="col-pl" style="width: 50%; line-height: 1.8; font-weight: 400;">
+                            <b>Moim zdaniem</b> przy wynajmie mieszkania najważniejsze są komunikacja oraz okoliczna <b>infrastruktura towarzysząca</b>. Jeśli mieszkanie jest bardzo blisko stacji metra, <b>nie wiadomo ile</b> czasu można codziennie zaoszczędzić, a życie staje się <b>nie wiadomo jak</b> lekkie i wygodne. <b>Poza tym</b>, jeśli w pobliżu <b>osiedla</b> są supermarkety i restauracje, a czynsz nie jest drogi, to jest to po prostu <b>idealny wybór (nie mogłoby być bardziej odpowiednie)</b>. Co więcej, wynajem mieszkania jest bardziej elastyczny niż kupno – jeśli zmieni się praca, <b>wyprowadzasz się od razu (z dnia na dzień)</b>, co jest niezwykle wygodne. Dlatego właśnie te <b>warunki</b> cenię najbardziej przy wynajmie mieszkania.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <footer>
+            Opracowanie na podstawie materiałów: Powtórzenie 1-3 (26-27), słownictwa 1-3 oraz podręcznika i prezentacji z Lekcji 1, 2 i 3.
+        </footer>
+    </div>
+</body>
+</html>
