@@ -220,13 +220,138 @@
             header, .section-header { padding: 1.25rem; }
             td, th { padding: 0.85rem; }
         }
+
+        /* Style dla sekcji losowania zdań (fiszki) */
+        .flashcard-section {
+            padding: 2rem 2.5rem;
+            background-color: #ffffff;
+        }
+        .flashcard-controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+        .btn {
+            padding: 0.65rem 1.25rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .btn-primary {
+            background-color: var(--primary);
+            color: #ffffff;
+        }
+        .btn-primary:hover {
+            background-color: #0f172a;
+        }
+        .btn-accent {
+            background-color: var(--accent);
+            color: #ffffff;
+        }
+        .btn-accent:hover {
+            background-color: #991b1b;
+        }
+        .btn-outline {
+            background-color: #f1f5f9;
+            color: var(--primary);
+            border: 1px solid #cbd5e1;
+        }
+        .btn-outline:hover {
+            background-color: #e2e8f0;
+        }
+        .mode-select {
+            padding: 0.6rem 0.9rem;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            font-size: 0.92rem;
+            color: var(--primary);
+            background-color: #f8fafc;
+            outline: none;
+        }
+        .flashcard-box {
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background-color: #f8fafc;
+            padding: 1.75rem 2rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+        }
+        .flashcard-badge {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--text-muted);
+            margin-bottom: 0.6rem;
+        }
+        .flashcard-question {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #0f172a;
+            margin-bottom: 1.25rem;
+            line-height: 1.6;
+        }
+        .flashcard-question b {
+            color: var(--accent);
+            background-color: var(--accent-soft);
+            padding: 0 4px;
+            border-radius: 4px;
+        }
+        .flashcard-answer {
+            display: none;
+            margin-top: 1.25rem;
+            padding-top: 1.25rem;
+            border-top: 2px dashed #cbd5e1;
+        }
+        .flashcard-answer.visible {
+            display: block;
+            animation: fadeIn 0.2s ease-in-out;
+        }
+        .answer-main {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #0f172a;
+            margin-bottom: 0.85rem;
+        }
+        .answer-main b {
+            color: var(--accent);
+            background-color: var(--accent-soft);
+            padding: 0 4px;
+            border-radius: 4px;
+        }
+        .answer-details {
+            font-size: 0.93rem;
+            color: var(--text);
+            background: #ffffff;
+            padding: 0.9rem 1.1rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+        .answer-details p {
+            margin: 0.35rem 0;
+        }
+        .answer-details b {
+            color: var(--primary);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
     </style>
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>1-3 ZDANIA DZIEKUJE PANIE GEMINI</h1>
-            <p>OHHH MUSZE KONSUMOWAV VIBECODED GOWNO OHHH PRRUT OJOJOJOJO</p>
+            <h1>Powtórzenie 1–3: Tłumaczenia, Konstrukcje Językowe i Słownictwo</h1>
+            <p>Zestawienie zdań polskich i chińskich wraz z analizą gramatyczną, słownictwem z listy lekcyjnej oraz kompendium konstrukcji z Lekcji 1, 2 i 3.</p>
         </header>
         <div class="table-wrapper">
             <table>
@@ -511,7 +636,7 @@
 
         <div class="section-header">
             <h2>Kompendium konstrukcji językowych i porównań (Lekcja 1, 2 i 3)</h2>
-            <p>A SWISTAK SIEDZI I TRZEPIE KONIA</p>
+            <p>Szczegółowe zestawienie wzorców gramatycznych, sposobów użycia oraz przykładów z materiałów lekcyjnych.</p>
         </div>
         <div class="table-wrapper">
             <table>
@@ -722,7 +847,7 @@
 
         <div class="section-header">
             <h2>Tekst dodatkowy i tłumaczenie</h2>
-            <p>HEHEHEHEHEEHEE HEEHEHEH GOWNO</p>
+            <p>Krótka wypowiedź podsumowująca kluczowe konstrukcje i słownictwo z lekcji.</p>
         </div>
         <div class="table-wrapper">
             <table>
@@ -745,8 +870,102 @@
             </table>
         </div>
 
+
+        <div class="section-header">
+            <h2>Trening i losowanie zdań (Fiszki)</h2>
+            <p>Wylosuj dowolne zdanie z powyższej tabeli, spróbuj je przetłumaczyć w myślach, a następnie odkryj znaczenie i analizę.</p>
+        </div>
+        <div class="flashcard-section">
+            <div class="flashcard-controls">
+                <button type="button" class="btn btn-primary" onclick="drawRandomSentence()">🎲 Losuj kolejne zdanie</button>
+                <button type="button" class="btn btn-accent" id="revealBtn" onclick="toggleAnswer()">👁️ Odkryj znaczenie</button>
+                <select id="directionSelect" class="mode-select" onchange="drawRandomSentence()">
+                    <option value="zh-to-pl">Kierunek: Chiński → Polski</option>
+                    <option value="pl-to-zh">Kierunek: Polski → Chiński</option>
+                </select>
+            </div>
+
+            <div class="flashcard-box">
+                <div class="flashcard-badge" id="cardBadge">Zdanie #1</div>
+                <div class="flashcard-question" id="cardQuestion"></div>
+
+                <div class="flashcard-answer" id="cardAnswer">
+                    <div class="answer-main" id="answerTranslation"></div>
+                    <div class="answer-details">
+                        <p id="answerGrammar"></p>
+                        <p id="answerVocab"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            let sentencesPool = [];
+            let currentIdx = -1;
+
+            function initSentencesPool() {
+                const firstTable = document.querySelector(".table-wrapper table tbody");
+                const rows = firstTable.querySelectorAll("tr");
+                sentencesPool = Array.from(rows).map(row => {
+                    const cells = row.querySelectorAll("td");
+                    return {
+                        num: cells[0].innerText.trim(),
+                        pl: cells[1].innerHTML.trim(),
+                        zh: cells[2].innerHTML.trim(),
+                        grammar: cells[3].innerHTML.trim(),
+                        vocab: cells[4].innerHTML.trim()
+                    };
+                });
+            }
+
+            function drawRandomSentence() {
+                if (sentencesPool.length === 0) initSentencesPool();
+                let nextIdx;
+                do {
+                    nextIdx = Math.floor(Math.random() * sentencesPool.length);
+                } while (nextIdx === currentIdx && sentencesPool.length > 1);
+
+                currentIdx = nextIdx;
+                const item = sentencesPool[currentIdx];
+                const direction = document.getElementById("directionSelect").value;
+
+                const answerEl = document.getElementById("cardAnswer");
+                const revealBtn = document.getElementById("revealBtn");
+                answerEl.classList.remove("visible");
+                revealBtn.innerHTML = "👁️ Odkryj znaczenie";
+
+                document.getElementById("cardBadge").innerText = `Wylosowano zdanie #${item.num} z ${sentencesPool.length}`;
+
+                if (direction === "zh-to-pl") {
+                    document.getElementById("cardQuestion").innerHTML = item.zh;
+                    document.getElementById("answerTranslation").innerHTML = `<span style="color:#64748b;font-size:0.85rem;display:block;">Tłumaczenie polskie:</span>${item.pl}`;
+                } else {
+                    document.getElementById("cardQuestion").innerHTML = item.pl;
+                    document.getElementById("answerTranslation").innerHTML = `<span style="color:#64748b;font-size:0.85rem;display:block;">Tłumaczenie chińskie:</span>${item.zh}`;
+                }
+
+                document.getElementById("answerGrammar").innerHTML = `<strong>Konstrukcje:</strong> ${item.grammar}`;
+                document.getElementById("answerVocab").innerHTML = `<strong>Słownictwo:</strong> ${item.vocab}`;
+            }
+
+            function toggleAnswer() {
+                const answerEl = document.getElementById("cardAnswer");
+                const revealBtn = document.getElementById("revealBtn");
+                if (answerEl.classList.contains("visible")) {
+                    answerEl.classList.remove("visible");
+                    revealBtn.innerHTML = "👁️ Odkryj znaczenie";
+                } else {
+                    answerEl.classList.add("visible");
+                    revealBtn.innerHTML = "🙈 Ukryj znaczenie";
+                }
+            }
+
+            document.addEventListener("DOMContentLoaded", drawRandomSentence);
+        </script>
+
         <footer>
-GOWNO SRAKA        </footer>
+            Opracowanie na podstawie materiałów: Powtórzenie 1-3 (26-27), słownictwa 1-3 oraz podręcznika i prezentacji z Lekcji 1, 2 i 3.
+        </footer>
     </div>
 </body>
 </html>
