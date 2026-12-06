@@ -4,69 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Powtórzenie 1–3: Tłumaczenia, Konstrukcje Gramatyczne i Słownictwo</title>
-    <style>
-        :root {
-            --primary: #1e293b;
-            --accent: #b91c1c;
-            --accent-soft: #fef2f2;
-            --bg: #f8fafc;
-            --card-bg: #ffffff;
-            --border: #e2e8f0;
-            --text: #334155;
-            --text-muted: #64748b;
-        }
-        * {
-            box-sizing: border-box;
-        }
+        <style>
         body {
-            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            margin: 0;
-            padding: 2rem 1.5rem;
-            line-height: 1.6;
+            font-family: "Times New Roman", Times, "Songti SC", "SimSun", serif;
+            font-size: 16px;
+            line-height: 1.5;
+            color: #000000;
+            background-color: #ffffff;
+            margin: 20px;
         }
         .container {
-            max-width: 1440px;
-            margin: 0 auto 2.5rem auto;
-            background: var(--card-bg);
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-            overflow: hidden;
-            border: 1px solid var(--border);
+            max-width: 1200px;
+            margin: 0 auto;
         }
-        header {
-            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
-            color: #ffffff;
-            padding: 2rem 2.5rem;
-            border-bottom: 4px solid var(--accent);
+        header, .section-header {
+            margin-top: 30px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #000000;
+            padding-bottom: 5px;
         }
-        header h1 {
-            margin: 0 0 0.5rem 0;
-            font-size: 1.75rem;
-            font-weight: 700;
-            letter-spacing: -0.01em;
+        h1 {
+            font-size: 24px;
+            margin: 0 0 5px 0;
         }
-        header p {
-            margin: 0;
-            color: #cbd5e1;
-            font-size: 0.98rem;
+        h2 {
+            font-size: 20px;
+            margin: 0 0 5px 0;
         }
-        .section-header {
-            background: #f1f5f9;
-            padding: 1.25rem 2.5rem;
-            border-bottom: 2px solid var(--border);
-            border-top: 4px solid var(--primary);
-        }
-        .section-header h2 {
-            margin: 0 0 0.25rem 0;
-            font-size: 1.4rem;
-            color: var(--primary);
-        }
-        .section-header p {
-            margin: 0;
-            font-size: 0.92rem;
-            color: var(--text-muted);
+        p {
+            margin: 0 0 10px 0;
         }
         .table-wrapper {
             overflow-x: auto;
@@ -74,276 +40,131 @@
         table {
             width: 100%;
             border-collapse: collapse;
+            margin-bottom: 20px;
             text-align: left;
-            font-size: 0.95rem;
         }
-        thead th {
-            background-color: #f8fafc;
-            color: var(--primary);
-            font-weight: 700;
-            padding: 1rem 1.2rem;
-            border-bottom: 2px solid #cbd5e1;
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
-        tbody tr {
-            border-bottom: 1px solid var(--border);
-            transition: background-color 0.15s ease;
-        }
-        tbody tr:nth-child(even) {
-            background-color: #fcfdfe;
-        }
-        tbody tr:hover {
-            background-color: #f1f5f9;
-        }
-        td {
-            padding: 1.1rem 1.2rem;
+        th, td {
+            border: 1px solid #000000;
+            padding: 8px;
             vertical-align: top;
         }
+        th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+        }
         .col-num {
-            width: 45px;
-            font-weight: 700;
-            color: var(--text-muted);
+            width: 40px;
             text-align: center;
         }
         .col-pl {
             width: 23%;
-            font-weight: 500;
-            color: #1e293b;
         }
         .col-zh {
             width: 25%;
-            font-size: 1.08rem;
-            color: #0f172a;
-        }
-        .col-zh b {
-            color: var(--accent);
-            background-color: var(--accent-soft);
-            padding: 0 3px;
-            border-radius: 4px;
-            font-weight: 700;
+            font-size: 17px;
         }
         .col-grammar {
             width: 26%;
-            font-size: 0.92rem;
-        }
-        .col-grammar b {
-            color: #0f172a;
-            font-weight: 700;
         }
         .col-vocab {
             width: 26%;
-            font-size: 0.92rem;
         }
-        .col-vocab b {
-            color: var(--accent);
-            font-weight: 700;
-        }
-        /* Style dla dolnej tabeli konstrukcji */
         .lesson-divider td {
-            background-color: #1e293b;
-            color: #ffffff;
-            font-weight: 700;
-            font-size: 1.05rem;
-            padding: 0.8rem 1.2rem;
-            letter-spacing: 0.02em;
+            background-color: #e6e6e6;
+            color: #000000;
+            font-weight: bold;
+            font-size: 17px;
+            padding: 8px;
         }
         .col-struct {
             width: 22%;
-            font-size: 1.06rem;
-            color: #0f172a;
-        }
-        .col-struct b {
-            color: var(--accent);
-            background-color: var(--accent-soft);
-            padding: 1px 5px;
-            border-radius: 4px;
-            font-weight: 700;
+            font-size: 17px;
         }
         .pinyin {
             display: inline-block;
-            margin-top: 4px;
-            font-size: 0.88rem;
-            color: var(--text-muted);
+            margin-top: 2px;
             font-style: italic;
         }
         .col-usage {
             width: 38%;
-            font-size: 0.93rem;
-        }
-        .col-usage b {
-            color: #0f172a;
         }
         .col-usage code {
-            background-color: #f1f5f9;
-            border: 1px solid #cbd5e1;
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-family: Consolas, Monaco, 'Courier New', monospace;
-            font-size: 0.86rem;
-            color: #1e293b;
+            font-family: "Courier New", Courier, monospace;
+            font-size: 14px;
+            background-color: #f4f4f4;
+            padding: 1px 4px;
+            border: 1px solid #cccccc;
             display: inline-block;
-            margin: 3px 0;
+            margin: 2px 0;
         }
         .col-examples {
             width: 40%;
-            font-size: 0.94rem;
         }
         .col-examples ul {
             margin: 0;
-            padding-left: 1.2rem;
+            padding-left: 20px;
         }
         .col-examples li {
-            margin-bottom: 0.45rem;
+            margin-bottom: 4px;
         }
         .col-examples li:last-child {
             margin-bottom: 0;
         }
-        .col-examples b {
-            color: var(--accent);
-            font-weight: 700;
-        }
-        .col-examples i {
-            color: var(--text-muted);
-        }
-        footer {
-            padding: 1.25rem 2.5rem;
-            background: #f8fafc;
-            border-top: 1px solid var(--border);
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            text-align: right;
-        }
-        @media (max-width: 900px) {
-            body { padding: 0.75rem; }
-            header, .section-header { padding: 1.25rem; }
-            td, th { padding: 0.85rem; }
-        }
-
-        /* Style dla sekcji losowania zdań (fiszki) */
         .flashcard-section {
-            padding: 2rem 2.5rem;
-            background-color: #ffffff;
+            margin-top: 15px;
+            margin-bottom: 30px;
         }
         .flashcard-controls {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.75rem;
-            align-items: center;
-            margin-bottom: 1.5rem;
+            margin-bottom: 15px;
         }
-        .btn {
-            padding: 0.65rem 1.25rem;
-            border: none;
-            border-radius: 8px;
-            font-size: 0.95rem;
-            font-weight: 600;
+        .btn, .mode-select, button, select {
+            font-family: "Times New Roman", Times, serif;
+            font-size: 15px;
+            padding: 5px 10px;
+            margin-right: 5px;
             cursor: pointer;
-            transition: all 0.15s ease;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
+            background-color: #f4f4f4;
+            color: #000000;
+            border: 1px solid #000000;
         }
-        .btn-primary {
-            background-color: var(--primary);
-            color: #ffffff;
-        }
-        .btn-primary:hover {
-            background-color: #0f172a;
-        }
-        .btn-accent {
-            background-color: var(--accent);
-            color: #ffffff;
-        }
-        .btn-accent:hover {
-            background-color: #991b1b;
-        }
-        .btn-outline {
-            background-color: #f1f5f9;
-            color: var(--primary);
-            border: 1px solid #cbd5e1;
-        }
-        .btn-outline:hover {
-            background-color: #e2e8f0;
-        }
-        .mode-select {
-            padding: 0.6rem 0.9rem;
-            border-radius: 8px;
-            border: 1px solid #cbd5e1;
-            font-size: 0.92rem;
-            color: var(--primary);
-            background-color: #f8fafc;
-            outline: none;
+        .btn:hover, button:hover {
+            background-color: #e2e2e2;
         }
         .flashcard-box {
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            background-color: #f8fafc;
-            padding: 1.75rem 2rem;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+            border: 1px solid #000000;
+            padding: 15px;
         }
         .flashcard-badge {
-            display: inline-block;
-            font-size: 0.8rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-            color: var(--text-muted);
-            margin-bottom: 0.6rem;
+            font-size: 13px;
+            margin-bottom: 8px;
         }
         .flashcard-question {
-            font-size: 1.3rem;
-            font-weight: 600;
-            color: #0f172a;
-            margin-bottom: 1.25rem;
-            line-height: 1.6;
-        }
-        .flashcard-question b {
-            color: var(--accent);
-            background-color: var(--accent-soft);
-            padding: 0 4px;
-            border-radius: 4px;
+            font-size: 19px;
+            font-weight: bold;
+            margin-bottom: 10px;
         }
         .flashcard-answer {
             display: none;
-            margin-top: 1.25rem;
-            padding-top: 1.25rem;
-            border-top: 2px dashed #cbd5e1;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid #000000;
         }
         .flashcard-answer.visible {
             display: block;
-            animation: fadeIn 0.2s ease-in-out;
         }
         .answer-main {
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: #0f172a;
-            margin-bottom: 0.85rem;
-        }
-        .answer-main b {
-            color: var(--accent);
-            background-color: var(--accent-soft);
-            padding: 0 4px;
-            border-radius: 4px;
-        }
-        .answer-details {
-            font-size: 0.93rem;
-            color: var(--text);
-            background: #ffffff;
-            padding: 0.9rem 1.1rem;
-            border-radius: 8px;
-            border: 1px solid var(--border);
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
         }
         .answer-details p {
-            margin: 0.35rem 0;
+            margin: 4px 0;
         }
-        .answer-details b {
-            color: var(--primary);
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(-4px); }
-            to { opacity: 1; transform: translateY(0); }
+        footer {
+            margin-top: 30px;
+            padding-top: 10px;
+            border-top: 1px solid #000000;
+            font-size: 14px;
         }
     </style>
 </head>
@@ -351,7 +172,6 @@
     <div class="container">
         <header>
             <h1>Powtórzenie 1–3: Tłumaczenia, Konstrukcje Językowe i Słownictwo</h1>
-            <p>Zestawienie zdań polskich i chińskich wraz z analizą gramatyczną, słownictwem z listy lekcyjnej oraz kompendium konstrukcji z Lekcji 1, 2 i 3.</p>
         </header>
         <div class="table-wrapper">
             <table>
@@ -361,7 +181,7 @@
                         <th>Zdanie polskie</th>
                         <th>Tłumaczenie chińskie</th>
                         <th>Użyte konstrukcje językowe</th>
-                        <th>Kluczowe słownictwo (z listy .rtf i kontekstu)</th>
+                        <th>Kluczowe słownictwo</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -387,7 +207,7 @@
         <td class="col-pl">Mieszkałem w Szanghaju bardzo długo, tak jakby drzewo zapuściło korzenie.</td>
         <td class="col-zh">我在上海住<b>得</b>太久了，<b>仿佛</b>树生了根<b>一样</b>。</td>
         <td class="col-grammar">V + <b>得</b> + przymiotnik/przysłówek (dopełnienie stopnia: „mieszkać tak długo, że...”); <b>仿佛……一样</b> („jakby..., zupełnie jak...” – porównanie obrazowe).</td>
-        <td class="col-vocab"><b>仿佛</b> (fǎngfú – jakby, pozornie [z listy .rtf]), <b>生根</b> (shēnggēn – zapuścić korzenie).</td>
+        <td class="col-vocab"><b>仿佛</b> (fǎngfú – jakby, pozornie), <b>生根</b> (shēnggēn – zapuścić korzenie).</td>
     </tr>
     
     <tr>
@@ -395,7 +215,7 @@
         <td class="col-pl">Spędziłem połowę życia w niezwykle pięknym miejscu.</td>
         <td class="col-zh">我一半的人生<b>都是</b>在一个<b>格外</b>漂亮的地方<b>度过</b>的。</td>
         <td class="col-grammar">Konstrukcja <b>是……的</b> (uwydatnienie okolicznika miejsca – „właśnie w niezwykle pięknym miejscu”); <b>度过</b> jako czasownik przechodni dla czasu.</td>
-        <td class="col-vocab"><b>格外</b> (géwài – wyjątkowo, szczególnie [z listy .rtf]), <b>度过</b> (dùguò – spędzać czas [z listy .rtf]), <b>人生</b> (rénshēng – życie ludzkie).</td>
+        <td class="col-vocab"><b>格外</b> (géwài – wyjątkowo, szczególnie), <b>度过</b> (dùguò – spędzać czas), <b>人生</b> (rénshēng – życie ludzkie).</td>
     </tr>
     
     <tr>
@@ -411,7 +231,7 @@
         <td class="col-pl">[Aby] dostać się do centrum miasta trzeba pokonać tłoczne skrzyżowanie.</td>
         <td class="col-zh">到市中心要<b>经过</b>人山人海的十字路口。</td>
         <td class="col-grammar">Zdanie bezpodmiotowe wyrażające konieczność (<b>要</b> + V); <b>经过</b> jako czasownik przechodni („przechodzić/przejeżdżać przez”).</td>
-        <td class="col-vocab"><b>经过</b> (jīngguò – mijać, przechodzić przez [z listy .rtf]), <b>人山人海</b> (rénshān-rénhǎi – tłum ludzi / morze ludzi), <b>十字路口</b> (shízì lùkǒu – skrzyżowanie).</td>
+        <td class="col-vocab"><b>经过</b> (jīngguò – mijać, przechodzić przez), <b>人山人海</b> (rénshān-rénhǎi – tłum ludzi / morze ludzi), <b>十字路口</b> (shízì lùkǒu – skrzyżowanie).</td>
     </tr>
     
     <tr>
@@ -427,7 +247,7 @@
         <td class="col-pl">Grupa złych ludzi “załatwiła” (tzn. zniszczyła) instalacje w salonie piękności na chaos. (弄)</td>
         <td class="col-zh">一群坏人<b>把</b>美容院里面的设备<b>弄得乱七八糟</b>。</td>
         <td class="col-grammar">Konstrukcja <b>把</b> + O + <b>弄得</b> + dopełnienie stanu (<b>弄</b> oznacza ogólne doprowadzenie do jakiegoś stanu, często negatywnego); idiom (chengyu) w funkcji dopełnienia rezultatu.</td>
-        <td class="col-vocab"><b>美容院</b> (měiróngyuàn – salon kosmetyczny [z listy .rtf]), <b>设备</b> (shèbèi – instalacje, sprzęt), <b>乱七八糟</b> (luànqī-bāzāo – w kompletnym chaosie, do góry nogami).</td>
+        <td class="col-vocab"><b>美容院</b> (měiróngyuàn – salon kosmetyczny), <b>设备</b> (shèbèi – instalacje, sprzęt), <b>乱七八糟</b> (luànqī-bāzāo – w kompletnym chaosie, do góry nogami).</td>
     </tr>
     
     <tr>
@@ -443,7 +263,7 @@
         <td class="col-pl">Jeśli chodzi o jakość powietrza, jesień to dobra pora roku w Pekinie, bo powietrze jest wtedy wyjątkowo rześkie.</td>
         <td class="col-zh"><b>从</b>空气质量<b>来看</b>，北京的秋天是个好季节，因为这时候的空气<b>格外清新</b>。</td>
         <td class="col-grammar"><b>从……来看</b> („patrząc z perspektywy... / jeśli chodzi o...”); zdanie złożone przyczynowo-skutkowe z <b>因为</b>.</td>
-        <td class="col-vocab"><b>格外</b> (géwài – wyjątkowo [z listy .rtf]), <b>清新</b> (qīngxīn – świeży, rześki [z listy .rtf]), <b>季节</b> (jìjié – pora roku).</td>
+        <td class="col-vocab"><b>格外</b> (géwài – wyjątkowo), <b>清新</b> (qīngxīn – świeży, rześki), <b>季节</b> (jìjié – pora roku).</td>
     </tr>
     
     <tr>
@@ -451,7 +271,7 @@
         <td class="col-pl">Ostanio spadł pierwszy śnieg i widok za oknem jest wyjątkowo piękny.</td>
         <td class="col-zh">这几天下了初雪，窗外的景色<b>格外</b>美丽。</td>
         <td class="col-grammar">Aspekt dokonany z partykułą <b>了</b> po czasowniku (下了 – „spadł”); przydawka dzierżawcza/lokatywna z <b>的</b> (窗外的景色).</td>
-        <td class="col-vocab"><b>格外</b> (géwài – wyjątkowo, szczególnie [z listy .rtf]), <b>初雪</b> (chūxuě – pierwszy śnieg), <b>景色</b> (jǐngsè – widok, krajobraz).</td>
+        <td class="col-vocab"><b>格外</b> (géwài – wyjątkowo, szczególnie), <b>初雪</b> (chūxuě – pierwszy śnieg), <b>景色</b> (jǐngsè – widok, krajobraz).</td>
     </tr>
     
     <tr>
@@ -483,7 +303,7 @@
         <td class="col-pl">Przy przechodzeniu przez ulicę Wenjin poczułem zapach pieczonego mięsa.</td>
         <td class="col-zh"><b>经过</b>文津街<b>时</b>，我闻<b>到</b>烤肉的香味/烤肉味。</td>
         <td class="col-grammar"><b>(当)……时</b> („kiedy / podczas gdy...”); dopełnienie rezultatu <b>到</b> po czasowniku zmysłu (<b>闻到</b> – „poczuć zapach”).</td>
-        <td class="col-vocab"><b>经过</b> (jīngguò – przechodzić przez [z listy .rtf]), <b>烤</b> (kǎo – piec, opiekać [z listy .rtf]), <b>闻</b> (wén – wąchać, czuć zapach).</td>
+        <td class="col-vocab"><b>经过</b> (jīngguò – przechodzić przez), <b>烤</b> (kǎo – piec, opiekać), <b>闻</b> (wén – wąchać, czuć zapach).</td>
     </tr>
     
     <tr>
@@ -507,7 +327,7 @@
         <td class="col-pl">Według wielu osób, brak infrastruktury towarzyszącej w pobliżu mieszkania w ogóle nie jest problemem.</td>
         <td class="col-zh"><b>在</b>很多人<b>来看</b>，房子<b>周边</b>没有<b>配套设施根本</b>不是一个问题。</td>
         <td class="col-grammar"><b>在 + osoba + 来看</b> (lub <b>看来</b> – „w opinii kogoś / według kogoś”); kategoryczne zaprzeczenie <b>根本 + 不/没</b> („w ogóle nie”).</td>
-        <td class="col-vocab"><b>周边</b> (zhōubiān – okolica, otoczenie [z listy .rtf]), <b>配套</b> (pèitào – tworzyć komplet [z listy .rtf]), <b>设施</b> (shèshī – infrastruktura, udogodnienia [z listy .rtf]), <b>根本</b> (gēnběn – wcale, zupełnie [z listy .rtf]).</td>
+        <td class="col-vocab"><b>周边</b> (zhōubiān – okolica, otoczenie), <b>配套</b> (pèitào – tworzyć komplet), <b>设施</b> (shèshī – infrastruktura, udogodnienia), <b>根本</b> (gēnběn – wcale, zupełnie).</td>
     </tr>
     
     <tr>
@@ -515,7 +335,7 @@
         <td class="col-pl">Poczułem się dumny z powodu mojego młodszego brata – w końcu zaczął remontować swój dom.</td>
         <td class="col-zh">我<b>为</b>我弟弟感到<b>骄傲</b>，他终于开始<b>装修</b>他的房子。</td>
         <td class="col-grammar"><b>为 + ktoś + 感到 + przymiotnik/uczucie</b> („czuć coś z powodu kogoś / być dumnym z kogoś”).</td>
-        <td class="col-vocab"><b>骄傲</b> (jiāo'ào – dumny [z listy .rtf]), <b>装修</b> (zhuāngxiū – remontować, wykańczać wnętrze [z listy .rtf]), <b>终于</b> (zhōngyú – w końcu).</td>
+        <td class="col-vocab"><b>骄傲</b> (jiāo'ào – dumny), <b>装修</b> (zhuāngxiū – remontować, wykańczać wnętrze), <b>终于</b> (zhōngyú – w końcu).</td>
     </tr>
     
     <tr>
@@ -523,7 +343,7 @@
         <td class="col-pl">Siłownia którą ci poleciłem - co o niej uważasz?</td>
         <td class="col-zh">我<b>给</b>你<b>推荐</b>的<b>健身房</b>，你觉得怎么样？</td>
         <td class="col-grammar">Topikalizacja (wysunięcie tematu zdania na początek: „Siłownia, którą ci poleciłem...”); <b>给 + osoba + V</b> („zrobić coś dla kogoś”).</td>
-        <td class="col-vocab"><b>推荐</b> (tuījiàn – polecać, rekomendować [z listy .rtf]), <b>健身房</b> (jiànshēnfáng – siłownia [z listy .rtf]).</td>
+        <td class="col-vocab"><b>推荐</b> (tuījiàn – polecać, rekomendować), <b>健身房</b> (jiànshēnfáng – siłownia).</td>
     </tr>
     
     <tr>
@@ -531,7 +351,7 @@
         <td class="col-pl">Stopa życiowa ludzi mieszkających na tamtym osiedlu się podniosła.</td>
         <td class="col-zh">住在那个<b>小区</b>的人的生活<b>档次</b>提高了。</td>
         <td class="col-grammar">Rozbudowana przydawka z <b>的</b> (住在那个小区的人 – „ludzie mieszkający na tamtym osiedlu”); <b>了</b> na końcu zdania oznaczające zmianę stanu.</td>
-        <td class="col-vocab"><b>小区</b> (xiǎoqū – osiedle mieszkaniowe [z listy .rtf]), <b>档次</b> (dàngcì – poziom, klasa, standard [z listy .rtf]), <b>提高</b> (tígāo – podnosić się).</td>
+        <td class="col-vocab"><b>小区</b> (xiǎoqū – osiedle mieszkaniowe), <b>档次</b> (dàngcì – poziom, klasa, standard), <b>提高</b> (tígāo – podnosić się).</td>
     </tr>
     
     <tr>
@@ -547,7 +367,7 @@
         <td class="col-pl">Wychodząc z siłowni, idąc piechotą 10 minut można już dotrzeć do firmy.</td>
         <td class="col-zh"><b>从</b>家里（健身房）出去，<b>步行</b>十分钟<b>就能够</b>到公司。</td>
         <td class="col-grammar"><b>从 + miejsce + 出去</b> („wychodząc z...”); <b>就</b> przed czasownikiem modalnym <b>能够</b> podkreśla szybkość/łatwość osiągnięcia celu („już w 10 minut można dotrzeć”).</td>
-        <td class="col-vocab"><b>步行</b> (bùxíng – iść pieszo [z listy .rtf]), <b>能够</b> (nénggòu – być w stanie, móc [z listy .rtf]).</td>
+        <td class="col-vocab"><b>步行</b> (bùxíng – iść pieszo), <b>能够</b> (nénggòu – być w stanie, móc).</td>
     </tr>
     
     <tr>
@@ -555,7 +375,7 @@
         <td class="col-pl">Na dworze jest zimno, poza tym wszyscy są zmęczeni, kontynuujmy pracę jutro! (干)</td>
         <td class="col-zh">外面很冷，<b>况且</b>大家也都累了，明天<b>再</b>继续<b>干</b>吧！</td>
         <td class="col-grammar">Spójnik <b>况且</b> („co więcej, poza tym” – dodaje kolejny argument); <b>再</b> + V („zrobić coś ponownie / później, w przyszłości”); partykuła modalna <b>吧</b> (propozycja).</td>
-        <td class="col-vocab"><b>况且</b> (kuàngqie – co więcej, ponadto [z listy .rtf]), <b>干</b> (gàn – robić, pracować [potocznie]), <b>继续</b> (jìxù – kontynuować).</td>
+        <td class="col-vocab"><b>况且</b> (kuàngqie – co więcej, ponadto), <b>干</b> (gàn – robić, pracować [potocznie]), <b>继续</b> (jìxù – kontynuować).</td>
     </tr>
     
     <tr>
@@ -579,7 +399,7 @@
         <td class="col-pl">Dalej będziecie się bić, to sprawię, by nauczyciel was skrytykował.</td>
         <td class="col-zh">你们<b>再</b>打<b>下去</b>/继续打架，我<b>就让</b>老师<b>批评</b>你们。</td>
         <td class="col-grammar">Dopełnienie kierunkowe złożone <b>V + 下去</b> (oznacza kontynuację czynności w czasie); <b>就</b> wprowadzające konsekwencję; konstrukcja kauzatywna <b>让</b> + O + V.</td>
-        <td class="col-vocab"><b>批评</b> (pīpíng – krytykować [z listy .rtf]), <b>打架</b> (dǎjià – bić się).</td>
+        <td class="col-vocab"><b>批评</b> (pīpíng – krytykować), <b>打架</b> (dǎjià – bić się).</td>
     </tr>
     
     <tr>
@@ -587,7 +407,7 @@
         <td class="col-pl">To jest jego nastawienie, często chce wyzwolić się z kontroli innych.</td>
         <td class="col-zh">他<b>就是</b>这种<b>态度</b>，常常想<b>摆脱</b>别人的<b>控制</b>。</td>
         <td class="col-grammar">Emfatyczne <b>就是</b> („właśnie takie jest...”); czasownik modalny <b>想</b> wyrażający pragnienie/zamiar.</td>
-        <td class="col-vocab"><b>态度</b> (tàidu – nastawienie [z listy .rtf]), <b>摆脱</b> (bǎituō – uwolnić się, wyzwolić się z [z listy .rtf]), <b>控制</b> (kòngzhì – kontrola, kontrolować [z listy .rtf]).</td>
+        <td class="col-vocab"><b>态度</b> (tàidu – nastawienie), <b>摆脱</b> (bǎituō – uwolnić się, wyzwolić się z), <b>控制</b> (kòngzhì – kontrola, kontrolować).</td>
     </tr>
     
     <tr>
@@ -603,7 +423,7 @@
         <td class="col-pl">Te rzeczy, które właśnie ukazały się na rynku, należą do kategorii owoców.</td>
         <td class="col-zh">这些刚<b>上市</b>的东西都<b>属于</b>水果<b>类</b>。</td>
         <td class="col-grammar">Przysłówek <b>刚</b> przed czasownikiem („właśnie / dopiero co”); <b>都</b> obejmujące wszystkie elementy podmiotu mnogiego (这些).</td>
-        <td class="col-vocab"><b>上市</b> (shàngshì – wejść na rynek, trafić do sprzedaży [z listy .rtf]), <b>属于</b> (shǔyú – należeć do [z listy .rtf]), <b>类 / 种类</b> (lèi / zhǒnglèi – kategoria, rodzaj, gatunek [z listy .rtf]).</td>
+        <td class="col-vocab"><b>上市</b> (shàngshì – wejść na rynek, trafić do sprzedaży), <b>属于</b> (shǔyú – należeć do), <b>类 / 种类</b> (lèi / zhǒnglèi – kategoria, rodzaj, gatunek).</td>
     </tr>
     
     <tr>
@@ -611,7 +431,7 @@
         <td class="col-pl">Polecam Ci tę siłownię, ona nie może być lepsza.</td>
         <td class="col-zh">我<b>推荐</b>你去这家<b>健身房</b>，这家健身房<b>再好不过了</b>。</td>
         <td class="col-grammar">Konstrukcja najwyższego stopnia cechy: <b>再 + Adj + 不过了</b> („nie może być lepszy / lepszego nie ma”).</td>
-        <td class="col-vocab"><b>推荐</b> (tuījiàn – polecać [z listy .rtf]), <b>健身房</b> (jiànshēnfáng – siłownia [z listy .rtf]).</td>
+        <td class="col-vocab"><b>推荐</b> (tuījiàn – polecać), <b>健身房</b> (jiànshēnfáng – siłownia).</td>
     </tr>
     
     <tr>
@@ -627,7 +447,7 @@
         <td class="col-pl">Pokłócił się z wujkiem już dawno temu, dzisiaj znowu się pokłócił, aż do teraz go nie przeprosił.</td>
         <td class="col-zh">他很久以前跟舅舅<b>吵</b>过一架，今天<b>又再吵</b>了一次，<b>直到</b>现在（为止）<b>都还没向</b>舅舅<b>道歉</b>。</td>
         <td class="col-grammar">Aspekt doświadczenia <b>过</b> z dopełnieniem ilościowym czynności (吵过一架); <b>又</b> (powtórzenie w przeszłości); <b>直到……(为止)都还没……</b> („aż do teraz jeszcze nie...”); <b>向 + osoba + 道歉</b> („przeprosić kogoś”).</td>
-        <td class="col-vocab"><b>吵 / 吵架</b> (chǎo – kłócić się [z listy .rtf]), <b>道歉</b> (dàoqiàn – przepraszać [z listy .rtf]), <b>舅舅</b> (jiùjiu – wujek ze strony matki).</td>
+        <td class="col-vocab"><b>吵 / 吵架</b> (chǎo – kłócić się), <b>道歉</b> (dàoqiàn – przepraszać), <b>舅舅</b> (jiùjiu – wujek ze strony matki).</td>
     </tr>
     
                 </tbody>
@@ -636,7 +456,6 @@
 
         <div class="section-header">
             <h2>Kompendium konstrukcji językowych i porównań (Lekcja 1, 2 i 3)</h2>
-            <p>Szczegółowe zestawienie wzorców gramatycznych, sposobów użycia oraz przykładów z materiałów lekcyjnych.</p>
         </div>
         <div class="table-wrapper">
             <table>
@@ -847,7 +666,6 @@
 
         <div class="section-header">
             <h2>Tekst dodatkowy i tłumaczenie</h2>
-            <p>Krótka wypowiedź podsumowująca kluczowe konstrukcje i słownictwo z lekcji.</p>
         </div>
         <div class="table-wrapper">
             <table>
@@ -873,12 +691,11 @@
 
         <div class="section-header">
             <h2>Trening i losowanie zdań (Fiszki)</h2>
-            <p>Wylosuj dowolne zdanie z powyższej tabeli, spróbuj je przetłumaczyć w myślach, a następnie odkryj znaczenie i analizę.</p>
         </div>
         <div class="flashcard-section">
             <div class="flashcard-controls">
-                <button type="button" class="btn btn-primary" onclick="drawRandomSentence()">🎲 Losuj kolejne zdanie</button>
-                <button type="button" class="btn btn-accent" id="revealBtn" onclick="toggleAnswer()">👁️ Odkryj znaczenie</button>
+                <button type="button" class="btn btn-primary" onclick="drawRandomSentence()">Losuj kolejne zdanie</button>
+                <button type="button" class="btn btn-accent" id="revealBtn" onclick="toggleAnswer()">Odkryj znaczenie</button>
                 <select id="directionSelect" class="mode-select" onchange="drawRandomSentence()">
                     <option value="zh-to-pl">Kierunek: Chiński → Polski</option>
                     <option value="pl-to-zh">Kierunek: Polski → Chiński</option>
@@ -932,16 +749,16 @@
                 const answerEl = document.getElementById("cardAnswer");
                 const revealBtn = document.getElementById("revealBtn");
                 answerEl.classList.remove("visible");
-                revealBtn.innerHTML = "👁️ Odkryj znaczenie";
+                revealBtn.innerHTML = "Odkryj znaczenie";
 
                 document.getElementById("cardBadge").innerText = `Wylosowano zdanie #${item.num} z ${sentencesPool.length}`;
 
                 if (direction === "zh-to-pl") {
                     document.getElementById("cardQuestion").innerHTML = item.zh;
-                    document.getElementById("answerTranslation").innerHTML = `<span style="color:#64748b;font-size:0.85rem;display:block;">Tłumaczenie polskie:</span>${item.pl}`;
+                    document.getElementById("answerTranslation").innerHTML = `<span style="font-size:14px;font-weight:normal;display:block;">Tłumaczenie polskie:</span>${item.pl}`;
                 } else {
                     document.getElementById("cardQuestion").innerHTML = item.pl;
-                    document.getElementById("answerTranslation").innerHTML = `<span style="color:#64748b;font-size:0.85rem;display:block;">Tłumaczenie chińskie:</span>${item.zh}`;
+                    document.getElementById("answerTranslation").innerHTML = `<span style="font-size:14px;font-weight:normal;display:block;">Tłumaczenie chińskie:</span>${item.zh}`;
                 }
 
                 document.getElementById("answerGrammar").innerHTML = `<strong>Konstrukcje:</strong> ${item.grammar}`;
@@ -953,19 +770,15 @@
                 const revealBtn = document.getElementById("revealBtn");
                 if (answerEl.classList.contains("visible")) {
                     answerEl.classList.remove("visible");
-                    revealBtn.innerHTML = "👁️ Odkryj znaczenie";
+                    revealBtn.innerHTML = "Odkryj znaczenie";
                 } else {
                     answerEl.classList.add("visible");
-                    revealBtn.innerHTML = "🙈 Ukryj znaczenie";
+                    revealBtn.innerHTML = "Ukryj znaczenie";
                 }
             }
 
             document.addEventListener("DOMContentLoaded", drawRandomSentence);
         </script>
-
-        <footer>
-            Opracowanie na podstawie materiałów: Powtórzenie 1-3 (26-27), słownictwa 1-3 oraz podręcznika i prezentacji z Lekcji 1, 2 i 3.
-        </footer>
     </div>
 </body>
 </html>
