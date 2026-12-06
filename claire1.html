@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Powtórzenie do egzaminu: Shījīng, Lunyu i klasyczny język chiński</title>
+    <title>chinski klas</title>
     <style>
         body {
-            font-family: "Times New Roman", Times, "Songti SC", "SimSun", serif;
+            font-family: "Times New Roman", Times, "Songti SC", "SimSun", "PMingLiU", serif;
             font-size: 16px;
             line-height: 1.5;
             color: #000000;
@@ -31,23 +31,22 @@
             font-size: 20px;
             margin: 0 0 5px 0;
         }
-        h3 {
-            font-size: 18px;
-            margin: 18px 0 8px 0;
-        }
         p {
-            margin: 0 0 10px 0;
+            margin: 0 0 8px 0;
+        }
+        .table-wrapper {
+            overflow-x: auto;
         }
         table {
             width: 100%;
             border-collapse: collapse;
             margin-bottom: 20px;
+            text-align: left;
         }
         th, td {
             border: 1px solid #000000;
             padding: 8px;
             vertical-align: top;
-            text-align: left;
         }
         th {
             background-color: #f0f0f0;
@@ -57,33 +56,38 @@
             width: 40px;
             text-align: center;
         }
-        .col-term {
-            width: 22%;
+        .col-zh {
+            width: 24%;
+            font-size: 17px;
         }
         .col-exam {
             width: 28%;
         }
         .col-expl {
-            width: 50%;
+            width: 48%;
         }
-        .zh {
-            font-size: 18px;
+        .col-expl ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .col-expl li {
+            margin-bottom: 5px;
+        }
+        .col-expl li:last-child {
+            margin-bottom: 0;
+        }
+        .lesson-divider td {
+            background-color: #e6e6e6;
+            color: #000000;
             font-weight: bold;
+            font-size: 17px;
+            padding: 8px;
         }
         .pinyin {
+            display: inline-block;
+            margin-top: 2px;
             font-style: italic;
-        }
-        ul, ol {
-            margin: 0 0 15px 0;
-            padding-left: 24px;
-        }
-        li {
-            margin-bottom: 6px;
-        }
-        .box {
-            border: 1px solid #000000;
-            padding: 12px 15px;
-            margin-bottom: 15px;
+            font-size: 14px;
         }
         .flashcard-section {
             margin-top: 15px;
@@ -92,12 +96,18 @@
         .flashcard-controls {
             margin-bottom: 15px;
         }
-        button, select {
+        .btn, .mode-select, button, select {
             font-family: "Times New Roman", Times, serif;
             font-size: 15px;
             padding: 5px 10px;
             margin-right: 5px;
             cursor: pointer;
+            background-color: #f4f4f4;
+            color: #000000;
+            border: 1px solid #000000;
+        }
+        .btn:hover, button:hover {
+            background-color: #e2e2e2;
         }
         .flashcard-box {
             border: 1px solid #000000;
@@ -121,578 +131,558 @@
         .flashcard-answer.visible {
             display: block;
         }
-        footer {
-            margin-top: 30px;
-            padding-top: 10px;
-            border-top: 1px solid #000000;
-            font-size: 14px;
+        .answer-main {
+            font-size: 17px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        .answer-details p {
+            margin: 4px 0;
+        }
+        .col-zh b, .flashcard-question b {
+            color: #b91c1c;
+            background-color: #fef2f2;
+            padding: 0 3px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        .col-exam b, .col-expl b, .answer-main b, .answer-details b {
+            color: #b91c1c;
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>Powtórzenie do egzaminu: Klasyczny język chiński, <i>Shījīng</i> i <i>Lunyu</i></h1>
-            <p>Opracowanie terminów poetyckich i filozoficznych, funkcji partykuły 而, zasad <i>Shījīng liùyì</i>, środków poetyckich, idiomów, cytatów oraz pytań otwartych.</p>
+            <h1>Powtórzenie: Język Chiński Klasyczny (Shījīng, Lúnyǔ, Pojęcia i Idiomy)</h1>
         </header>
 
-        <!-- SEKCJA 1 -->
         <div class="section-header">
-            <h2>1. Terminy z poezji klasycznej (<i>The Book of Poetry</i> / <i>Shījīng</i> 詩經)</h2>
+            <h2>1 &amp; 2. Pojęcia z poezji klasycznej i filozofii konfucjańskiej</h2>
         </div>
-        <table>
-            <thead>
-                <tr>
-                    <th class="col-num">#</th>
-                    <th class="col-term">Termin / Pinyin</th>
-                    <th class="col-exam">Definicja egzaminacyjna (Exam answer)</th>
-                    <th class="col-expl">Wyjaśnienie szczegółowe (Explanation)</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">1</td>
-                    <td><span class="zh">邂逅</span> (<span class="pinyin">xièhòu</span>)</td>
-                    <td>A chance, unexpected encounter.</td>
-                    <td>In the <i>Shījīng</i> poem <i>Yě yǒu màn cǎo</i> (野有蔓草, <i>Out in the Bushlands a Creeper Grows</i>), it appears in the phrase <i>xièhòu xiāngyù</i> (邂逅相遇), meaning "by chance I came across him".</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">2</td>
-                    <td><span class="zh">相遇</span> (<span class="pinyin">xiāngyù</span>)</td>
-                    <td>To meet or come upon one another (especially by chance).</td>
-                    <td>Paired with <i>xièhòu</i> in <i>Yě yǒu màn cǎo</i>, it describes a fortunate, unplanned meeting with someone admired.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">3</td>
-                    <td><span class="zh">伊人 / 佳人 / 美人</span> (<span class="pinyin">yīrén / jiārén / měirén</span>)</td>
-                    <td>A lovely or beloved person; in literary tradition, an allegory for an ideal, a worthy friend, an enlightened ruler, or a capable minister.</td>
-                    <td>In <i>Jiānjiā</i> (蒹葭), <i>yīrén</i> refers to the beloved ("he whom I love") sought along the river, while <i>měirén</i> appears in <i>Yě yǒu màn cǎo</i> and <i>Gé shēng</i>. In classical Chinese literary tradition, seeking <i>yīrén</i>, <i>jiārén</i>, or <i>měirén</i>—and comparing them to fragrant plants—symbolizes pursuing ideals and dreams or seeking worthy and virtuous people (<i>xiánliáng</i> 賢良).</td>
-                </tr>
-            </tbody>
-        </table>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="col-num">#</th>
+                        <th>Termin</th>
+                        <th>Definicja egzaminacyjna</th>
+                        <th>Wyjaśnienie i kontekst</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="lesson-divider"><td colspan="4">1. Pojęcia z poezji klasycznej (Shījīng 詩經)</td></tr><tr>
+        <td class="col-num">1</td>
+        <td class="col-zh"><b>邂逅</b> (xièhòu)</td>
+        <td class="col-exam"><b>A chance, unexpected encounter.</b></td>
+        <td class="col-expl">In the Shījīng poem Yě yǒu màn cǎo (<b>野有蔓草</b>, Out in the Bushlands a Creeper Grows), it appears in the phrase xièhòu xiāngyù (<b>邂逅相遇</b>), meaning &quot;by chance I came across him&quot;.</td>
+    </tr><tr>
+        <td class="col-num">2</td>
+        <td class="col-zh"><b>相遇</b> (xiāngyù)</td>
+        <td class="col-exam"><b>To meet or come upon one another (especially by chance).</b></td>
+        <td class="col-expl">Paired with xièhòu in Yě yǒu màn cǎo, it describes a fortunate, unplanned meeting with someone admired.</td>
+    </tr><tr>
+        <td class="col-num">3</td>
+        <td class="col-zh"><b>伊人</b> / <b>佳人</b> / <b>美人</b> (yīrén / jiārén / měirén)</td>
+        <td class="col-exam"><b>A lovely or beloved person; in literary tradition, an allegory for an ideal, a worthy friend, an enlightened ruler, or a capable minister.</b></td>
+        <td class="col-expl">In Jiānjiā (<b>蒹葭</b>), yīrén refers to the beloved (&quot;he whom I love&quot;) sought along the river, while měirén appears in Yě yǒu màn cǎo and Gé shēng. In classical Chinese literary tradition, seeking yīrén, jiārén, or měirén—and comparing them to fragrant plants—symbolizes pursuing ideals and dreams or seeking worthy and virtuous people (xiánliáng <b>賢良</b>).</td>
+    </tr><tr class="lesson-divider"><td colspan="4">2. Pojęcia filozoficzne i konfucjańskie (Lunyu i klasycy)</td></tr><tr>
+        <td class="col-num">4</td>
+        <td class="col-zh"><b>士</b> (shì)</td>
+        <td class="col-exam"><b>Scholar-apprentice (Ames &amp; Rosemont); a cultivated person committed to moral learning and the Way (dào).</b></td>
+        <td class="col-expl">Before Confucius, shì denoted a person of middle social status, a retainer, a servant, or a lower-level functionary/man of arms. Confucius transformed it into a moral and spiritual apprenticeship: shì must be strong and resolved because they take authoritative conduct (rén) as their heavy charge and their dào ends only in death (8.7), while eschewing material comfort (4.9, 14.2).</td>
+    </tr><tr>
+        <td class="col-num">5</td>
+        <td class="col-zh"><b>心</b> (xīn)</td>
+        <td class="col-exam"><b>Heart-mind; the holistic unity of a person’s emotional and cognitive faculties.</b></td>
+        <td class="col-expl">Rather than referring merely to a physical organ or an intellect separated from feeling, xīn integrates the emotive heart and the cognitive mind. Confucius’s lifelong self-cultivation hinges on maturing xīn, culminating at age seventy when he could follow his heart-mind’s desires without overstepping moral boundaries (2.4).</td>
+    </tr><tr>
+        <td class="col-num">6</td>
+        <td class="col-zh"><b>好學</b> (hàoxué)</td>
+        <td class="col-exam"><b>Love of learning; an earnest, lifelong commitment to study and moral self-cultivation.</b></td>
+        <td class="col-expl">It reflects a deep affection for cultural learning and continuous self-improvement, providing the steady motivation needed to overcome obstacles. In The Analects, it is exemplified by Confucius’s favorite student Yan Hui and by Kong Wenzi, who was diligent, fond of learning, and not ashamed to ask subordinates (5.15, 8.13).</td>
+    </tr><tr>
+        <td class="col-num">7</td>
+        <td class="col-zh"><b>習</b> (xí)</td>
+        <td class="col-exam"><b>To practice, exercise, and repeatedly apply what one has learned.</b></td>
+        <td class="col-expl">In the opening line of The Analects (xué ér shí xí zhī, 1.1), it means repeatedly applying and practicing what one has studied. In 1.4 (chuán bù xí hū), Master Zeng examines himself daily on whether he has practiced and carried out the instructions passed down to him.</td>
+    </tr><tr>
+        <td class="col-num">8</td>
+        <td class="col-zh"><b>樂</b> (lè and yuè)</td>
+        <td class="col-exam"><b>Lè means joy, delight, or enjoyment (especially in learning and virtue); yuè means music.</b></td>
+        <td class="col-expl">Lè appears in Analects 1.1 (enjoyment at friends coming from afar), 6.20 (delighting in learning as superior to merely knowing or liking it), and 6.23 (the wise finding joy in water). Yuè refers to music (e.g., finding fulfillment in playing music in 8.8). Because lè and yuè are correlatively linked, Yan Hui’s joy even in extreme poverty has been likened to moving with the rhythm of the music Heaven plays.</td>
+    </tr><tr>
+        <td class="col-num">9</td>
+        <td class="col-zh"><b>誠</b> (chéng)</td>
+        <td class="col-exam"><b>Sincerity; genuine moral authenticity and wholeness.</b></td>
+        <td class="col-expl">In the Confucian tradition—and prominently in Zhu Xi’s Neo-Confucian commentaries on the Four Books—chéng (&quot;sincerity&quot;) is a core ethical and metaphysical concept engaged alongside tiānmìng, rén, zhōng, and shù.</td>
+    </tr><tr>
+        <td class="col-num">10</td>
+        <td class="col-zh"><b>和</b> (hé)</td>
+        <td class="col-exam"><b>Harmony; the constructive integration of differences rather than superficial sameness.</b></td>
+        <td class="col-expl">In Analects 13.23, the exemplary person (jūnzǐ) seeks harmony (hé) by fruitfully incorporating diverse perspectives, whereas the petty person (xiǎorén) seeks mere agreement or superficial sameness (tóng <b>同</b>). Social harmony is also the overarching goal toward which ritual propriety (lǐ) and rightness (yì) work together.</td>
+    </tr><tr>
+        <td class="col-num">11</td>
+        <td class="col-zh"><b>知</b> and <b>智</b> (zhī and zhì)</td>
+        <td class="col-exam"><b>Zhī means to know, understand, or &quot;realize&quot; (put into practice); zhì means wisdom (often written as <b>知</b> in classical texts).</b></td>
+        <td class="col-expl">In The Analects, zhī is not just passive factual awareness (&quot;knowing that&quot;); Ames and Rosemont translate it as &quot;realize&quot;—knowing what is fitting in human interactions, putting it into practice (&quot;making real&quot;), and attaining well-being from doing so. It also means knowing what one knows and what one does not know (2.17). Used interchangeably with zhì (e.g., zhīzhě = zhìzhě in 4.2 and 6.23), it denotes active, outward-looking wisdom—symbolized by water (zhìzhě lè shuǐ)—that adapts flexibly and understands people and situations.</td>
+    </tr><tr>
+        <td class="col-num">12</td>
+        <td class="col-zh"><b>君子</b> (jūnzǐ)</td>
+        <td class="col-exam"><b>Exemplary person (Ames &amp; Rosemont) / noble person / superior man (Legge); the Confucian moral ideal.</b></td>
+        <td class="col-expl">Originally referring to a lord’s son, Confucius redefined jūnzǐ as a person of moral excellence. Contrasted with the petty person (xiǎorén), the jūnzǐ focuses on the root (wùběn), takes rightness (yì) as essential, seeks harmony without forming cliques, and makes demands on himself rather than others.</td>
+    </tr><tr>
+        <td class="col-num">13</td>
+        <td class="col-zh"><b>務本</b> (wùběn)</td>
+        <td class="col-exam"><b>To concentrate one’s efforts on the root (or attend to what is fundamental).</b></td>
+        <td class="col-expl">In Analects 1.2 (jūnzǐ wù běn, běn lì ér dào shēng), exemplary persons focus on establishing the root—specifically family reverence (xiào) and fraternal deference (tì)—from which the proper path (dào) and authoritative conduct (rén) naturally grow.</td>
+    </tr><tr>
+        <td class="col-num">14</td>
+        <td class="col-zh"><b>道</b> (dào)</td>
+        <td class="col-exam"><b>The Way, path, or proper course of moral conduct and governance.</b></td>
+        <td class="col-expl">Dào denotes a path, road, way, or doctrine, as well as the act of treading a path. In The Analects, it is the moral and cultural path broadened by human beings (15.29) and rooted in foundational virtues (1.2); in Zhu Xi’s Neo-Confucianism, it also refers to the historical transmission of the sages’ teachings (dàotǒng).</td>
+    </tr><tr>
+        <td class="col-num">15</td>
+        <td class="col-zh"><b>天</b> (tiān)</td>
+        <td class="col-exam"><b>Heaven; the supreme cosmic and moral order (debated as either a purposeful governing force or the immanent world itself).</b></td>
+        <td class="col-expl">Scholars debate whether Tiān in The Analects is an active, silent agent guiding the seasons and human affairs (e.g., 17.19), or—as Ames and Rosemont argue—&quot;both what our world is and how it is,&quot; an immanent emergent order encompassing both nature and living human culture rather than a transcendent Western deity.</td>
+    </tr><tr>
+        <td class="col-num">16</td>
+        <td class="col-zh"><b>天命</b> (tiānmìng)</td>
+        <td class="col-exam"><b>Mandate of Heaven / Decree of Heaven; the moral and political order or destiny allotted by Heaven.</b></td>
+        <td class="col-expl">From the Stanford Encyclopedia of Philosophy (&quot;Metaphysics in Chinese Philosophy&quot;): Tiānmìng (from tiān <b>天</b> &quot;heaven&quot; and mìng <b>命</b> &quot;command; fate&quot;) first rose to prominence to justify the Zhou conquest of the Shang (11th century BCE). Heaven is portrayed as caring fundamentally for the people (&quot;Heaven sees from where my people see; heaven hears from where my people hear&quot;), supporting rulers who benefit the people and bringing disaster on those who do not; human success or failure thus rests on consistent ethical-political patterns rather than divine whim.<br>From your notebook sources: In Analects 2.4, Confucius says he understood tiānmìng (&quot;the Decree/decrees of Heaven&quot;) at age fifty, and in 16.8 the jūnzǐ stands in awe of Heaven’s ordinances.</td>
+    </tr><tr>
+        <td class="col-num">17</td>
+        <td class="col-zh"><b>禮</b> (lǐ)</td>
+        <td class="col-exam"><b>Ritual propriety (Ames &amp; Rosemont) / rites / propriety; traditional ceremonies and norms of respectful social conduct.</b></td>
+        <td class="col-expl">Lǐ covers formal religious and court ceremonies (such as ancestor worship and mourning) as well as everyday etiquette and courteous interpersonal behavior. In Analects 12.1 (kè jǐ fù lǐ wéi rén), practicing lǐ disciplines the self, shapes appropriate emotions, and is essential to realizing rén.</td>
+    </tr><tr>
+        <td class="col-num">18</td>
+        <td class="col-zh"><b>仁</b> (rén)</td>
+        <td class="col-exam"><b>Authoritative conduct (Ames &amp; Rosemont) / benevolence / humaneness / perfect virtue (Legge); the supreme, comprehensive Confucian virtue.</b></td>
+        <td class="col-expl">Rén is the primary trait of moral excellence in The Analects, encompassing loving others (ài rén, 12.22), deference, tolerance, diligence, trustworthiness, and self-discipline through lǐ (12.1). It requires affective concern and sympathetic understanding (shù <b>恕</b>, 15.24) put into practice across concrete relationships.</td>
+    </tr><tr>
+        <td class="col-num">19</td>
+        <td class="col-zh"><b>思</b> (sī)</td>
+        <td class="col-exam"><b>To think, reflect, or ponder (integrating both cognitive thought and emotional concern).</b></td>
+        <td class="col-expl">The character combines xīn <b>心</b> (heart) and xìn <b>囟</b> (fontanel/mind), showing that early Chinese reflection is both a cognitive and an affective process. In Analects 2.15, Confucius emphasizes that learning (xué) and reflection (sī) must balance one another: learning without reflection leads to perplexity, while reflection without learning is perilous.</td>
+    </tr><tr>
+        <td class="col-num">20</td>
+        <td class="col-zh"><b>信</b> (xìn)</td>
+        <td class="col-exam"><b>Making good on one’s word (Ames &amp; Rosemont); trustworthiness, reliability, and sincerity.</b></td>
+        <td class="col-expl">Xìn emphasizes keeping faith with one’s words and matching speech with action, especially in friendships and public duties (1.4, 1.7, 1.8).</td>
+    </tr><tr>
+        <td class="col-num">21</td>
+        <td class="col-zh"><b>德</b> (dé)</td>
+        <td class="col-exam"><b>Virtue, moral excellence, or charismatic moral power.</b></td>
+        <td class="col-expl">In Analects 2.1, ruling by means of dé is compared to the North Polar Star, which holds its place while all other stars turn toward it—illustrating dé as an attractive, non-coercive moral force.</td>
+    </tr><tr>
+        <td class="col-num">22</td>
+        <td class="col-zh"><b>志</b> (zhì)</td>
+        <td class="col-exam"><b>Will, aspiration, or resolution; the purposeful direction of the heart-mind.</b></td>
+        <td class="col-expl">Composed of xīn <b>心</b> (heart-mind) and zhī <b>之</b> (to go), zhì literally means &quot;that which the heart-mind aims at&quot; (xīn zhī suǒ zhì). It denotes goal-oriented determination, as when Confucius set his heart-mind on learning at age fifteen (2.4).</td>
+    </tr><tr>
+        <td class="col-num">23</td>
+        <td class="col-zh"><b>立</b> (lì)</td>
+        <td class="col-exam"><b>To establish (oneself), stand firm, or take one’s stand.</b></td>
+        <td class="col-expl">It refers to establishing a moral foundation (běn lì ér dào shēng, 1.2), learning where to stand through ritual propriety (lì yú lǐ, 8.8), and Confucius achieving personal firmness and independence at age thirty (sānshí ér lì, 2.4).</td>
+    </tr><tr>
+        <td class="col-num">24</td>
+        <td class="col-zh"><b>正</b> (zhèng)</td>
+        <td class="col-exam"><b>Correct alignment, uprightness, or setting right (physically, morally, and socially).</b></td>
+        <td class="col-expl">In The Analects, zhèng denotes pragmatically correct alignment—both physical (upright posture, straightening one’s mat, robe, and cap in Book 10) and moral/social (regulating one’s countenance to inspire trust in 8.4, or associating with those on the dào to be set right in 1.14).</td>
+    </tr><tr>
+        <td class="col-num">25</td>
+        <td class="col-zh"><b>巧</b> (qiǎo)</td>
+        <td class="col-exam"><b>Clever, glib, or artful (used negatively in The Analects for superficial, insincere speech).</b></td>
+        <td class="col-expl">In Analects 1.3 (qiǎoyán lìngsè, &quot;glib speech and an insinuating appearance&quot;) and 15.27 (&quot;clever words undermine excellence&quot;), qiǎo criticizes smooth, calculated eloquence that lacks genuine rén or dé.</td>
+    </tr>
+                </tbody>
+            </table>
+        </div>
 
-        <!-- SEKCJA 2 -->
         <div class="section-header">
-            <h2>2. Terminy filozoficzne i konfucjańskie (<i>The Analects</i> i klasyki)</h2>
+            <h2>3. Funkcje gramatyczne partykuły 而 (ér) w Dialogach Konfucjańskich</h2>
         </div>
-        <table>
-            <thead>
-                <tr>
-                    <th class="col-num">#</th>
-                    <th class="col-term">Termin / Pinyin</th>
-                    <th class="col-exam">Definicja egzaminacyjna (Exam answer)</th>
-                    <th class="col-expl">Wyjaśnienie szczegółowe (Explanation)</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">1</td>
-                    <td><span class="zh">士</span> (<span class="pinyin">shì</span>)</td>
-                    <td>Scholar-apprentice (Ames &amp; Rosemont); a cultivated person committed to moral learning and the Way (<i>dào</i>).</td>
-                    <td>Before Confucius, <i>shì</i> denoted a person of middle social status, a retainer, a servant, or a lower-level functionary/man of arms. Confucius transformed it into a moral and spiritual apprenticeship: <i>shì</i> must be strong and resolved because they take authoritative conduct (<i>rén</i>) as their heavy charge and their <i>dào</i> ends only in death (8.7), while eschewing material comfort (4.9, 14.2).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">2</td>
-                    <td><span class="zh">心</span> (<span class="pinyin">xīn</span>)</td>
-                    <td>Heart-mind; the holistic unity of a person’s emotional and cognitive faculties.</td>
-                    <td>Rather than referring merely to a physical organ or an intellect separated from feeling, <i>xīn</i> integrates the emotive heart and the cognitive mind. Confucius’s lifelong self-cultivation hinges on maturing <i>xīn</i>, culminating at age seventy when he could follow his heart-mind’s desires without overstepping moral boundaries (2.4).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">3</td>
-                    <td><span class="zh">好學</span> (<span class="pinyin">hàoxué</span>)</td>
-                    <td>Love of learning; an earnest, lifelong commitment to study and moral self-cultivation.</td>
-                    <td>It reflects a deep affection for cultural learning and continuous self-improvement, providing the steady motivation needed to overcome obstacles. In <i>The Analects</i>, it is exemplified by Confucius’s favorite student Yan Hui and by Kong Wenzi, who was diligent, fond of learning, and not ashamed to ask subordinates (5.15, 8.13).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">4</td>
-                    <td><span class="zh">習</span> (<span class="pinyin">xí</span>)</td>
-                    <td>To practice, exercise, and repeatedly apply what one has learned.</td>
-                    <td>In the opening line of <i>The Analects</i> (<i>xué ér shí xí zhī</i>, 1.1), it means repeatedly applying and practicing what one has studied. In 1.4 (<i>chuán bù xí hū</i>), Master Zeng examines himself daily on whether he has practiced and carried out the instructions passed down to him.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">5</td>
-                    <td><span class="zh">樂</span> (<span class="pinyin">lè</span> and <span class="pinyin">yuè</span>)</td>
-                    <td><i>Lè</i> means joy, delight, or enjoyment (especially in learning and virtue); <i>yuè</i> means music.</td>
-                    <td><i>Lè</i> appears in <i>Analects</i> 1.1 (enjoyment at friends coming from afar), 6.20 (delighting in learning as superior to merely knowing or liking it), and 6.23 (the wise finding joy in water). <i>Yuè</i> refers to music (e.g., finding fulfillment in playing music in 8.8). Because <i>lè</i> and <i>yuè</i> are correlatively linked, Yan Hui’s joy even in extreme poverty has been likened to moving with the rhythm of the music Heaven plays.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">6</td>
-                    <td><span class="zh">誠</span> (<span class="pinyin">chéng</span>)</td>
-                    <td>Sincerity; genuine moral authenticity and wholeness.</td>
-                    <td>In the Confucian tradition—and prominently in Zhu Xi’s Neo-Confucian commentaries on the Four Books—<i>chéng</i> ("sincerity") is a core ethical and metaphysical concept engaged alongside <i>tiānmìng</i>, <i>rén</i>, <i>zhōng</i>, and <i>shù</i>.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">7</td>
-                    <td><span class="zh">和</span> (<span class="pinyin">hé</span>)</td>
-                    <td>Harmony; the constructive integration of differences rather than superficial sameness.</td>
-                    <td>In <i>Analects</i> 13.23, the exemplary person (<i>jūnzǐ</i>) seeks harmony (<i>hé</i>) by fruitfully incorporating diverse perspectives, whereas the petty person (<i>xiǎorén</i>) seeks mere agreement or superficial sameness (<i>tóng</i> 同). Social harmony is also the overarching goal toward which ritual propriety (<i>lǐ</i>) and rightness (<i>yì</i>) work together.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">8</td>
-                    <td><span class="zh">知</span> and <span class="zh">智</span> (<span class="pinyin">zhī</span> and <span class="pinyin">zhì</span>)</td>
-                    <td><i>Zhī</i> means to know, understand, or "realize" (put into practice); <i>zhì</i> means wisdom (often written as 知 in classical texts).</td>
-                    <td>In <i>The Analects</i>, <i>zhī</i> is not just passive factual awareness ("knowing that"); Ames and Rosemont translate it as "realize"—knowing what is fitting in human interactions, putting it into practice ("making real"), and attaining well-being from doing so. It also means knowing what one knows and what one does not know (2.17). Used interchangeably with <i>zhì</i> (e.g., <i>zhīzhě</i> = <i>zhìzhě</i> in 4.2 and 6.23), it denotes active, outward-looking wisdom—symbolized by water (<i>zhìzhě lè shuǐ</i>)—that adapts flexibly and understands people and situations.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">9</td>
-                    <td><span class="zh">君子</span> (<span class="pinyin">jūnzǐ</span>)</td>
-                    <td>Exemplary person (Ames &amp; Rosemont) / noble person / superior man (Legge); the Confucian moral ideal.</td>
-                    <td>Originally referring to a lord’s son, Confucius redefined <i>jūnzǐ</i> as a person of moral excellence. Contrasted with the petty person (<i>xiǎorén</i>), the <i>jūnzǐ</i> focuses on the root (<i>wùběn</i>), takes rightness (<i>yì</i>) as essential, seeks harmony without forming cliques, and makes demands on himself rather than others.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">10</td>
-                    <td><span class="zh">務本</span> (<span class="pinyin">wùběn</span>)</td>
-                    <td>To concentrate one’s efforts on the root (or attend to what is fundamental).</td>
-                    <td>In <i>Analects</i> 1.2 (<i>jūnzǐ wù běn, běn lì ér dào shēng</i>), exemplary persons focus on establishing the root—specifically family reverence (<i>xiào</i>) and fraternal deference (<i>tì</i>)—from which the proper path (<i>dào</i>) and authoritative conduct (<i>rén</i>) naturally grow.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">11</td>
-                    <td><span class="zh">道</span> (<span class="pinyin">dào</span>)</td>
-                    <td>The Way, path, or proper course of moral conduct and governance.</td>
-                    <td><i>Dào</i> denotes a path, road, way, or doctrine, as well as the act of treading a path. In <i>The Analects</i>, it is the moral and cultural path broadened by human beings (15.29) and rooted in foundational virtues (1.2); in Zhu Xi’s Neo-Confucianism, it also refers to the historical transmission of the sages’ teachings (<i>dàotǒng</i>).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">12</td>
-                    <td><span class="zh">天</span> (<span class="pinyin">tiān</span>)</td>
-                    <td>Heaven; the supreme cosmic and moral order (debated as either a purposeful governing force or the immanent world itself).</td>
-                    <td>Scholars debate whether <i>Tiān</i> in <i>The Analects</i> is an active, silent agent guiding the seasons and human affairs (e.g., 17.19), or—as Ames and Rosemont argue—"both what our world is and how it is," an immanent emergent order encompassing both nature and living human culture rather than a transcendent Western deity.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">13</td>
-                    <td><span class="zh">天命</span> (<span class="pinyin">tiānmìng</span>)</td>
-                    <td>Mandate of Heaven / Decree of Heaven; the moral and political order or destiny allotted by Heaven.</td>
-                    <td><b>SEP ("Metaphysics in Chinese Philosophy"):</b> <i>Tiānmìng</i> (from <i>tiān</i> 天 "heaven" and <i>mìng</i> 命 "command; fate") rose to prominence to justify the Zhou conquest of the Shang (11th century BCE). Heaven cares fundamentally for the people ("Heaven sees from where my people see; heaven hears from where my people hear"), supporting rulers who benefit the people and bringing disaster on those who do not.<br><b>Analects:</b> In 2.4, Confucius understood <i>tiānmìng</i> at age fifty; in 16.8, the <i>jūnzǐ</i> stands in awe of Heaven’s ordinances.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">14</td>
-                    <td><span class="zh">禮</span> (<span class="pinyin">lǐ</span>)</td>
-                    <td>Ritual propriety (Ames &amp; Rosemont) / rites / propriety; traditional ceremonies and norms of respectful social conduct.</td>
-                    <td><i>Lǐ</i> covers formal religious and court ceremonies (such as ancestor worship and mourning) as well as everyday etiquette and courteous interpersonal behavior. In <i>Analects</i> 12.1 (<i>kè jǐ fù lǐ wéi rén</i>), practicing <i>lǐ</i> disciplines the self, shapes appropriate emotions, and is essential to realizing <i>rén</i>.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">15</td>
-                    <td><span class="zh">仁</span> (<span class="pinyin">rén</span>)</td>
-                    <td>Authoritative conduct (Ames &amp; Rosemont) / benevolence / humaneness / perfect virtue (Legge); the supreme, comprehensive Confucian virtue.</td>
-                    <td><i>Rén</i> is the primary trait of moral excellence in <i>The Analects</i>, encompassing loving others (<i>ài rén</i>, 12.22), deference, tolerance, diligence, trustworthiness, and self-discipline through <i>lǐ</i> (12.1). It requires affective concern and sympathetic understanding (<i>shù</i> 恕, 15.24) put into practice across concrete relationships.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">16</td>
-                    <td><span class="zh">思</span> (<span class="pinyin">sī</span>)</td>
-                    <td>To think, reflect, or ponder (integrating both cognitive thought and emotional concern).</td>
-                    <td>The character combines <i>xīn</i> 心 (heart) and <i>xìn</i> 囟 (fontanel/mind), showing that early Chinese reflection is both a cognitive and an affective process. In <i>Analects</i> 2.15, learning (<i>xué</i>) and reflection (<i>sī</i>) must balance one another: learning without reflection leads to perplexity, while reflection without learning is perilous.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">17</td>
-                    <td><span class="zh">信</span> (<span class="pinyin">xìn</span>)</td>
-                    <td>Making good on one’s word (Ames &amp; Rosemont); trustworthiness, reliability, and sincerity.</td>
-                    <td><i>Xìn</i> emphasizes keeping faith with one’s words and matching speech with action, especially in friendships and public duties (1.4, 1.7, 1.8).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">18</td>
-                    <td><span class="zh">德</span> (<span class="pinyin">dé</span>)</td>
-                    <td>Virtue, moral excellence, or charismatic moral power.</td>
-                    <td>In <i>Analects</i> 2.1, ruling by means of <i>dé</i> is compared to the North Polar Star, which holds its place while all other stars turn toward it—illustrating <i>dé</i> as an attractive, non-coercive moral force.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">19</td>
-                    <td><span class="zh">志</span> (<span class="pinyin">zhì</span>)</td>
-                    <td>Will, aspiration, or resolution; the purposeful direction of the heart-mind.</td>
-                    <td>Composed of <i>xīn</i> 心 (heart-mind) and <i>zhī</i> 之 (to go), <i>zhì</i> literally means "that which the heart-mind aims at" (<i>xīn zhī suǒ zhì</i>). It denotes goal-oriented determination, as when Confucius set his heart-mind on learning at age fifteen (2.4).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">20</td>
-                    <td><span class="zh">立</span> (<span class="pinyin">lì</span>)</td>
-                    <td>To establish (oneself), stand firm, or take one’s stand.</td>
-                    <td>It refers to establishing a moral foundation (<i>běn lì ér dào shēng</i>, 1.2), learning where to stand through ritual propriety (<i>lì yú lǐ</i>, 8.8), and Confucius achieving personal firmness and independence at age thirty (<i>sānshí ér lì</i>, 2.4).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">21</td>
-                    <td><span class="zh">正</span> (<span class="pinyin">zhèng</span>)</td>
-                    <td>Correct alignment, uprightness, or setting right (physically, morally, and socially).</td>
-                    <td>In <i>The Analects</i>, <i>zhèng</i> denotes pragmatically correct alignment—both physical (upright posture, straightening one’s mat, robe, and cap in Book 10) and moral/social (regulating one’s countenance to inspire trust in 8.4, or associating with those on the <i>dào</i> to be set right in 1.14).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="terms">
-                    <td class="col-num">22</td>
-                    <td><span class="zh">巧</span> (<span class="pinyin">qiǎo</span>)</td>
-                    <td>Clever, glib, or artful (used negatively in <i>The Analects</i> for superficial, insincere speech).</td>
-                    <td>In <i>Analects</i> 1.3 (<i>qiǎoyán lìngsè</i>, "glib speech and an insinuating appearance") and 15.27 ("clever words undermine excellence"), <i>qiǎo</i> criticizes smooth, calculated eloquence that lacks genuine <i>rén</i> or <i>dé</i>.</td>
-                </tr>
-            </tbody>
-        </table>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="col-num">#</th>
+                        <th>Zdanie z Lunyu</th>
+                        <th>Znaczenie i funkcja</th>
+                        <th>Analiza</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+        <td class="col-num">1</td>
+        <td class="col-zh">溫故<b>而</b>知新，可以為師矣。 (Analects 2.11)</td>
+        <td class="col-exam"><b>&quot;and, in order to&quot; (i, aby, żeby)</b><br><span class="pinyin">Coordinating parallel / successive actions (means-to-an-end progression).</span></td>
+        <td class="col-expl">In wēn gù ér zhī xīn, <b>而</b> connects two parallel actions that form a sequential learning process: reviewing what one already knows and coming to understand what is new. Because the first action serves as the basis for the second, it can also be understood purposively as &quot;reviewing the old as a means of / in order to realizing the new&quot;.</td>
+    </tr><tr>
+        <td class="col-num">2</td>
+        <td class="col-zh">敏於事<b>而</b>慎於言。 (Analects 1.14)</td>
+        <td class="col-exam"><b>&quot;and&quot; (i)</b><br><span class="pinyin">Coordinating conjunction in a symmetrical structure.</span></td>
+        <td class="col-expl">In the balanced construction mǐn yú ... ér shèn yú ..., <b>而</b> links two parallel yet complementary qualities of a person who loves learning: being diligent in one&#x27;s affairs and cautious in one&#x27;s speech.</td>
+    </tr><tr>
+        <td class="col-num">3</td>
+        <td class="col-zh">未若貧<b>而</b>樂，富<b>而</b>好禮者也。 (Analects 1.15)</td>
+        <td class="col-exam"><b>&quot;but, yet&quot; (ale, jednak)</b><br><span class="pinyin">Contrastive / adversative conjunction (&quot;yet / even though&quot;).</span></td>
+        <td class="col-expl">Within the comparative structure wèi ruò ... zhě yě, <b>而</b> contrasts a person&#x27;s material condition with a moral attitude that does not automatically follow from it: being poor yet joyful (pín ér lè), and being rich yet loving ritual propriety (fù ér hào lǐ).</td>
+    </tr><tr>
+        <td class="col-num">4</td>
+        <td class="col-zh">先行其言，<b>而</b>後從之。 (Analects 2.13)</td>
+        <td class="col-exam"><b>&quot;and, then, afterwards&quot; (i, następnie, a potem)</b><br><span class="pinyin">Temporal and logical sequence.</span></td>
+        <td class="col-expl">In the compound <b>而後</b> (ér hòu) (&quot;and then / afterwards&quot;), <b>而</b> marks a strict chronological and logical order: first put what one intends to say into action, and then let one&#x27;s speech follow those actions.</td>
+    </tr>
+                </tbody>
+            </table>
+        </div>
 
-        <!-- SEKCJA 3 -->
         <div class="section-header">
-            <h2>3. Funkcje gramatyczne partykuły 而 (<span class="pinyin">ér</span>) w <i>Lunyu</i></h2>
+            <h2>4a. Sześć Zasad Księgi Pieśni — 詩經六義 (Shījīng liùyì)</h2>
         </div>
-        <table>
-            <thead>
-                <tr>
-                    <th class="col-num">#</th>
-                    <th class="col-term">Zdanie źródłowe</th>
-                    <th class="col-exam">Tłumaczenie i funkcja gramatyczna</th>
-                    <th class="col-expl">Wyjaśnienie (Explanation)</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr class="quiz-item" data-cat="er">
-                    <td class="col-num">1</td>
-                    <td><span class="zh">溫故而知新，可以為師矣。</span><br>(<i>Analects</i> 2.11)</td>
-                    <td><b>"and, in order to" (i, aby, żeby)</b><br>Coordinating parallel / successive actions (means-to-an-end progression).</td>
-                    <td>In <i>wēn gù ér zhī xīn</i>, 而 connects two parallel actions that form a sequential learning process: reviewing what one already knows and coming to understand what is new. Because the first action serves as the basis for the second, it can also be understood purposively as "reviewing the old as a means of / in order to realizing the new".</td>
-                </tr>
-                <tr class="quiz-item" data-cat="er">
-                    <td class="col-num">2</td>
-                    <td><span class="zh">敏於事而慎於言。</span><br>(<i>Analects</i> 1.14)</td>
-                    <td><b>"and" (i)</b><br>Coordinating conjunction in a symmetrical structure.</td>
-                    <td>In the balanced construction <i>mǐn yú ... ér shèn yú ...</i>, 而 links two parallel yet complementary qualities of a person who loves learning: being diligent in one's affairs and cautious in one's speech.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="er">
-                    <td class="col-num">3</td>
-                    <td><span class="zh">未若貧而樂，富而好禮者也。</span><br>(<i>Analects</i> 1.15)</td>
-                    <td><b>"but, yet" (ale, jednak)</b><br>Contrastive / adversative conjunction ("yet / even though").</td>
-                    <td>Within the comparative structure <i>wèi ruò ... zhě yě</i>, 而 contrasts a person's material condition with a moral attitude that does not automatically follow from it: being poor yet joyful (<i>pín ér lè</i>), and being rich yet loving ritual propriety (<i>fù ér hào lǐ</i>).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="er">
-                    <td class="col-num">4</td>
-                    <td><span class="zh">先行其言，而後從之。</span><br>(<i>Analects</i> 2.13)</td>
-                    <td><b>"and, then, afterwards" (i, następnie, a potem)</b><br>Temporal and logical sequence.</td>
-                    <td>In the compound <span class="zh">而後</span> (<span class="pinyin">ér hòu</span>) ("and then / afterwards"), 而 marks a strict chronological and logical order: first put what one intends to say into action, and then let one's speech follow those actions.</td>
-                </tr>
-            </tbody>
-        </table>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="col-num">#</th>
+                        <th style="width: 28%;">Kategoria</th>
+                        <th style="width: 72%;">Charakterystyka</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="lesson-divider"><td colspan="3">Podział antologii (詩篇的分類)</td></tr><tr>
+        <td class="col-num">1</td>
+        <td class="col-zh"><b>風</b> (fēng) — Airs / Regional Songs</td>
+        <td class="col-expl">Comprises fifteen groups of songs associated with different regions or feudal states (<b>十五國風</b>). They cover courtship, marriage, labor, daily life, and social grievances, often resembling folk songs. In Confucian interpretation, <b>fēng</b> also carries the sense of moral influence and indirect admonition between rulers and subjects.</td>
+    </tr><tr>
+        <td class="col-num">2</td>
+        <td class="col-zh"><b>雅</b> (yǎ) — Odes / Court Songs</td>
+        <td class="col-expl">Associated primarily with Zhou court culture and aristocratic ceremonies, divided into Greater Odes (<b>大雅</b> – dynastic history, kingship, major ceremonies) and Lesser Odes (<b>小雅</b> – banquets, social relations, official service, personal/public distress). They include both praise and criticism and are linked to political correctness (<b>正</b>).</td>
+    </tr><tr>
+        <td class="col-num">3</td>
+        <td class="col-zh"><b>頌</b> (sòng) — Hymns / Ritual Songs</td>
+        <td class="col-expl">Divided into the Zhou, Lu, and Shang Hymns (<b>周頌</b>、<b>魯頌</b>、<b>商頌</b>), used chiefly in ancestral worship and major state rites. They celebrate the achievements and virtues of ancestors or rulers in ritual performances combining song, music, and dance.</td>
+    </tr><tr class="lesson-divider"><td colspan="3">Techniki poetyckie (表現手法)</td></tr><tr>
+        <td class="col-num">4</td>
+        <td class="col-zh"><b>賦</b> (fù) — Direct Presentation / Description</td>
+        <td class="col-expl">Directly laying out events, scenes, actions, or emotions (e.g., <i>Qī yuè</i> <b>七月</b> describing seasonal farm work). Must be distinguished from the later literary genre of the same name.</td>
+    </tr><tr>
+        <td class="col-num">5</td>
+        <td class="col-zh"><b>比</b> (bǐ) — Comparison / Figurative Analogy</td>
+        <td class="col-expl">Using one image or thing to illuminate another through perceived resemblance, encompassing both simile and metaphor (e.g., <i>Shuò shǔ</i> <b>碩鼠</b>, where a large rat represents an exploitative ruler).</td>
+    </tr><tr>
+        <td class="col-num">6</td>
+        <td class="col-zh"><b>興</b> (xìng) — Evocative Opening / Associative Stimulus</td>
+        <td class="col-expl">Beginning with an image—often from nature—to set a mood or spark an association introducing the human subject or emotion, without necessarily carrying a fixed allegorical meaning (e.g., <i>Guān jū</i> <b>關雎</b>).</td>
+    </tr>
+                </tbody>
+            </table>
+        </div>
 
-        <!-- SEKCJA 4 -->
         <div class="section-header">
-            <h2>4. 詩經六義 (<span class="pinyin">Shījīng liùyì</span>) oraz analiza środków poetyckich w wierszach</h2>
+            <h2>4b. Środki poetyckie w analizowanych utworach</h2>
         </div>
-        <div class="box">
-            <p><b>詩經六義 (<span class="pinyin">Shījīng liùyì</span>)</b> — Sześć Zasad <i>Księgi Pieśni</i> (<i>Shījīng</i> 詩經), wyodrębnionych w Wielkiej Przedmowie (〈詩大序〉) do antologii 305 pieśni. Organizują się na dwóch poziomach: <b>1. Podział antologii (詩篇的分類): 風, 雅, 頌</b> oraz <b>2. Techniki ekspresji poetyckiej (表現手法): 賦, 比, 興</b>.</p>
-            <h3>A. Podział antologii (詩篇的分類)</h3>
-            <ul>
-                <li><b>風 (<span class="pinyin">fēng</span>) — Airs / Regional Songs:</b> Comprises fifteen groups of songs associated with different regions or feudal states (the "Fifteen Airs of the States," 十五國風). They cover courtship, marriage, labor, daily life, and social grievances, often resembling folk songs, though not all can be attributed solely to commoners. In Confucian interpretation, <i>fēng</i> also carries the sense of moral influence and indirect admonition between rulers and subjects.</li>
-                <li><b>雅 (<span class="pinyin">yǎ</span>) — Odes / Court Songs:</b> Associated primarily with Zhou court culture and aristocratic ceremonies, and divided into Greater Odes (大雅) and Lesser Odes (小雅). The Greater Odes focus on dynastic history, kingship, and major ceremonies, while the Lesser Odes often address banquets, social relations, official service, and personal or public distress, though their themes overlap. They include both praise and criticism and are traditionally linked to political correctness (正) and the fortunes of royal governance.</li>
-                <li><b>頌 (<span class="pinyin">sòng</span>) — Hymns / Ritual Songs:</b> Divided into the Zhou, Lu, and Shang Hymns (周頌、魯頌、商頌), these were used chiefly in ancestral worship and major state rites. They celebrate the achievements and virtues of ancestors or rulers as part of ritual performances combining song, music, and sometimes dance.</li>
-            </ul>
-            <h3>B. Techniki ekspresji poetyckiej (表現手法)</h3>
-            <ul>
-                <li><b>賦 (<span class="pinyin">fù</span>) — Direct Presentation / Description:</b> Directly laying out events, scenes, actions, or emotions (e.g., <i>Qī yuè</i> 七月 describing seasonal farm work and daily life). As a poetic technique in the <i>Shījīng</i>, it must be distinguished from the later literary genre of the same name.</li>
-                <li><b>比 (<span class="pinyin">bǐ</span>) — Comparison / Figurative Analogy:</b> Using one image or thing to illuminate another through a perceived resemblance, encompassing both simile and metaphor (e.g., <i>Shuò shǔ</i> 碩鼠, where a large rat is traditionally read as an image of an exploitative ruler).</li>
-                <li><b>興 (<span class="pinyin">xìng</span>) — Evocative Opening / Associative Stimulus:</b> Beginning with an image—often from nature—to set a mood or spark an association that introduces the human subject or emotion, without necessarily carrying a fixed allegorical meaning (e.g., <i>Guān jū</i> 關雎 opening with waterbirds calling before turning to the theme of a suitable match).</li>
-            </ul>
-        </div>
-
-        <div class="box">
-            <h3>C. Analiza wybranych utworów</h3>
-            <p><b>1. <i>Guān jū</i> (《國風·周南·關雎》)</b></p>
-            <ul>
-                <li><b>Evocative opening / associative stimulus (興 <span class="pinyin">xìng</span>):</b> Following Zhu Xi’s <i>Shī jí zhuàn</i> (詩集傳), the poem uses <i>xìng</i>, where natural imagery introduces and frames the human theme of longing for and winning a worthy bride.</li>
-                <li><b>Stanzaic repetition with lexical variation &amp; parallelism (對偶):</b> The quoted lines repeat the same parallel syntactic structure across all three stanzas (參差荇菜，左右[Verb]之。窈窕淑女，[Noun/State][Verb]之。). By swapping only the key verbs and nouns—moving from 流之 (seeking) to 采之 (gathering) to 芼之 (choosing), and from 寤寐求之 (seeking day and night) to 琴瑟友之 (heartening with zithers) to 鍾鼓樂之 (gladdening with bells and drums)—the poem traces a progression from yearning to joyful union.</li>
-                <li><b>Additional note:</b> The opening line 關關雎鳩 and the elided line 悠哉悠哉 also feature reduplication (疊語) and onomatopoeia (擬聲詞).</li>
-            </ul>
-
-            <p><b>2. <i>Jiānjiā</i> (《國風·秦風·蒹葭》)</b></p>
-            <ul>
-                <li><b>Direct description (賦 <span class="pinyin">fù</span>) vs. evocative opening (興 <span class="pinyin">xìng</span>):</b> Zhu Xi classifies all three stanzas as 賦 (<i>fù</i>) (direct presentation of the scene and pursuit), whereas the Mao Commentary marks the opening as 興 (<i>xìng</i>) (using the autumn reeds and frost to evoke the mood and introduce the search for the beloved, 以景起興).</li>
-                <li><b>Literary repetition (復沓 <span class="pinyin">fùtà</span>, 一唱三嘆):</b> All three stanzas share the same rhythmic and structural frame, emphasizing the speaker’s persistent, cyclical longing.</li>
-                <li><b>Gradation through lexical substitution (層遞 <span class="pinyin">céngdì</span> + 抽換詞面):</b> Within the repeated framework, small word changes mark subtle shifts in time (the white dew turning to frost, not yet dry, still falling: 為霜 → 未晞 → 未已) and space along the river (一方／中央 → 之湄／中坻 → 之涘／中沚, and 且長 → 且躋 → 且右).</li>
-                <li><b>Reduplication (疊語):</b> Descriptive reduplicated words for the rush leaves (蒼蒼, 淒淒, 采采) enrich the visual texture and mood.</li>
-                <li><b>Parallelism (對偶):</b> Each stanza pairs contrasting directional clauses (遡洄從之，道阻且…… / 遡遊從之，宛在水……) to highlight the difficulty of reaching the beloved.</li>
-                <li><b>Rhyme scheme (韻律):</b> Even-numbered lines rhyme, while among odd-numbered lines only the first line rhymes.</li>
-            </ul>
-
-            <p><b>3. <i>Tiáotiáo Qiānniú xīng</i> (《古詩十九首·迢迢牽牛星》)</b></p>
-            <ul>
-                <li><b>Reduplication (疊字 / 疊語) and Onomatopoeia (擬聲詞):</b> Built around six reduplicated expressions: 迢迢 (far and far), 皎皎 (bright so bright), 纖纖 (slender), 札札 (click-cluck), 盈盈 (brimming), and 脈脈 (gazing with silent love). In particular, 札札 serves as onomatopoeia, imitating the sound of the weaving loom, while visual reduplicatives intensify distance, beauty, and silent longing.</li>
-                <li><b>Parallelism (對偶 <span class="pinyin">duì’ǒu</span>):</b> The opening couplet (迢迢牽牛星，皎皎河漢女) and the second couplet (纖纖擢素手，札札弄機杼) use balanced grammatical structures and paired imagery to link the distant stars and the Weaver Girl’s actions.</li>
-                <li><b>Simile (比喻):</b> The elided middle line 泣涕零如雨 compares the Weaver Girl’s falling tears to rain.</li>
-            </ul>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="col-num">#</th>
+                        <th style="width: 28%;">Utwór</th>
+                        <th style="width: 72%;">Zastosowane środki stylistyczne i strukturalne</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+        <td class="col-num">1</td>
+        <td class="col-zh">Guān jū (《<b>國風</b>·<b>周南</b>·<b>關雎</b>》)</td>
+        <td class="col-expl"><ul><li><b>Evocative opening / associative stimulus (興 xìng):</b> Following Zhu Xi’s <i>Shī jí zhuàn</i> (<b>詩集傳</b>), natural imagery introduces and frames the human theme of longing for and winning a worthy bride.</li><li><b>Stanzaic repetition with lexical variation &amp; parallelism (對偶):</b> Repeats the parallel structure across all three stanzas (<b>參差荇菜，左右[Verb]之。窈窕淑女，[Noun/State][Verb]之。</b>). Swapping key verbs and nouns—from <b>流之</b> (seeking) to <b>采之</b> (gathering) to <b>芼之</b> (choosing), and from <b>寤寐求之</b> to <b>琴瑟友之</b> to <b>鍾鼓樂之</b>—traces a progression from yearning to joyful union.</li><li><b>Reduplication (疊語) &amp; onomatopoeia (擬聲詞):</b> Featured in the opening line <b>關關雎鳩</b> and the line <b>悠哉悠哉</b>.</li></ul></td>
+    </tr><tr>
+        <td class="col-num">2</td>
+        <td class="col-zh">Jiānjiā (《<b>國風</b>·<b>秦風</b>·<b>蒹葭</b>》)</td>
+        <td class="col-expl"><ul><li><b>Direct description (賦 fù) vs. evocative opening (興 xìng):</b> Zhu Xi classifies all three stanzas as <b>賦 (fù)</b>, whereas the Mao Commentary marks the opening as <b>興 (xìng)</b> (<b>以景起興</b>).</li><li><b>Literary repetition (復沓 fùtà, 一唱三嘆):</b> All three stanzas share the same rhythmic and structural frame, emphasizing persistent, cyclical longing.</li><li><b>Gradation through lexical substitution (層遞 céngdì + 抽換詞面):</b> Subtle word changes mark shifts in time (<b>為霜</b> → <b>未晞</b> → <b>未已</b>) and space along the river (<b>一方／中央</b> → <b>之湄／中坻</b> → <b>之涘／中沚</b>, and <b>且長</b> → <b>且躋</b> → <b>且右</b>).</li><li><b>Reduplication (疊語):</b> Descriptive reduplicated words for the rush leaves (<b>蒼蒼</b>, <b>淒淒</b>, <b>采采</b>).</li><li><b>Parallelism (對偶) &amp; Rhyme scheme (韻律):</b> Pairs contrasting directional clauses (<b>遡洄從之，道阻且…… / 遡遊從之，宛在水……</b>); even-numbered lines rhyme, plus the first line.</li></ul></td>
+    </tr><tr>
+        <td class="col-num">3</td>
+        <td class="col-zh">Tiáotiáo Qiānniú xīng (《<b>古詩十九首</b>·<b>迢迢牽牛星</b>》)</td>
+        <td class="col-expl"><ul><li><b>Reduplication (疊字 / 疊語) &amp; Onomatopoeia (擬聲詞):</b> Built around six reduplicated expressions: <b>迢迢</b> (far and far), <b>皎皎</b> (bright so bright), <b>纖纖</b> (slender), <b>札札</b> (click-cluck – onomatopoeia imitating the weaving loom), <b>盈盈</b> (brimming), and <b>脈脈</b> (gazing with silent love).</li><li><b>Parallelism (對偶 duì’ǒu):</b> The opening couplet (<b>迢迢牽牛星，皎皎河漢女</b>) and second couplet (<b>纖纖擢素手，札札弄機杼</b>) use balanced grammatical structures to link the distant stars and the Weaver Girl’s actions.</li><li><b>Simile:</b> In <b>泣涕零如雨</b>, comparing the Weaver Girl’s falling tears to rain.</li></ul></td>
+    </tr>
+                </tbody>
+            </table>
         </div>
 
-        <!-- SEKCJA 5 -->
         <div class="section-header">
-            <h2>5. Znaczenie idiomów (Meanings of the Idioms)</h2>
+            <h2>5. Idiomy i stałe zwroty (成語)</h2>
         </div>
-        <table>
-            <thead>
-                <tr>
-                    <th class="col-num">#</th>
-                    <th class="col-term">Idiom / Pinyin</th>
-                    <th class="col-expl" colspan="2">Znaczenie i kontekst (Meaning)</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr class="quiz-item" data-cat="idioms">
-                    <td class="col-num">1</td>
-                    <td><span class="zh">溫故而知新（溫故知新）</span><br>(<span class="pinyin">wēn gù ér zhī xīn / wēn gù zhī xīn</span>)</td>
-                    <td colspan="2">Reviewing old knowledge in order to gain new understanding. Derived from <i>Analects</i> 2.11, it describes two successive stages of learning that qualify someone to be a teacher.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="idioms">
-                    <td class="col-num">2</td>
-                    <td><span class="zh">巧言令色（花言巧語）</span><br>(<span class="pinyin">qiǎo yán lìng sè / huāyán qiǎoyǔ</span>)</td>
-                    <td colspan="2">Glib, artful speech and an insinuating, flattering appearance—insincere behavior that rarely accompanies true moral excellence (<i>rén</i>).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="idioms">
-                    <td class="col-num">3</td>
-                    <td><span class="zh">君子不器</span><br>(<span class="pinyin">jūnzǐ bù qì</span>)</td>
-                    <td colspan="2">An exemplary person (<i>jūnzǐ</i>) is not a mere vessel or specialized tool. Used metaphorically, <i>qì</i> (vessel) means a narrow, single-purpose utility; a cultivated person is not limited to a single function or narrow specialization.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="idioms">
-                    <td class="col-num">4</td>
-                    <td><span class="zh">敏事慎言</span><br>(<span class="pinyin">mǐn shì shèn yán</span>)</td>
-                    <td colspan="2">To be diligent and earnest in one’s actions, and cautious and careful in one’s speech (<i>Analects</i> 1.14).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="idioms">
-                    <td class="col-num">5</td>
-                    <td><span class="zh">三十而立</span><br>(<span class="pinyin">sānshí ér lì</span>)</td>
-                    <td colspan="2">At thirty, standing firm and establishing oneself (<i>Analects</i> 2.4). It refers to achieving moral independence and steadfastness in one’s learning and principles.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="idioms">
-                    <td class="col-num">6</td>
-                    <td><span class="zh">四十不惑</span><br>(<span class="pinyin">sìshí bù huò</span>)</td>
-                    <td colspan="2">At forty, being free from doubts and perplexity (<i>Analects</i> 2.4).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="idioms">
-                    <td class="col-num">7</td>
-                    <td><span class="zh">從心所欲</span><br>(<span class="pinyin">cóng xīn suǒ yù</span>) — original, broader meaning in <i>The Analects</i></td>
-                    <td colspan="2">Following the desires of one’s heart-mind. In <i>Analects</i> 2.4, it represents the culmination of Confucius’s lifelong moral cultivation at age seventy: he could follow his heart-mind’s desires freely without overstepping moral norms (<i>bù yú jǔ</i> 不踰矩), because his inner desires had fully harmonized with ethical standards.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="idioms">
-                    <td class="col-num">8</td>
-                    <td><span class="zh">隨心所欲</span><br>(<span class="pinyin">suí xīn suǒ yù</span>) — narrower meaning in modern Chinese</td>
-                    <td colspan="2">Course sources pair 隨心所欲 with 從心所欲 as the modern idiom and use it to gloss Confucius’s state at age seventy (in modern usage, often used independently of <i>bù yú jǔ</i> to mean doing whatever one pleases).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="idioms">
-                    <td class="col-num">9</td>
-                    <td><span class="zh">投桃報李</span><br>(<span class="pinyin">tóu táo bào lǐ</span>)</td>
-                    <td colspan="2">"To toss a peach and get a plum in return"—expressing mutual reciprocity and goodwill through the exchange of gifts.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="idioms">
-                    <td class="col-num">10</td>
-                    <td><span class="zh">與子偕老</span><br>(<span class="pinyin">yǔ zǐ xié lǎo</span>)</td>
-                    <td colspan="2">"To grow old together with you"—a pledge of lifelong marital devotion and companionship.</td>
-                </tr>
-            </tbody>
-        </table>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="col-num">#</th>
+                        <th style="width: 30%;">Idiom</th>
+                        <th style="width: 70%;">Znaczenie i kontekst</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+        <td class="col-num">1</td>
+        <td class="col-zh"><b>溫故而知新</b>（<b>溫故知新</b>, wēn gù ér zhī xīn / wēn gù zhī xīn ）</td>
+        <td class="col-expl">Reviewing previously learned knowledge in order to gain fresh insights. Originating from Analects 2.11, it describes a continuous learning method that qualifies someone to teach others.</td>
+    </tr><tr>
+        <td class="col-num">2</td>
+        <td class="col-zh"><b>巧言令色</b>（<b>花言巧語</b>, qiǎo yán lìng sè / huāyán qiǎoyǔ ）</td>
+        <td class="col-expl">Smooth, flattering speech paired with an artificial, ingratiating expression—insincere conduct that rarely accompanies genuine benevolence or moral excellence (rén).</td>
+    </tr><tr>
+        <td class="col-num">3</td>
+        <td class="col-zh"><b>君子不器</b> ( jūnzǐ bù qì )</td>
+        <td class="col-expl">An exemplary person (jūnzǐ) is not a mere utensil or single-purpose tool. Used figuratively, qì denotes a narrow utility; a cultivated person is not confined to a single specialized function.</td>
+    </tr><tr>
+        <td class="col-num">4</td>
+        <td class="col-zh"><b>敏事慎言</b> ( mǐn shì shèn yán )</td>
+        <td class="col-expl">Being quick and diligent in one’s actions while remaining careful and restrained in speech (Analects 1.14).</td>
+    </tr><tr>
+        <td class="col-num">5</td>
+        <td class="col-zh"><b>三十而立</b> ( sānshí ér lì )</td>
+        <td class="col-expl">Standing firm and establishing oneself at age thirty (Analects 2.4), signifying personal independence and steadfastness in one’s principles.</td>
+    </tr><tr>
+        <td class="col-num">6</td>
+        <td class="col-zh"><b>四十不惑</b> ( sìshí bù huò )</td>
+        <td class="col-expl">Reaching age forty without doubts or perplexity (Analects 2.4).</td>
+    </tr><tr>
+        <td class="col-num">7</td>
+        <td class="col-zh"><b>從心所欲</b> ( cóng xīn suǒ yù ) — original, broader meaning in The Analects</td>
+        <td class="col-expl">Following the desires of one’s heart-mind. In Analects 2.4, it represents the highest stage of Confucius’s lifelong moral cultivation at age seventy: his inner desires had harmonized so completely with ethical standards that he could act freely without overstepping moral boundaries (bù yú jǔ <b>不踰矩</b>).</td>
+    </tr><tr>
+        <td class="col-num">8</td>
+        <td class="col-zh"><b>隨心所欲</b> ( suí xīn suǒ yù ) — narrower meaning in modern Chinese</td>
+        <td class="col-expl">In your course materials, <b>隨心所欲</b> is paired with <b>從心所欲</b> as the modern idiom and used to paraphrase Confucius’s state at age seventy. The sources do not separately elaborate on its narrower modern usage (where it is commonly used without the bù yú jǔ restraint to mean doing whatever one pleases).</td>
+    </tr><tr>
+        <td class="col-num">9</td>
+        <td class="col-zh"><b>投桃報李</b> ( tóu táo bào lǐ )</td>
+        <td class="col-expl">Literally &quot;to toss a peach and receive a plum in return,&quot; expressing mutual reciprocity and goodwill through the exchange of gifts.</td>
+    </tr><tr>
+        <td class="col-num">10</td>
+        <td class="col-zh"><b>與子偕老</b> ( yǔ zǐ xié lǎo )</td>
+        <td class="col-expl">Growing old together with one’s partner—a pledge of lifelong marital devotion and companionship.</td>
+    </tr>
+                </tbody>
+            </table>
+        </div>
 
-        <!-- SEKCJA 6 -->
         <div class="section-header">
-            <h2>6. Znaczenie zdań i fragmentów (<i>Shījīng</i> i <i>Lunyu</i>)</h2>
+            <h2>6. Cytaty i fragmenty tekstów (Shījīng &amp; Lúnyǔ)</h2>
         </div>
-        <table>
-            <thead>
-                <tr>
-                    <th class="col-num">#</th>
-                    <th class="col-term">Tekst klasyczny i źródło</th>
-                    <th class="col-expl" colspan="2">Tłumaczenie i omówienie (Meaning)</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">1</td>
-                    <td><span class="zh">窈窕淑女，君子好逑。窈窕淑女，琴瑟友之。…… 鍾鼓樂之。</span><br>(<i>Shījīng · Guān jū</i>)</td>
-                    <td colspan="2">"Lovely is this noble lady, fit bride for our lord... Shy is this noble lady; with great zither and little we hearten her... With bells and drums we will gladden her." Celebrates admiration for a virtuous lady and the joyful progression from longing to a musical wedding celebration.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">2</td>
-                    <td><span class="zh">桃之夭夭，灼灼其華。之子于歸，宜其室家。</span><br>(<i>Shījīng · Táo yāo</i>)</td>
-                    <td colspan="2">"Buxom is the peach-tree; how its flowers blaze! Our lady going home brings good to family and house." Using the blooming peach tree as an evocative image (<i>xìng</i>), it blesses a young bride as she enters her husband’s household.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">3</td>
-                    <td><span class="zh">琴瑟在御，莫不靜好。</span><br>(<i>Shījīng · Nǚ yuē jīmíng</i>)</td>
-                    <td colspan="2">"I will set your zithers before you; all shall be peaceful and good." Depicts quiet domestic harmony and mutual affection between husband and wife.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">4</td>
-                    <td><span class="zh">投我以木瓜，報之以瓊琚。匪報也，永以為好也。</span><br>(<i>Shījīng · Mù guā</i>)</td>
-                    <td colspan="2">"She threw a quince to me; in requital I gave a bright girdle-gem. No, not just as requital; but meaning I would love her for ever." Returning a modest fruit with precious jade expresses that the gift is not mere repayment, but a token of lasting love and attachment.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">5</td>
-                    <td><span class="zh">青青子衿，悠悠我心。…… 一日不見，如三月兮。</span><br>(<i>Shījīng · Zǐ jīn</i>)</td>
-                    <td colspan="2">"Oh, you with the blue collar, on and on I think of you... One day when I do not see you is like three months." Voices deep longing for an absent loved one, using hyperbole to show how unbearably long even a single day of separation feels.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">6</td>
-                    <td><span class="zh">子曰：「學而時習之，不亦說乎？有朋自遠方來，不亦樂乎？人不知而不慍，不亦君子乎？」</span><br>(<i>Analects</i> 1.1)</td>
-                    <td colspan="2">Confucius highlights three core marks of a cultivated life: the joy of regularly practicing what one learns, the delight of welcoming friends from afar, and the composure of an exemplary person (<i>jūnzǐ</i>) who feels no resentment when unrecognized by others.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">7</td>
-                    <td><span class="zh">子曰：「學而不思則罔，思而不學則殆。」</span><br>(<i>Analects</i> 2.15)</td>
-                    <td colspan="2">Study without critical reflection leaves one confused and aimless, while reflection without study is perilous—emphasizing that learning and thinking must balance each other.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">8</td>
-                    <td><span class="zh">有子曰：「君子務本，本立而道生。」</span><br>(<i>Analects</i> 1.2)</td>
-                    <td colspan="2">Master You teaches that exemplary persons focus on what is fundamental; once the moral root (filial and fraternal responsibility) is established, the proper Way (<i>dào</i>) naturally grows from it.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">9</td>
-                    <td><span class="zh">曾子曰：「吾日三省吾身：為人謀而不忠乎？與朋友交而不信乎？傳不習乎？」</span><br>(<i>Analects</i> 1.4)</td>
-                    <td colspan="2">Master Zeng describes his daily threefold self-examination: whether he has done his utmost when acting for others (<i>zhōng</i>), whether he has been trustworthy with friends (<i>xìn</i>), and whether he has practiced the teachings passed down to him (<i>xí</i>).</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">10</td>
-                    <td><span class="zh">子曰：「由！誨女知之乎？知之為知之，不知為不知，是知也。」</span><br>(<i>Analects</i> 2.17)</td>
-                    <td colspan="2">Confucius teaches Zilu that true wisdom (<i>zhì</i>, written as 知) consists in intellectual honesty: recognizing what one knows and acknowledging what one does not know.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">11</td>
-                    <td><span class="zh">子曰：「朝聞道，夕死可矣。」</span><br>(<i>Analects</i> 4.8)</td>
-                    <td colspan="2">If one comes to understand the moral Way (<i>dào</i>) in the morning, one could die in the evening without regret—showing that grasping truth and moral principle is life’s highest value.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">12</td>
-                    <td><span class="zh">子曰：「不患人之不己知，患不知人也。」</span><br>(<i>Analects</i> 1.16)</td>
-                    <td colspan="2">One should not be troubled that others fail to recognize or understand oneself; rather, one should be concerned about failing to understand others.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">13</td>
-                    <td><span class="zh">子曰：「未若貧而樂，富而好禮者也。」</span><br>(<i>Analects</i> 1.15)</td>
-                    <td colspan="2">While avoiding flattery in poverty and arrogance in wealth is acceptable, it is surpassed by the higher ideal of remaining joyful despite poverty and loving ritual propriety (<i>lǐ</i>) despite wealth.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">14</td>
-                    <td><span class="zh">子曰：「吾十有五而志于學，三十而立，四十而不惑，五十而知天命，六十而耳順，七十而從心所欲，不踰矩。」</span><br>(<i>Analects</i> 2.4)</td>
-                    <td colspan="2">Confucius outlines his lifelong stages of self-cultivation: committing to learning at 15, standing firm at 30, becoming free of doubts at 40, understanding Heaven’s Decree at 50, having an attuned ear at 60, and following his heart-mind’s desires without violating moral norms at 70.</td>
-                </tr>
-                <tr class="quiz-item" data-cat="passages">
-                    <td class="col-num">15</td>
-                    <td><span class="zh">子曰：「君子周而不比，小人比而不周。」</span><br>(<i>Analects</i> 2.14)</td>
-                    <td colspan="2">Exemplary persons (<i>jūnzǐ</i>) associate openly and fairly with everyone without forming cliques, whereas petty persons (<i>xiǎorén</i>) are partisan and favor narrow factions.</td>
-                </tr>
-            </tbody>
-        </table>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="col-num">#</th>
+                        <th style="width: 38%;">Tekst oryginalny i źródło</th>
+                        <th style="width: 62%;">Znaczenie i interpretacja</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+        <td class="col-num">1</td>
+        <td class="col-zh"><b>窈窕淑女</b>，<b>君子好逑</b>。<b>窈窕淑女</b>，<b>琴瑟友之</b>。…… <b>鍾鼓樂之</b>。<br><span class="pinyin">Shījīng · Guān jū</span></td>
+        <td class="col-expl">A graceful, virtuous woman is a fitting match for a noble lord; the speaker longs for her and celebrates winning her affection with zithers, bells, and drums.</td>
+    </tr><tr>
+        <td class="col-num">2</td>
+        <td class="col-zh"><b>桃之夭夭</b>，<b>灼灼其華</b>。<b>之子于歸</b>，<b>宜其室家</b>。<br><span class="pinyin">Shījīng · Táo yāo</span></td>
+        <td class="col-expl">Comparing a young bride to a vibrantly blooming peach tree (xìng), this passage blesses her marriage and expresses that she will bring harmony and well-being to her new household.</td>
+    </tr><tr>
+        <td class="col-num">3</td>
+        <td class="col-zh"><b>琴瑟在御</b>，<b>莫不靜好</b>。<br><span class="pinyin">Shījīng · Nǚ yuē jīmíng</span></td>
+        <td class="col-expl">With zithers set before the couple, everything is peaceful and harmonious—a portrayal of quiet domestic happiness and shared affection.</td>
+    </tr><tr>
+        <td class="col-num">4</td>
+        <td class="col-zh"><b>投我以木瓜</b>，<b>報之以瓊琚</b>。<b>匪報也</b>，<b>永以為好也</b>。<br><span class="pinyin">Shījīng · Mù guā</span></td>
+        <td class="col-expl">Returning a modest quince with a precious jade girdle-gem is not meant merely as repayment, but as a token of enduring love and attachment.</td>
+    </tr><tr>
+        <td class="col-num">5</td>
+        <td class="col-zh"><b>青青子衿</b>，<b>悠悠我心</b>。…… <b>一日不見</b>，<b>如三月兮</b>。<br><span class="pinyin">Shījīng · Zǐ jīn</span></td>
+        <td class="col-expl">Thinking endlessly of an absent loved one (&quot;you with the blue collar&quot;), the speaker uses hyperbole to express how a single day apart feels as long as three months.</td>
+    </tr><tr>
+        <td class="col-num">6</td>
+        <td class="col-zh"><b>子曰</b>：「<b>學而時習之</b>，<b>不亦說乎</b>？<b>有朋自遠方來</b>，<b>不亦樂乎</b>？<b>人不知而不慍</b>，<b>不亦君子乎</b>？」<br><span class="pinyin">Analects 1.1</span></td>
+        <td class="col-expl">Confucius highlights three core marks of a cultivated life: the joy of regularly practicing what one learns, the delight of welcoming friends from afar, and the composure of an exemplary person (jūnzǐ) who feels no resentment when unrecognized by others.</td>
+    </tr><tr>
+        <td class="col-num">7</td>
+        <td class="col-zh"><b>子曰</b>：「<b>學而不思則罔</b>，<b>思而不學則殆</b>。」<br><span class="pinyin">Analects 2.15</span></td>
+        <td class="col-expl">Study without critical reflection leaves one confused and aimless, while reflection without study is perilous—emphasizing that learning and thinking must balance each other.</td>
+    </tr><tr>
+        <td class="col-num">8</td>
+        <td class="col-zh"><b>有子曰</b>：「<b>君子務本</b>，<b>本立而道生</b>。」<br><span class="pinyin">Analects 1.2</span></td>
+        <td class="col-expl">Master You teaches that exemplary persons focus on what is fundamental; once the moral root (filial and fraternal responsibility) is established, the proper Way (dào) naturally grows from it.</td>
+    </tr><tr>
+        <td class="col-num">9</td>
+        <td class="col-zh"><b>曾子曰</b>：「<b>吾日三省吾身</b>：<b>為人謀而不忠乎</b>？<b>與朋友交而不信乎</b>？<b>傳不習乎</b>？」<br><span class="pinyin">Analects 1.4</span></td>
+        <td class="col-expl">Master Zeng describes his daily threefold self-examination: whether he has done his utmost when acting for others (zhōng), whether he has been trustworthy with friends (xìn), and whether he has practiced the teachings passed down to him (xí).</td>
+    </tr><tr>
+        <td class="col-num">10</td>
+        <td class="col-zh"><b>子曰</b>：「<b>由</b>！<b>誨女知之乎</b>？<b>知之為知之</b>，<b>不知為不知</b>，<b>是知也</b>。」<br><span class="pinyin">Analects 2.17</span></td>
+        <td class="col-expl">Confucius teaches Zilu that true wisdom (zhì, written as <b>知</b>) consists in intellectual honesty: recognizing what one knows and acknowledging what one does not know.</td>
+    </tr><tr>
+        <td class="col-num">11</td>
+        <td class="col-zh"><b>子曰</b>：「<b>朝聞道</b>，<b>夕死可矣</b>。」<br><span class="pinyin">Analects 4.8</span></td>
+        <td class="col-expl">If one comes to understand the moral Way (dào) in the morning, one could die in the evening without regret—showing that grasping truth and moral principle is life’s highest value.</td>
+    </tr><tr>
+        <td class="col-num">12</td>
+        <td class="col-zh"><b>子曰</b>：「<b>不患人之不己知</b>，<b>患不知人也</b>。」<br><span class="pinyin">Analects 1.16</span></td>
+        <td class="col-expl">One should not be troubled that others fail to recognize or understand oneself; rather, one should be concerned about failing to understand others.</td>
+    </tr><tr>
+        <td class="col-num">13</td>
+        <td class="col-zh"><b>子曰</b>：「<b>未若貧而樂</b>，<b>富而好禮者也</b>。」<br><span class="pinyin">Analects 1.15</span></td>
+        <td class="col-expl">While avoiding flattery in poverty and arrogance in wealth is acceptable, it is surpassed by the higher ideal of remaining joyful despite poverty and loving ritual propriety (lǐ) despite wealth.</td>
+    </tr><tr>
+        <td class="col-num">14</td>
+        <td class="col-zh"><b>子曰</b>：「<b>吾十有五而志于學</b>，<b>三十而立</b>，<b>四十而不惑</b>，<b>五十而知天命</b>，<b>六十而耳順</b>，<b>七十而從心所欲</b>，<b>不踰矩</b>。」<br><span class="pinyin">Analects 2.4</span></td>
+        <td class="col-expl">Confucius outlines his lifelong stages of self-cultivation: committing to learning at 15, standing firm at 30, becoming free of doubts at 40, understanding Heaven’s Decree at 50, having an attuned ear at 60, and following his heart-mind’s desires without violating moral norms at 70.</td>
+    </tr><tr>
+        <td class="col-num">15</td>
+        <td class="col-zh"><b>子曰</b>：「<b>君子周而不比</b>，<b>小人比而不周</b>。」<br><span class="pinyin">Analects 2.14</span></td>
+        <td class="col-expl">Exemplary persons (jūnzǐ) associate openly and fairly with everyone without forming cliques, whereas petty persons (xiǎorén) are partisan and favor narrow factions.</td>
+    </tr>
+                </tbody>
+            </table>
+        </div>
 
-        <!-- SEKCJA 7 -->
         <div class="section-header">
-            <h2>7. Pytania otwarte i propozycje odpowiedzi</h2>
+            <h2>7. Pytania otwarte</h2>
+        </div>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="col-num">#</th>
+                        <th style="width: 28%;">Pytanie</th>
+                        <th style="width: 72%;">Propozycja odpowiedzi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+        <td class="col-num">1</td>
+        <td class="col-exam"><b>1) Wskaż ulubioną pieśń lub ulubione pieśni z Księgi Pieśni. Krótko uzasadnij swój wybór.</b></td>
+        <td class="col-expl"><ul>
+            <li><b>Option A: Jiānjiā (蒹葭, "The Reeds")</b><br>
+                <b>Why it stands out:</b> Its haunting autumn atmosphere—white dew turning to frost along a misty river—captures the bittersweet nature of longing for someone (<b>yīrén 伊人</b>) who feels both close and unreachable.<br>
+                <b>Literary justification:</b> Achieves remarkable emotional depth through minimal means: repetitive stanzaic structure (<b>fùtà 復沓</b>) with subtle lexical substitution (<b>céngdì 層遞</b>) tracing time (dew turning to frost, not yet dry, still falling) and shifting space along the riverbank, making it an enduring allegory for pursuing an ideal or a worthy person.
+            </li>
+            <li><b>Option B: Mù guā (木瓜, "The Quince")</b><br>
+                <b>Why it stands out:</b> Brief, memorable, and expresses a deeply human truth about affection and reciprocity.<br>
+                <b>Literary justification:</b> Contrasting a modest gift (a quince) with a precious return (jade), the speaker states that the exchange is not transactional repayment (<b>fěi bào yě 匪報也</b>), but a pledge of lasting bond (<b>yǒng yǐ wéi hǎo yě 永以為好也</b>).
+            </li>
+        </ul></td>
+    </tr><tr>
+        <td class="col-num">2</td>
+        <td class="col-exam"><b>2) Wskaż ulubione fragmenty filozoficzne z Lunyu. Krótko uzasadnij swój wybór.</b></td>
+        <td class="col-expl"><ul>
+            <li><b>Option A: Analects 2.4 — Confucius’s Lifelong Stages of Cultivation</b><br>
+                <b>Text:</b> 「<b>吾十有五而志于學，三十而立，四十而不惑，五十而知天命，六十而耳順，七十而從心所欲，不踰矩。</b>」<br>
+                <b>Why it stands out:</b> Portrays Confucius as a lifelong learner whose moral and spiritual maturity developed step by step over decades. Its culmination at age seventy—following the desires of his heart-mind (<b>xīn</b>) freely without overstepping moral boundaries—shows that true ethical freedom is the fruit of long self-discipline.
+            </li>
+            <li><b>Option B: Analects 15.24 — Shù (恕) as a Lifelong Guide</b><br>
+                <b>Text:</b> 子貢問曰：「<b>有一言而可以終身行之者乎？</b>」子曰：「<b>其恕乎！己所不欲，勿施於人。</b>」<br>
+                <b>Why it stands out:</b> Distills Confucian ethics into a single practical principle: sympathetic understanding (<b>shù 恕</b>), not imposing on others what you yourself do not want, requiring active imagination of another person’s circumstances.
+            </li>
+            <li><b>Option C: Analects 15.29 — Broadening the Way (Dào)</b><br>
+                <b>Text:</b> 「<b>人能弘道，非道弘人。</b>」<br>
+                <b>Why it stands out:</b> Highlights human agency and responsibility: moral ideals do not realize themselves automatically; they come alive only when individuals embody and extend them through concrete action.
+            </li>
+        </ul></td>
+    </tr><tr>
+        <td class="col-num">3</td>
+        <td class="col-exam"><b>3) Jak wczesne nauczanie konfucjańskie rozumie samodoskonalenie (<b>修身</b> xiūshēn) i dlaczego jest tak ważne?</b></td>
+        <td class="col-expl"><p><b>How Early Confucianism Understands Self-Cultivation:</b></p>
+        <ul>
+            <li><b>A lifelong, practical process rather than abstract theory:</b> <i>The Analects</i> functions as a "moral manual" for lived virtue. Confucius presents his life as an ongoing odyssey of learning and progressive self-cultivation (Analects 2.4), emphasizing daily self-examination (Analects 1.4).</li>
+            <li><b>Shaping emotional dispositions (xīn) and embodying rén through lǐ:</b> Involves fashioning inner feelings and desires so that affective concern and respect for others (<b>rén 仁</b>) become "second nature" through ritual propriety (<b>lǐ 禮</b>).</li>
+            <li><b>Relational and rooted in family reverence (xiào 孝):</b> Personhood is constituted through reciprocal care and human relationships, beginning at home with filial piety (<b>xiào</b>) and extending outward to broader social and political roles.</li>
+            <li><b>Balancing study (xué), reflection (sī), and cultural transmission:</b> Studying cultural traditions (such as the <i>Book of Odes</i>), critically reflecting on what one learns (Analects 2.15), and learning from moral exemplars.</li>
+        </ul>
+        <p><b>Why It Is So Important:</b></p>
+        <ul>
+            <li><b>Inner harmony and authentic joy (lè):</b> Enables enduring hardship without losing inner peace (Analects 4.2, 7.16), bringing deep joy untouched by wealth or status (Analects 6.20, 7.16).</li>
+            <li><b>The foundation of social harmony and good governance:</b> Personal moral alignment (<b>zhèng 正</b>) and virtue (<b>dé 德</b>) exert a non-coercive, transformative influence on others—like the Pole Star (Analects 2.1) or Shun governing through <b>wúwéi</b> (Analects 15.5).</li>
+            <li><b>Keeping the Way (dào) alive:</b> Because human beings broaden the Way (Analects 15.29), self-cultivation preserves, renews, and embodies moral and cultural ideals in each generation.</li>
+        </ul></td>
+    </tr>
+                </tbody>
+            </table>
         </div>
 
-        <div class="box">
-            <h3>1) Wskaż ulubioną pieśń lub ulubione pieśni z Księgi Pieśni. Krótko uzasadnij swój wybór.</h3>
-            <p><b>Option A: <i>Jiānjiā</i> (蒹葭, "The Reeds")</b></p>
-            <ul>
-                <li><b>Why it stands out:</b> Its haunting autumn atmosphere—white dew turning to frost along a misty river—captures the bittersweet nature of longing for someone (<i>yīrén</i> 伊人) who feels both close and unreachable.</li>
-                <li><b>Literary justification:</b> The poem achieves remarkable emotional depth through minimal means: it uses repetitive stanzaic structure (<i>fùtà</i> 復沓) with subtle lexical substitution (<i>céngdì</i> 層遞) to trace the passage of time (dew turning to frost, not yet dry, still falling) and shifting space along the riverbank, making it an enduring allegory not just for romantic love, but for the lifelong pursuit of an ideal or a worthy person.</li>
-            </ul>
-            <p><b>Option B: <i>Mù guā</i> (木瓜, "The Quince")</b></p>
-            <ul>
-                <li><b>Why it stands out:</b> It is brief, memorable, and expresses a deeply human truth about affection and reciprocity.</li>
-                <li><b>Literary justification:</b> By contrasting a modest gift (a quince) with a precious return (jade), the speaker explicitly states that the exchange is not transactional repayment (<i>fěi bào yě</i> 匪報也), but a pledge of lasting bond (<i>yǒng yǐ wéi hǎo yě</i> 永以為好也)—illustrating how the <i>Shījīng</i> acquaints readers with the varied ways of the human heart.</li>
-            </ul>
-        </div>
-
-        <div class="box">
-            <h3>2) Wskaż ulubione fragmenty filozoficzne z <i>Lunyu</i>. Krótko uzasadnij swój wybór.</h3>
-            <p><b>Option A: <i>Analects</i> 2.4 — Confucius’s Lifelong Stages of Cultivation</b></p>
-            <ul>
-                <li><b>Text:</b> <span class="zh">「吾十有五而志于學，三十而立，四十而不惑，五十而知天命，六十而耳順，七十而從心所欲，不踰矩。」</span></li>
-                <li><b>Why it stands out:</b> Rather than presenting Confucius as an unattainable, born-perfect sage, this passage portrays him as a lifelong learner whose moral and spiritual maturity developed step by step over decades. Its culmination at age seventy—following the desires of his heart-mind (<i>xīn</i>) freely without overstepping moral boundaries—shows that true ethical freedom is the fruit of long self-discipline, not the absence of it.</li>
-            </ul>
-            <p><b>Option B: <i>Analects</i> 15.24 — <i>Shù</i> (恕) as a Lifelong Guide</b></p>
-            <ul>
-                <li><b>Text:</b> <span class="zh">子貢問曰：「有一言而可以終身行之者乎？」子曰：「其恕乎！己所不欲，勿施於人。」</span></li>
-                <li><b>Why it stands out:</b> It distills Confucian ethics into a single, practical principle for everyday life: sympathetic understanding (<i>shù</i> 恕), or not imposing on others what you yourself do not want. It requires actively imagining another person’s circumstances rather than applying rigid, abstract rules.</li>
-            </ul>
-            <p><b>Option C: <i>Analects</i> 15.29 — Broadening the Way (<i>Dào</i>)</b></p>
-            <ul>
-                <li><b>Text:</b> <span class="zh">「人能弘道，非道弘人。」</span></li>
-                <li><b>Why it stands out:</b> This concise saying ("It is the person who is able to broaden the way (dao), not the way that broadens the person") highlights human agency and responsibility. Moral ideals do not realize themselves automatically; they come alive only when individuals embody and extend them through concrete action.</li>
-            </ul>
-        </div>
-
-        <div class="box">
-            <h3>3) Jak wczesne nauczanie konfucjańskie rozumie samodoskonalenie (<span class="zh">修身</span> <span class="pinyin">xiūshēn</span>) i dlaczego jest tak ważne?</h3>
-            <p><b>How Early Confucianism Understands Self-Cultivation:</b></p>
-            <ol>
-                <li><b>A lifelong, practical process rather than abstract theory:</b> <i>The Analects</i> functions less as a theoretical treatise than as a "moral manual" for lived virtue. Confucius presents his own life as an ongoing odyssey of learning and progressive self-cultivation (<i>Analects</i> 2.4), emphasizing daily self-examination to ensure that what one has learned is actually put into practice (<i>Analects</i> 1.4).</li>
-                <li><b>Shaping emotional dispositions (<i>xīn</i>) and embodying <i>rén</i> through <i>lǐ</i>:</b> Self-cultivation is not mere rule-following; it involves fashioning one's inner feelings and desires so that affective concern and respect for others (<i>rén</i> 仁) become "second nature". Observing ritual propriety (<i>lǐ</i> 禮) is central to this process, as it disciplines the self and cultivates the appropriate attitudes that constitute <i>rén</i>.</li>
-                <li><b>Relational and rooted in family reverence (<i>xiào</i> 孝):</b> Early Confucianism does not view the self as an isolated, autonomous individual; personhood is constituted through reciprocal care and human relationships. Self-cultivation therefore begins at home with filial piety (<i>xiào</i>)—genuine care and deference toward parents—and extends outward to broader social and political roles.</li>
-                <li><b>Balancing study (<i>xué</i>), reflection (<i>sī</i>), and cultural transmission:</b> Cultivating oneself requires studying cultural traditions (such as the Book of Odes to understand the human heart), critically reflecting on what one learns (<i>Analects</i> 2.15), and learning from moral exemplars.</li>
-            </ol>
-            <p><b>Why It Is So Important:</b></p>
-            <ul>
-                <li><b>Inner harmony and authentic joy (<i>lè</i>):</b> A cultivated person feels at home in their own skin and is able to endure hardship without losing inner peace (<i>Analects</i> 4.2, 7.16). Reaching this state brings deep, self-sufficient joy that surpasses mere knowledge and is untouched by wealth or status (<i>Analects</i> 6.20, 7.16).</li>
-                <li><b>The foundation of social harmony and good governance:</b> In early Confucian thought, personal moral alignment (<i>zhèng</i> 正) and virtue (<i>dé</i> 德) exert a non-coercive, transformative influence on others—like the Pole Star around which all other stars turn (<i>Analects</i> 2.1), or Shun governing through effortless alignment (<i>wúwéi</i>, <i>Analects</i> 15.5). Thus, cultivating the self is the indispensable starting point for harmonious families, communities, and political order.</li>
-                <li><b>Keeping the Way (<i>dào</i>) alive:</b> Because it is human beings who broaden the Way (<i>Analects</i> 15.29), self-cultivation is how moral and cultural ideals are preserved, renewed, and embodied in each generation (a view later systematized by Neo-Confucian thinkers like Zhu Xi, who treated <i>xiūshēn</i> as the path to embodying the Way and principle <i>lǐ</i>).</li>
-            </ul>
-        </div>
-
-        <!-- MODUŁ LOSOWANIA FISZEK -->
         <div class="section-header">
-            <h2>Trening egzaminacyjny (Losowanie pojęć, idiomów i cytatów)</h2>
-            <p>Wylosuj dowolny element z tabel powyżej, spróbuj podać jego definicję lub znaczenie, a następnie odkryj odpowiedź.</p>
+            <h2>Fiszki</h2>
         </div>
         <div class="flashcard-section">
             <div class="flashcard-controls">
-                <button type="button" onclick="drawRandomItem()">Losuj kolejne pytanie</button>
-                <button type="button" id="revealBtn" onclick="toggleAnswer()">Odkryj znaczenie</button>
-                <select id="categorySelect" onchange="drawRandomItem()">
-                    <option value="all">Kategoria: Wszystkie (54 elementy)</option>
-                    <option value="terms">1–2. Terminy (poetyckie i filozoficzne)</option>
-                    <option value="er">3. Funkcje partykuły 而</option>
-                    <option value="idioms">5. Idiomy</option>
-                    <option value="passages">6. Cytaty i fragmenty tekstów</option>
+                <button type="button" class="btn" onclick="drawRandomCard()">Losuj kolejną fiszkę</button>
+                <button type="button" class="btn" id="revealBtn" onclick="toggleAnswer()">Odkryj znaczenie</button>
+                <select id="categoryFilter" class="mode-select" onchange="drawRandomCard()">
+                    <option value="all">Kategoria: Wszystkie</option>
+                    <option value="Pojęcie">Kategoria: Pojęcia</option>
+                    <option value="Idiom">Kategoria: Idiomy</option>
+                    <option value="Cytat">Kategoria: Cytaty</option>
+                </select>
+                <select id="directionSelect" class="mode-select" onchange="drawRandomCard()">
+                    <option value="zh-to-en">Kierunek: Chiński → Definicja</option>
+                    <option value="en-to-zh">Kierunek: Definicja → Chiński</option>
                 </select>
             </div>
 
             <div class="flashcard-box">
-                <div class="flashcard-badge" id="cardBadge">Element #1</div>
+                <div class="flashcard-badge" id="cardBadge">Fiszka #1</div>
                 <div class="flashcard-question" id="cardQuestion"></div>
 
                 <div class="flashcard-answer" id="cardAnswer">
-                    <div id="answerContent"></div>
+                    <div class="answer-main" id="answerMain"></div>
+                    <div class="answer-details">
+                        <p id="answerDetail"></p>
+                    </div>
                 </div>
             </div>
         </div>
 
         <script>
-            let allItems = [];
-            let currentIdx = -1;
+            const allCards = [{"category": "Pojęcie", "num": 1, "front": "<b>邂逅</b> (xièhòu)", "backMain": "A chance, unexpected encounter.", "backDetail": "In the Shījīng poem Yě yǒu màn cǎo (<b>野有蔓草</b>, Out in the Bushlands a Creeper Grows), it appears in the phrase xièhòu xiāngyù (<b>邂逅相遇</b>), meaning &quot;by chance I came across him&quot;."}, {"category": "Pojęcie", "num": 2, "front": "<b>相遇</b> (xiāngyù)", "backMain": "To meet or come upon one another (especially by chance).", "backDetail": "Paired with xièhòu in Yě yǒu màn cǎo, it describes a fortunate, unplanned meeting with someone admired."}, {"category": "Pojęcie", "num": 3, "front": "<b>伊人</b> / <b>佳人</b> / <b>美人</b> (yīrén / jiārén / měirén)", "backMain": "A lovely or beloved person; in literary tradition, an allegory for an ideal, a worthy friend, an enlightened ruler, or a capable minister.", "backDetail": "In Jiānjiā (<b>蒹葭</b>), yīrén refers to the beloved (&quot;he whom I love&quot;) sought along the river, while měirén appears in Yě yǒu màn cǎo and Gé shēng. In classical Chinese literary tradition, seeking yīrén, jiārén, or měirén—and comparing them to fragrant plants—symbolizes pursuing ideals and dreams or seeking worthy and virtuous people (xiánliáng <b>賢良</b>)."}, {"category": "Pojęcie", "num": 4, "front": "<b>士</b> (shì)", "backMain": "Scholar-apprentice (Ames &amp; Rosemont); a cultivated person committed to moral learning and the Way (dào).", "backDetail": "Before Confucius, shì denoted a person of middle social status, a retainer, a servant, or a lower-level functionary/man of arms. Confucius transformed it into a moral and spiritual apprenticeship: shì must be strong and resolved because they take authoritative conduct (rén) as their heavy charge and their dào ends only in death (8.7), while eschewing material comfort (4.9, 14.2)."}, {"category": "Pojęcie", "num": 5, "front": "<b>心</b> (xīn)", "backMain": "Heart-mind; the holistic unity of a person’s emotional and cognitive faculties.", "backDetail": "Rather than referring merely to a physical organ or an intellect separated from feeling, xīn integrates the emotive heart and the cognitive mind. Confucius’s lifelong self-cultivation hinges on maturing xīn, culminating at age seventy when he could follow his heart-mind’s desires without overstepping moral boundaries (2.4)."}, {"category": "Pojęcie", "num": 6, "front": "<b>好學</b> (hàoxué)", "backMain": "Love of learning; an earnest, lifelong commitment to study and moral self-cultivation.", "backDetail": "It reflects a deep affection for cultural learning and continuous self-improvement, providing the steady motivation needed to overcome obstacles. In The Analects, it is exemplified by Confucius’s favorite student Yan Hui and by Kong Wenzi, who was diligent, fond of learning, and not ashamed to ask subordinates (5.15, 8.13)."}, {"category": "Pojęcie", "num": 7, "front": "<b>習</b> (xí)", "backMain": "To practice, exercise, and repeatedly apply what one has learned.", "backDetail": "In the opening line of The Analects (xué ér shí xí zhī, 1.1), it means repeatedly applying and practicing what one has studied. In 1.4 (chuán bù xí hū), Master Zeng examines himself daily on whether he has practiced and carried out the instructions passed down to him."}, {"category": "Pojęcie", "num": 8, "front": "<b>樂</b> (lè and yuè)", "backMain": "Lè means joy, delight, or enjoyment (especially in learning and virtue); yuè means music.", "backDetail": "Lè appears in Analects 1.1 (enjoyment at friends coming from afar), 6.20 (delighting in learning as superior to merely knowing or liking it), and 6.23 (the wise finding joy in water). Yuè refers to music (e.g., finding fulfillment in playing music in 8.8). Because lè and yuè are correlatively linked, Yan Hui’s joy even in extreme poverty has been likened to moving with the rhythm of the music Heaven plays."}, {"category": "Pojęcie", "num": 9, "front": "<b>誠</b> (chéng)", "backMain": "Sincerity; genuine moral authenticity and wholeness.", "backDetail": "In the Confucian tradition—and prominently in Zhu Xi’s Neo-Confucian commentaries on the Four Books—chéng (&quot;sincerity&quot;) is a core ethical and metaphysical concept engaged alongside tiānmìng, rén, zhōng, and shù."}, {"category": "Pojęcie", "num": 10, "front": "<b>和</b> (hé)", "backMain": "Harmony; the constructive integration of differences rather than superficial sameness.", "backDetail": "In Analects 13.23, the exemplary person (jūnzǐ) seeks harmony (hé) by fruitfully incorporating diverse perspectives, whereas the petty person (xiǎorén) seeks mere agreement or superficial sameness (tóng <b>同</b>). Social harmony is also the overarching goal toward which ritual propriety (lǐ) and rightness (yì) work together."}, {"category": "Pojęcie", "num": 11, "front": "<b>知</b> and <b>智</b> (zhī and zhì)", "backMain": "Zhī means to know, understand, or &quot;realize&quot; (put into practice); zhì means wisdom (often written as <b>知</b> in classical texts).", "backDetail": "In The Analects, zhī is not just passive factual awareness (&quot;knowing that&quot;); Ames and Rosemont translate it as &quot;realize&quot;—knowing what is fitting in human interactions, putting it into practice (&quot;making real&quot;), and attaining well-being from doing so. It also means knowing what one knows and what one does not know (2.17). Used interchangeably with zhì (e.g., zhīzhě = zhìzhě in 4.2 and 6.23), it denotes active, outward-looking wisdom—symbolized by water (zhìzhě lè shuǐ)—that adapts flexibly and understands people and situations."}, {"category": "Pojęcie", "num": 12, "front": "<b>君子</b> (jūnzǐ)", "backMain": "Exemplary person (Ames &amp; Rosemont) / noble person / superior man (Legge); the Confucian moral ideal.", "backDetail": "Originally referring to a lord’s son, Confucius redefined jūnzǐ as a person of moral excellence. Contrasted with the petty person (xiǎorén), the jūnzǐ focuses on the root (wùběn), takes rightness (yì) as essential, seeks harmony without forming cliques, and makes demands on himself rather than others."}, {"category": "Pojęcie", "num": 13, "front": "<b>務本</b> (wùběn)", "backMain": "To concentrate one’s efforts on the root (or attend to what is fundamental).", "backDetail": "In Analects 1.2 (jūnzǐ wù běn, běn lì ér dào shēng), exemplary persons focus on establishing the root—specifically family reverence (xiào) and fraternal deference (tì)—from which the proper path (dào) and authoritative conduct (rén) naturally grow."}, {"category": "Pojęcie", "num": 14, "front": "<b>道</b> (dào)", "backMain": "The Way, path, or proper course of moral conduct and governance.", "backDetail": "Dào denotes a path, road, way, or doctrine, as well as the act of treading a path. In The Analects, it is the moral and cultural path broadened by human beings (15.29) and rooted in foundational virtues (1.2); in Zhu Xi’s Neo-Confucianism, it also refers to the historical transmission of the sages’ teachings (dàotǒng)."}, {"category": "Pojęcie", "num": 15, "front": "<b>天</b> (tiān)", "backMain": "Heaven; the supreme cosmic and moral order (debated as either a purposeful governing force or the immanent world itself).", "backDetail": "Scholars debate whether Tiān in The Analects is an active, silent agent guiding the seasons and human affairs (e.g., 17.19), or—as Ames and Rosemont argue—&quot;both what our world is and how it is,&quot; an immanent emergent order encompassing both nature and living human culture rather than a transcendent Western deity."}, {"category": "Pojęcie", "num": 16, "front": "<b>天命</b> (tiānmìng)", "backMain": "Mandate of Heaven / Decree of Heaven; the moral and political order or destiny allotted by Heaven.", "backDetail": "From the Stanford Encyclopedia of Philosophy (&quot;Metaphysics in Chinese Philosophy&quot;): Tiānmìng (from tiān <b>天</b> &quot;heaven&quot; and mìng <b>命</b> &quot;command; fate&quot;) first rose to prominence to justify the Zhou conquest of the Shang (11th century BCE). Heaven is portrayed as caring fundamentally for the people (&quot;Heaven sees from where my people see; heaven hears from where my people hear&quot;), supporting rulers who benefit the people and bringing disaster on those who do not; human success or failure thus rests on consistent ethical-political patterns rather than divine whim.<br>From your notebook sources: In Analects 2.4, Confucius says he understood tiānmìng (&quot;the Decree/decrees of Heaven&quot;) at age fifty, and in 16.8 the jūnzǐ stands in awe of Heaven’s ordinances."}, {"category": "Pojęcie", "num": 17, "front": "<b>禮</b> (lǐ)", "backMain": "Ritual propriety (Ames &amp; Rosemont) / rites / propriety; traditional ceremonies and norms of respectful social conduct.", "backDetail": "Lǐ covers formal religious and court ceremonies (such as ancestor worship and mourning) as well as everyday etiquette and courteous interpersonal behavior. In Analects 12.1 (kè jǐ fù lǐ wéi rén), practicing lǐ disciplines the self, shapes appropriate emotions, and is essential to realizing rén."}, {"category": "Pojęcie", "num": 18, "front": "<b>仁</b> (rén)", "backMain": "Authoritative conduct (Ames &amp; Rosemont) / benevolence / humaneness / perfect virtue (Legge); the supreme, comprehensive Confucian virtue.", "backDetail": "Rén is the primary trait of moral excellence in The Analects, encompassing loving others (ài rén, 12.22), deference, tolerance, diligence, trustworthiness, and self-discipline through lǐ (12.1). It requires affective concern and sympathetic understanding (shù <b>恕</b>, 15.24) put into practice across concrete relationships."}, {"category": "Pojęcie", "num": 19, "front": "<b>思</b> (sī)", "backMain": "To think, reflect, or ponder (integrating both cognitive thought and emotional concern).", "backDetail": "The character combines xīn <b>心</b> (heart) and xìn <b>囟</b> (fontanel/mind), showing that early Chinese reflection is both a cognitive and an affective process. In Analects 2.15, Confucius emphasizes that learning (xué) and reflection (sī) must balance one another: learning without reflection leads to perplexity, while reflection without learning is perilous."}, {"category": "Pojęcie", "num": 20, "front": "<b>信</b> (xìn)", "backMain": "Making good on one’s word (Ames &amp; Rosemont); trustworthiness, reliability, and sincerity.", "backDetail": "Xìn emphasizes keeping faith with one’s words and matching speech with action, especially in friendships and public duties (1.4, 1.7, 1.8)."}, {"category": "Pojęcie", "num": 21, "front": "<b>德</b> (dé)", "backMain": "Virtue, moral excellence, or charismatic moral power.", "backDetail": "In Analects 2.1, ruling by means of dé is compared to the North Polar Star, which holds its place while all other stars turn toward it—illustrating dé as an attractive, non-coercive moral force."}, {"category": "Pojęcie", "num": 22, "front": "<b>志</b> (zhì)", "backMain": "Will, aspiration, or resolution; the purposeful direction of the heart-mind.", "backDetail": "Composed of xīn <b>心</b> (heart-mind) and zhī <b>之</b> (to go), zhì literally means &quot;that which the heart-mind aims at&quot; (xīn zhī suǒ zhì). It denotes goal-oriented determination, as when Confucius set his heart-mind on learning at age fifteen (2.4)."}, {"category": "Pojęcie", "num": 23, "front": "<b>立</b> (lì)", "backMain": "To establish (oneself), stand firm, or take one’s stand.", "backDetail": "It refers to establishing a moral foundation (běn lì ér dào shēng, 1.2), learning where to stand through ritual propriety (lì yú lǐ, 8.8), and Confucius achieving personal firmness and independence at age thirty (sānshí ér lì, 2.4)."}, {"category": "Pojęcie", "num": 24, "front": "<b>正</b> (zhèng)", "backMain": "Correct alignment, uprightness, or setting right (physically, morally, and socially).", "backDetail": "In The Analects, zhèng denotes pragmatically correct alignment—both physical (upright posture, straightening one’s mat, robe, and cap in Book 10) and moral/social (regulating one’s countenance to inspire trust in 8.4, or associating with those on the dào to be set right in 1.14)."}, {"category": "Pojęcie", "num": 25, "front": "<b>巧</b> (qiǎo)", "backMain": "Clever, glib, or artful (used negatively in The Analects for superficial, insincere speech).", "backDetail": "In Analects 1.3 (qiǎoyán lìngsè, &quot;glib speech and an insinuating appearance&quot;) and 15.27 (&quot;clever words undermine excellence&quot;), qiǎo criticizes smooth, calculated eloquence that lacks genuine rén or dé."}, {"category": "Idiom", "num": 1, "front": "<b>溫故而知新</b>（<b>溫故知新</b>, wēn gù ér zhī xīn / wēn gù zhī xīn ）", "backMain": "Reviewing previously learned knowledge in order to gain fresh insights. Originating from Analects 2.11, it describes a continuous learning method that qualifies someone to teach others.", "backDetail": ""}, {"category": "Idiom", "num": 2, "front": "<b>巧言令色</b>（<b>花言巧語</b>, qiǎo yán lìng sè / huāyán qiǎoyǔ ）", "backMain": "Smooth, flattering speech paired with an artificial, ingratiating expression—insincere conduct that rarely accompanies genuine benevolence or moral excellence (rén).", "backDetail": ""}, {"category": "Idiom", "num": 3, "front": "<b>君子不器</b> ( jūnzǐ bù qì )", "backMain": "An exemplary person (jūnzǐ) is not a mere utensil or single-purpose tool. Used figuratively, qì denotes a narrow utility; a cultivated person is not confined to a single specialized function.", "backDetail": ""}, {"category": "Idiom", "num": 4, "front": "<b>敏事慎言</b> ( mǐn shì shèn yán )", "backMain": "Being quick and diligent in one’s actions while remaining careful and restrained in speech (Analects 1.14).", "backDetail": ""}, {"category": "Idiom", "num": 5, "front": "<b>三十而立</b> ( sānshí ér lì )", "backMain": "Standing firm and establishing oneself at age thirty (Analects 2.4), signifying personal independence and steadfastness in one’s principles.", "backDetail": ""}, {"category": "Idiom", "num": 6, "front": "<b>四十不惑</b> ( sìshí bù huò )", "backMain": "Reaching age forty without doubts or perplexity (Analects 2.4).", "backDetail": ""}, {"category": "Idiom", "num": 7, "front": "<b>從心所欲</b> ( cóng xīn suǒ yù ) — original, broader meaning in The Analects", "backMain": "Following the desires of one’s heart-mind. In Analects 2.4, it represents the highest stage of Confucius’s lifelong moral cultivation at age seventy: his inner desires had harmonized so completely with ethical standards that he could act freely without overstepping moral boundaries (bù yú jǔ <b>不踰矩</b>).", "backDetail": ""}, {"category": "Idiom", "num": 8, "front": "<b>隨心所欲</b> ( suí xīn suǒ yù ) — narrower meaning in modern Chinese", "backMain": "In your course materials, <b>隨心所欲</b> is paired with <b>從心所欲</b> as the modern idiom and used to paraphrase Confucius’s state at age seventy. The sources do not separately elaborate on its narrower modern usage (where it is commonly used without the bù yú jǔ restraint to mean doing whatever one pleases).", "backDetail": ""}, {"category": "Idiom", "num": 9, "front": "<b>投桃報李</b> ( tóu táo bào lǐ )", "backMain": "Literally &quot;to toss a peach and receive a plum in return,&quot; expressing mutual reciprocity and goodwill through the exchange of gifts.", "backDetail": ""}, {"category": "Idiom", "num": 10, "front": "<b>與子偕老</b> ( yǔ zǐ xié lǎo )", "backMain": "Growing old together with one’s partner—a pledge of lifelong marital devotion and companionship.", "backDetail": ""}, {"category": "Cytat (Shījīng · Guān jū)", "num": "1", "front": "<b>窈窕淑女</b>，<b>君子好逑</b>。<b>窈窕淑女</b>，<b>琴瑟友之</b>。…… <b>鍾鼓樂之</b>。", "backMain": "A graceful, virtuous woman is a fitting match for a noble lord; the speaker longs for her and celebrates winning her affection with zithers, bells, and drums.", "backDetail": "Źródło: Shījīng · Guān jū"}, {"category": "Cytat (Shījīng · Táo yāo)", "num": "2", "front": "<b>桃之夭夭</b>，<b>灼灼其華</b>。<b>之子于歸</b>，<b>宜其室家</b>。", "backMain": "Comparing a young bride to a vibrantly blooming peach tree (xìng), this passage blesses her marriage and expresses that she will bring harmony and well-being to her new household.", "backDetail": "Źródło: Shījīng · Táo yāo"}, {"category": "Cytat (Shījīng · Nǚ yuē jīmíng)", "num": "3", "front": "<b>琴瑟在御</b>，<b>莫不靜好</b>。", "backMain": "With zithers set before the couple, everything is peaceful and harmonious—a portrayal of quiet domestic happiness and shared affection.", "backDetail": "Źródło: Shījīng · Nǚ yuē jīmíng"}, {"category": "Cytat (Shījīng · Mù guā)", "num": "4", "front": "<b>投我以木瓜</b>，<b>報之以瓊琚</b>。<b>匪報也</b>，<b>永以為好也</b>。", "backMain": "Returning a modest quince with a precious jade girdle-gem is not meant merely as repayment, but as a token of enduring love and attachment.", "backDetail": "Źródło: Shījīng · Mù guā"}, {"category": "Cytat (Shījīng · Zǐ jīn)", "num": "5", "front": "<b>青青子衿</b>，<b>悠悠我心</b>。…… <b>一日不見</b>，<b>如三月兮</b>。", "backMain": "Thinking endlessly of an absent loved one (&quot;you with the blue collar&quot;), the speaker uses hyperbole to express how a single day apart feels as long as three months.", "backDetail": "Źródło: Shījīng · Zǐ jīn"}, {"category": "Cytat (Analects 1.1)", "num": "6", "front": "<b>子曰</b>：「<b>學而時習之</b>，<b>不亦說乎</b>？<b>有朋自遠方來</b>，<b>不亦樂乎</b>？<b>人不知而不慍</b>，<b>不亦君子乎</b>？」", "backMain": "Confucius highlights three core marks of a cultivated life: the joy of regularly practicing what one learns, the delight of welcoming friends from afar, and the composure of an exemplary person (jūnzǐ) who feels no resentment when unrecognized by others.", "backDetail": "Źródło: Analects 1.1"}, {"category": "Cytat (Analects 2.15)", "num": "7", "front": "<b>子曰</b>：「<b>學而不思則罔</b>，<b>思而不學則殆</b>。」", "backMain": "Study without critical reflection leaves one confused and aimless, while reflection without study is perilous—emphasizing that learning and thinking must balance each other.", "backDetail": "Źródło: Analects 2.15"}, {"category": "Cytat (Analects 1.2)", "num": "8", "front": "<b>有子曰</b>：「<b>君子務本</b>，<b>本立而道生</b>。」", "backMain": "Master You teaches that exemplary persons focus on what is fundamental; once the moral root (filial and fraternal responsibility) is established, the proper Way (dào) naturally grows from it.", "backDetail": "Źródło: Analects 1.2"}, {"category": "Cytat (Analects 1.4)", "num": "9", "front": "<b>曾子曰</b>：「<b>吾日三省吾身</b>：<b>為人謀而不忠乎</b>？<b>與朋友交而不信乎</b>？<b>傳不習乎</b>？」", "backMain": "Master Zeng describes his daily threefold self-examination: whether he has done his utmost when acting for others (zhōng), whether he has been trustworthy with friends (xìn), and whether he has practiced the teachings passed down to him (xí).", "backDetail": "Źródło: Analects 1.4"}, {"category": "Cytat (Analects 2.17)", "num": "10", "front": "<b>子曰</b>：「<b>由</b>！<b>誨女知之乎</b>？<b>知之為知之</b>，<b>不知為不知</b>，<b>是知也</b>。」", "backMain": "Confucius teaches Zilu that true wisdom (zhì, written as <b>知</b>) consists in intellectual honesty: recognizing what one knows and acknowledging what one does not know.", "backDetail": "Źródło: Analects 2.17"}, {"category": "Cytat (Analects 4.8)", "num": "11", "front": "<b>子曰</b>：「<b>朝聞道</b>，<b>夕死可矣</b>。」", "backMain": "If one comes to understand the moral Way (dào) in the morning, one could die in the evening without regret—showing that grasping truth and moral principle is life’s highest value.", "backDetail": "Źródło: Analects 4.8"}, {"category": "Cytat (Analects 1.16)", "num": "12", "front": "<b>子曰</b>：「<b>不患人之不己知</b>，<b>患不知人也</b>。」", "backMain": "One should not be troubled that others fail to recognize or understand oneself; rather, one should be concerned about failing to understand others.", "backDetail": "Źródło: Analects 1.16"}, {"category": "Cytat (Analects 1.15)", "num": "13", "front": "<b>子曰</b>：「<b>未若貧而樂</b>，<b>富而好禮者也</b>。」", "backMain": "While avoiding flattery in poverty and arrogance in wealth is acceptable, it is surpassed by the higher ideal of remaining joyful despite poverty and loving ritual propriety (lǐ) despite wealth.", "backDetail": "Źródło: Analects 1.15"}, {"category": "Cytat (Analects 2.4)", "num": "14", "front": "<b>子曰</b>：「<b>吾十有五而志于學</b>，<b>三十而立</b>，<b>四十而不惑</b>，<b>五十而知天命</b>，<b>六十而耳順</b>，<b>七十而從心所欲</b>，<b>不踰矩</b>。」", "backMain": "Confucius outlines his lifelong stages of self-cultivation: committing to learning at 15, standing firm at 30, becoming free of doubts at 40, understanding Heaven’s Decree at 50, having an attuned ear at 60, and following his heart-mind’s desires without violating moral norms at 70.", "backDetail": "Źródło: Analects 2.4"}, {"category": "Cytat (Analects 2.14)", "num": "15", "front": "<b>子曰</b>：「<b>君子周而不比</b>，<b>小人比而不周</b>。」", "backMain": "Exemplary persons (jūnzǐ) associate openly and fairly with everyone without forming cliques, whereas petty persons (xiǎorén) are partisan and favor narrow factions.", "backDetail": "Źródło: Analects 2.14"}];
+            let currentCardIdx = -1;
 
-            function initPool() {
-                const rows = document.querySelectorAll("tr.quiz-item");
-                allItems = Array.from(rows).map(row => {
-                    const cat = row.getAttribute("data-cat");
-                    const cells = row.querySelectorAll("td");
-                    const questionHtml = cells[1].innerHTML.trim();
-                    let answerHtml = "";
-                    if (cells.length === 4) {
-                        answerHtml = `<p><b>Definicja / Funkcja:</b> ${cells[2].innerHTML.trim()}</p><p><b>Wyjaśnienie:</b> ${cells[3].innerHTML.trim()}</p>`;
-                    } else {
-                        answerHtml = `<p><b>Znaczenie:</b> ${cells[2].innerHTML.trim()}</p>`;
-                    }
-                    return { cat, questionHtml, answerHtml };
-                });
+            function getFilteredPool() {
+                const filter = document.getElementById("categoryFilter").value;
+                if (filter === "all") return allCards;
+                return allCards.filter(c => c.category.startsWith(filter));
             }
 
-            function drawRandomItem() {
-                if (allItems.length === 0) initPool();
-                const selectedCat = document.getElementById("categorySelect").value;
-                const filtered = selectedCat === "all"
-                    ? allItems
-                    : allItems.filter(item => item.cat === selectedCat);
-
-                if (filtered.length === 0) return;
-
+            function drawRandomCard() {
+                const pool = getFilteredPool();
+                if (pool.length === 0) return;
                 let nextIdx;
                 do {
-                    nextIdx = Math.floor(Math.random() * filtered.length);
-                } while (nextIdx === currentIdx && filtered.length > 1);
+                    nextIdx = Math.floor(Math.random() * pool.length);
+                } while (nextIdx === currentCardIdx && pool.length > 1);
 
-                currentIdx = nextIdx;
-                const item = filtered[currentIdx];
+                currentCardIdx = nextIdx;
+                const item = pool[currentCardIdx];
+                const direction = document.getElementById("directionSelect").value;
 
                 const answerEl = document.getElementById("cardAnswer");
                 const revealBtn = document.getElementById("revealBtn");
                 answerEl.classList.remove("visible");
-                revealBtn.textContent = "Odkryj znaczenie";
+                revealBtn.innerText = "Odkryj znaczenie";
 
-                document.getElementById("cardBadge").textContent = `Wylosowano pozycję ${currentIdx + 1} z ${filtered.length}`;
-                document.getElementById("cardQuestion").innerHTML = item.questionHtml;
-                document.getElementById("answerContent").innerHTML = item.answerHtml;
+                document.getElementById("cardBadge").innerText = `${item.category} #${item.num} (${currentCardIdx + 1} z ${pool.length})`;
+
+                if (direction === "zh-to-en") {
+                    document.getElementById("cardQuestion").innerHTML = item.front;
+                    document.getElementById("answerMain").innerHTML = item.backMain;
+                } else {
+                    document.getElementById("cardQuestion").innerHTML = item.backMain;
+                    document.getElementById("answerMain").innerHTML = item.front;
+                }
+
+                document.getElementById("answerDetail").innerHTML = item.backDetail;
             }
 
             function toggleAnswer() {
@@ -700,20 +690,15 @@
                 const revealBtn = document.getElementById("revealBtn");
                 if (answerEl.classList.contains("visible")) {
                     answerEl.classList.remove("visible");
-                    revealBtn.textContent = "Odkryj znaczenie";
+                    revealBtn.innerText = "Odkryj znaczenie";
                 } else {
                     answerEl.classList.add("visible");
-                    revealBtn.textContent = "Ukryj znaczenie";
+                    revealBtn.innerText = "Ukryj znaczenie";
                 }
             }
 
-            document.addEventListener("DOMContentLoaded", drawRandomItem);
+            document.addEventListener("DOMContentLoaded", drawRandomCard);
         </script>
-
-        <footer>
-            Materiał powtórzeniowy na podstawie notatek z klasycznego języka chińskiego (<i>Shījīng</i>, <i>Lunyu</i>).
-        </footer>
     </div>
 </body>
 </html>
-```[cite: 14]
